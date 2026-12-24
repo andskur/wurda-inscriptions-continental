@@ -1,0 +1,214 @@
+{
+  "format_version": 2,
+  "id": "sg-6",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-6",
+  "source_id": "394",
+  "source_url": "https://www.runesdb.de/en/find/394",
+  "other_signa": [
+    "NOR2001;11f",
+    "NoR 16"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Aschheim, bow brooch",
+  "title_de": "Bügelfibel von Aschheim",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Aschheim",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 48.168563,
+        "lon": 11.715228
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "AschheiMuseum",
+    "lost": false
+  },
+  "dating": {
+    "text": "560-585",
+    "period": "early_runic",
+    "year_from": 560,
+    "year_to": 585,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "dd(d) |\no |\no |\n(o) |\nd |",
+    "ornamental": false,
+    "certain_rune_count": 5,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "dd(d)",
+            "cleaned": "dd(d)",
+            "runes": "ᛞᛞ(ᛞ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 2,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "o",
+            "cleaned": "o",
+            "runes": "ᛟ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 2,
+            "text": "o",
+            "cleaned": "o",
+            "runes": "ᛟ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 3,
+            "text": "(o)",
+            "cleaned": "(o)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 3
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "text": "d",
+            "cleaned": "d",
+            "runes": "ᛞ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: s. Düwel et al. (2020, S. 34, 36)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "394",
+        "url": "https://www.runesdb.de/en/find/394",
+        "signum": "SG-6"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "dd(d)",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "o",
+      "span": {
+        "start": 8,
+        "end": 9
+      },
+      "normalised": "o",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "o",
+      "span": {
+        "start": 12,
+        "end": 13
+      },
+      "normalised": "o",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "(o)",
+      "span": {
+        "start": 16,
+        "end": 19
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "d",
+      "span": {
+        "start": 22,
+        "end": 23
+      },
+      "normalised": "d",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "format_version": 2,
+  "id": "erofris-nl-2",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "EROFris-NL-2",
+  "source_id": "702",
+  "source_url": "https://www.runesdb.de/en/find/702",
+  "other_signa": [
+    "OFRC3",
+    "101-1337"
+  ],
+  "region_label": "Continental North Sea / Frisian (EROFris)",
+  "title_en": "Ferwerd, comb case",
+  "title_de": "Kammfutteral von Ferwerd",
+  "object": {
+    "type": "tool/implement",
+    "object_type_en": "tool/implement",
+    "object_type_de": "Werkzeug/Gerät",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "antler",
+    "material_en": "antler",
+    "material_de": "Geweih",
+    "find_place": {
+      "place": "Ferwerd",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.337222,
+        "lon": 5.826111
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Fries Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "500-700",
+    "period": "early_runic",
+    "year_from": 500,
+    "year_to": 700,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(m)ura",
+    "ornamental": false,
+    "certain_rune_count": 3,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(m)ura",
+            "cleaned": "(m)ura",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "frisian_or_non_elder_futhark_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "?PN",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "702",
+        "url": "https://www.runesdb.de/en/find/702",
+        "signum": "EROFris-NL-2"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "?PN",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "702",
+        "url": "https://www.runesdb.de/en/find/702",
+        "signum": "EROFris-NL-2"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Transliteration:s. Kaiser demnächst. Übersetzung: möglicherweise PN oder Beiname, s. Kaiser demnächst",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "702",
+        "url": "https://www.runesdb.de/en/find/702",
+        "signum": "EROFris-NL-2"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration: cf. Kaiser forthc. Translation: possibly a personal name or by-name, cf. Kaiser forthc.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "702",
+        "url": "https://www.runesdb.de/en/find/702",
+        "signum": "EROFris-NL-2"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(m)ura",
+      "span": {
+        "start": 0,
+        "end": 6
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

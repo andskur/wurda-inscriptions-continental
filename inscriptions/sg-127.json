@@ -1,0 +1,191 @@
+{
+  "format_version": 2,
+  "id": "sg-127",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-127",
+  "source_id": "151",
+  "source_url": "https://www.runesdb.de/en/find/151",
+  "other_signa": [
+    "KJ149",
+    "O52"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Weimar, bead",
+  "title_de": "Perle von Weimar",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "amber",
+    "material_en": "amber",
+    "material_de": "Bernstein",
+    "find_place": {
+      "place": "Weimar",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 50.983333,
+        "lon": 11.333333
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Gossudarstwenny musei isobrasitelnych iskusstw imeni A. S. Puschkina",
+    "lost": false
+  },
+  "dating": {
+    "text": "535-585",
+    "period": "early_runic",
+    "year_from": 535,
+    "year_to": 585,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "þiuþ ˈ ida ˈ (1?)e(2?)[2?]a ˈ hahwar(0-1?)",
+    "ornamental": false,
+    "certain_rune_count": 15,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "þiuþ ˈ ida ˈ (1?)e(2?)[2?]a ˈ hahwar(0-1?)",
+            "cleaned": "þiuþ ida (1?)e(2?)[2?]a hahwar(0-1?)",
+            "runes": "ᚦᛁᚢᚦ ᛁᛞᚨ …ᛖ……ᚨ ᚺᚨᚺᚹᚨᚱ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 17,
+                "end": 21
+              },
+              {
+                "kind": "unreadable",
+                "start": 22,
+                "end": 26
+              },
+              {
+                "kind": "lacuna",
+                "start": 26,
+                "end": 30
+              },
+              {
+                "kind": "unreadable",
+                "start": 41,
+                "end": 47
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "... Ida ... Hāhwar",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "151",
+        "url": "https://www.runesdb.de/en/find/151",
+        "signum": "SG-127"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "... Ida ... Hāhwar",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "151",
+        "url": "https://www.runesdb.de/en/find/151",
+        "signum": "SG-127"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Aufbewahrungsort: Die Perle befand sich früher im Museum für Vor- und Frühgeschichte, Berlin (Inv.-Nr. IIb 3108i), galt aber nach 1945 als verschollen. Nach einer telefonischen Auskunft des Museums in Berlin befindet sie sich heute im Puschkin-Museum, Moskau (vgl. auch Menghin, Ausstellungskatalog Merowingerzeit, 2007, S. 387). Externe Datierung: Die Bernsteinperle stammt, ebenso wie der Schnallenrahmen, aus Grab 56. Das Grabinventar aus dieser Bestattung kann über die enthaltenen Kleinfibeln in die erste Hälfte des 6. Jh.s datiert werden, obgleich die großen Bügelfibeln fehlen (s. Düwel et al. 2020, S. 691). Die Amulettperlen deuten auf eine Datierung eher in das erste Viertel des 6. Jh.s hin.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "151",
+        "url": "https://www.runesdb.de/en/find/151",
+        "signum": "SG-127"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "þiuþ",
+      "span": {
+        "start": 0,
+        "end": 6
+      },
+      "normalised": "þiuþ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "ida",
+      "span": {
+        "start": 10,
+        "end": 13
+      },
+      "normalised": "ida",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "(1?)e(2?)[2?]a",
+      "span": {
+        "start": 17,
+        "end": 31
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "hahwar(0-1?)",
+      "span": {
+        "start": 35,
+        "end": 47
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

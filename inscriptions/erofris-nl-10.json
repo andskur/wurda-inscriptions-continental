@@ -1,0 +1,152 @@
+{
+  "format_version": 2,
+  "id": "erofris-nl-10",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "EROFris-NL-10",
+  "source_id": "710",
+  "source_url": "https://www.runesdb.de/en/find/710",
+  "other_signa": [
+    "OFRC16",
+    "FM 80E-1"
+  ],
+  "region_label": "Continental North Sea / Frisian (EROFris)",
+  "title_en": "Arum, sword",
+  "title_de": "Schwert von Arum",
+  "object": {
+    "type": "weapon/weapon accessories",
+    "object_type_en": "weapon/weapon accessories",
+    "object_type_de": "Waffe/Waffenzubehör",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "yew",
+    "material_en": "yew",
+    "material_de": "Eibe",
+    "find_place": {
+      "place": "Arum",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.128889,
+        "lon": 5.476111
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Fries Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "400-900",
+    "period": "early_runic",
+    "year_from": 400,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "edæ:boda(f)",
+    "ornamental": false,
+    "certain_rune_count": 7,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "edæ:boda(f)",
+            "cleaned": "edæ:boda(f)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "frisian_or_non_elder_futhark_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 9,
+                "end": 12
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Laufbursche 'Eidbote'",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "710",
+        "url": "https://www.runesdb.de/en/find/710",
+        "signum": "EROFris-NL-10"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "return-messenger 'oath-messenger'",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "710",
+        "url": "https://www.runesdb.de/en/find/710",
+        "signum": "EROFris-NL-10"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Transliteration: vgl. Kaiser (demn.). Das -æ- muss ein Kompositionsfugenvokal sein. Die d-Rune ist verwendet worden, um þ darzustellen (Looijenga 2003: 309). Übersetzung: PN Pre-OFris edæ (< Gmc *aida) PN or appelativum Pre-OFris boda (< Gmc *boda) (i) ‘for Ed [a-stem, dsm.], the messenger’ (ii) ‘for Ed [a-stem, dsm.], (from) Boda [the messenger]’ (iii) ‘(for) Eda [n-stem, nsf.], (from) Boda [the messenger vgl. Kaiser (demn.) weitere Interpretationen: Laufbursche, 'Eidbote' (Nielsen 1984: 17 nach von Grienberger (1910): 'renuntius') (Looijenga 2003: 309) Nielsen 1984: Miscellanea Frisica; Nom. sing. mask. n-stem (Looijenga 2003: 309). Objekttyp: The actual use of this object remains unclear; it is \"unanimously identified as a miniature representation of a sword... An identification as a miniature imitation of a Frankish spatha was proposed by Boeles (1898/99:43, 1906:193, 1927:195, 1951:344-345), which is commonly accepted today, while Arntz/Zeiss (1939:111) consider a scramaseax of the 6th/7th centuries as model based on the long handgrip. Boeles and Arntz/Zeiss agree, however, on the purely symbolic function of the object; it was not intended for actual use as suggested by the material and the short handle.... Based on its size and perishable material wood, the sword could also have functioned as a child’s toy. ..the object may also have been used as a weaving-slay, which often formally resembled weapons or were made from reworked spathas (cp. Blanck-Burgess 1997:373-374). In this case, the object may have been viewed as a status-symbol, embellished with a runic inscription\" (Kaiser forthc. s.v. ARUM); Looijenga considers a ceremonial function: \"Possibly the little wooden sword served as a summons to gather at a session of the court.” (Looijenga 2003:309).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "710",
+        "url": "https://www.runesdb.de/en/find/710",
+        "signum": "EROFris-NL-10"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration: cf. Kaiser (forthc.). The -æ- must be a Kompositionsfugenvokal. The d-rune is used to represent the þ (Looijenga 2003: 309). Translation: PN Pre-OFris edæ (< Gmc *aida) PN or appellative Pre-OFris boda (< Gmc *boda) (i) ‘for Ed [a-stem, dsm.], the messenger’ (ii) ‘for Ed [a-stem, dsm.], (from) Boda [the messenger]’ (iii) ‘(for) Eda [n-stem, nsf.], (from) Boda [the messenger cf. Kaiser (forthc.) further interpretations: return-messenger, 'oath-messenger' (Nielsen 1984: 17 nach von Grienberger (1910): 'renuntius') Nielsen 1984: Miscellanea Frisica; Nom. sing. masc. n-stem (Looijenga 2003: 309). Object type: The actual use of this object remains unclear; it is \"unanimously identified as a miniature representation of a sword... An identification as a miniature imitation of a Frankish spatha was proposed by Boeles (1898/99:43, 1906:193, 1927:195, 1951:344-345), which is commonly accepted today, while Arntz/Zeiss (1939:111) consider a scramaseax of the 6th/7th centuries as model based on the long handgrip. Boeles and Arntz/Zeiss agree, however, on the purely symbolic function of the object; it was not intended for actual use as suggested by the material and the short handle.... Based on its size and perishable material wood, the sword could also have functioned as a child’s toy. ..the object may also have been used as a weaving-slay, which often formally resembled weapons or were made from reworked spathas (cp. Blanck-Burgess 1997:373-374). In this case, the object may have been viewed as a status-symbol, embellished with a runic inscription\" (Kaiser forthc. s.v. ARUM); Looijenga considers a ceremonial function: \"Possibly the little wooden sword served as a summons to gather at a session of the court.” (Looijenga 2003:309).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "710",
+        "url": "https://www.runesdb.de/en/find/710",
+        "signum": "EROFris-NL-10"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "edæ:boda(f)",
+      "span": {
+        "start": 0,
+        "end": 12
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

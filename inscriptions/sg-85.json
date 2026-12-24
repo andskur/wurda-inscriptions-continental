@@ -1,0 +1,179 @@
+{
+  "format_version": 2,
+  "id": "sg-85",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-85",
+  "source_id": "208",
+  "source_url": "https://www.runesdb.de/en/find/208",
+  "other_signa": [],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Neudingen/Baar, piece of wood",
+  "title_de": "Holzteil von Neudingen/Baar",
+  "object": {
+    "type": "tool/implement",
+    "object_type_en": "tool/implement",
+    "object_type_de": "Werkzeug/Gerät",
+    "material_type": null,
+    "material_type_en": null,
+    "material": null,
+    "material_en": null,
+    "material_de": null,
+    "find_place": {
+      "place": "Neudingen/Baar",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 47.9125,
+        "lon": 8.5705
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Archäologisches Landesmuseum Baden-Württemberg",
+    "lost": false
+  },
+  "dating": {
+    "text": "535-560",
+    "period": "early_runic",
+    "year_from": 535,
+    "year_to": 560,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "lbi ˈ imuba ˈ hamale ˈ bliþguþ ˈ uraitruna |",
+    "ornamental": false,
+    "certain_rune_count": 30,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "lbi ˈ imuba ˈ hamale ˈ bliþguþ ˈ uraitruna",
+            "cleaned": "lbi imuba hamale bliþguþ uraitruna",
+            "runes": "ᛚᛒᛁ ᛁᛗᚢᛒᚨ ᚺᚨᛗᚨᛚᛖ ᛒᛚᛁᚦᚷᚢᚦ ᚢᚱᚨᛁᛏᚱᚢᚾᚨ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "… Imba … Blīþgunþ schrieb die Runen.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "208",
+        "url": "https://www.runesdb.de/en/find/208",
+        "signum": "SG-85"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "… Imba … Blīþgunþ wrote the runes.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "208",
+        "url": "https://www.runesdb.de/en/find/208",
+        "signum": "SG-85"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Träger/Objektklasse/Objekttyp: Bei dem Holzstab handelt es sich wohl um einen Spinnrocken oder Flachsstock (s. Düwel et al. 2020, S. 434, 436f.). Externe Datierung/Datierungsart: Die gute Holzerhaltung ermöglichte eine dendrochronologische Untersuchung der Grabkammer von Grab 168. Die Grablege konnte so in die Periode AM II (± 535-560) datiert werden (Dendrodatum der Grabkammer: a. 543 ± 10 Jahre; s. Düwel et al. 2020, S. 434, 436).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "208",
+        "url": "https://www.runesdb.de/en/find/208",
+        "signum": "SG-85"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "lbi",
+      "span": {
+        "start": 0,
+        "end": 3
+      },
+      "normalised": "lbi",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "imuba",
+      "span": {
+        "start": 7,
+        "end": 12
+      },
+      "normalised": "imuba",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "hamale",
+      "span": {
+        "start": 16,
+        "end": 22
+      },
+      "normalised": "hamale",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "bliþguþ",
+      "span": {
+        "start": 26,
+        "end": 35
+      },
+      "normalised": "bliþguþ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "uraitruna",
+      "span": {
+        "start": 39,
+        "end": 48
+      },
+      "normalised": "uraitruna",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "format_version": 2,
+  "id": "ik-74",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "IK 74",
+  "source_id": "287",
+  "source_url": "https://www.runesdb.de/en/find/287",
+  "other_signa": [
+    "KJ103Anm1"
+  ],
+  "region_label": "Continental bracteate (IK)",
+  "title_en": "Heide, bracteate (B-type)",
+  "title_de": "Brakteat (B-Typ) von Heide",
+  "object": {
+    "type": "bracteate",
+    "object_type_en": "bracteate",
+    "object_type_de": "Brakteat",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "gold",
+    "material_en": "gold",
+    "material_de": "Gold",
+    "find_place": {
+      "place": "Heide",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 54.2,
+        "lon": 9.1
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "440-560",
+    "period": "early_runic",
+    "year_from": 440,
+    "year_to": 560,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "alu |",
+    "ornamental": false,
+    "certain_rune_count": 3,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "alu",
+            "cleaned": "alu",
+            "runes": "ᚨᛚᚢ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "alu.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "287",
+        "url": "https://www.runesdb.de/en/find/287",
+        "signum": "IK 74"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "alu.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "287",
+        "url": "https://www.runesdb.de/en/find/287",
+        "signum": "IK 74"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Fundort: Der Brakteat wird auch unter den Bezeichnungen \"Goldbracteat aus Holstein\" (Dietrich 1867, 15f.), \"Slesvig or Holstein\" (Stephens 1884, 171 [Nr. 16]) und \"Ditmarsken\" (NIæR I, 161) behandelt. Bugge (NIæR I) zitiert eine Mitteilung der damaligem Museumsdirektorin Johanna Mestorf: \"Den Fundort kann man mit Sicherheit nur angeben \"Ditmarschen\", die genaueren Angaben, z.B. in einem Grabhügel bei Heide, sind unverbürgt\". Aufbewahrungsort: Der Fund war zunächst im Besitz der Stadtbibliothek Hamburg, kam dann ins Hamburger Museum für Kunst und Gewerbe und gilt heute als verschollen, es existieren jedoch mehrere galvanische Abdrücke, beispielsweise in Hannover (ohne Inv.-Nr.) und Schleswig (KS 4681) (Mackeprang 1952, 178; Axboe et al. 1985, 135).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "287",
+        "url": "https://www.runesdb.de/en/find/287",
+        "signum": "IK 74"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "alu",
+      "span": {
+        "start": 0,
+        "end": 3
+      },
+      "normalised": "alu",
+      "links": [
+        {
+          "entry": "gem-pro/alu-1",
+          "kind": "direct",
+          "basis": "compound_guess",
+          "status": "proposed",
+          "matched_form": "alu",
+          "why": "matches Proto-Norse (gmq-pro) form ᚨᛚᚢ in Wiktionary; gmq-pro does not auto-accept for continental finds",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "287",
+              "signum": "IK 74",
+              "url": "https://www.runesdb.de/en/find/287"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Reconstruction:Proto-Germanic/alu",
+              "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/alu",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.10.01-3",
+              "term": "ᚨᛚᚢ",
+              "lang": "gmq-pro"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "format_version": 2,
+  "id": "sg-105",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-105",
+  "source_id": "160",
+  "source_url": "https://www.runesdb.de/en/find/160",
+  "other_signa": [
+    "KJ157",
+    "O38"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Schretzheim, bronze capsule",
+  "title_de": "Bronzekapsel von Schretzheim",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "bronze",
+    "material_en": "bronze",
+    "material_de": "Bronze",
+    "find_place": {
+      "place": "Schretzheim",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 48.591944,
+        "lon": 10.512222
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Stadt- und Hochstiftmuseum Dillingen",
+    "lost": false
+  },
+  "dating": {
+    "text": "560-610",
+    "period": "early_runic",
+    "year_from": 560,
+    "year_to": 610,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "alaguþ ˈ leuba ˈ de(d)un |\narog(i)sd |",
+    "ornamental": false,
+    "certain_rune_count": 21,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "alaguþ ˈ leuba ˈ de(d)un",
+            "cleaned": "alaguþ leuba de(d)un",
+            "runes": "ᚨᛚᚨᚷᚢᚦ ᛚᛖᚢᛒᚨ ᛞᛖ(ᛞ)ᚢᚾ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 22,
+                "end": 25
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "arog(i)sd",
+            "cleaned": "arog(i)sd",
+            "runes": "ᚨᚱᛟᚷ(ᛁ)ᛊᛞ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 4,
+                "end": 7
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Alagunþ [und] Leuba taten/machten - Arogīs ...",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "160",
+        "url": "https://www.runesdb.de/en/find/160",
+        "signum": "SG-105"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Alagunþ [and] Leuba did/made - Arogīs ...",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "160",
+        "url": "https://www.runesdb.de/en/find/160",
+        "signum": "SG-105"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Träger/Fundjahr/Weiterer Kontext: Die Bronzekapsel wurde 1892 gefunden, die Inschrift aber erst 1931 entdeckt; sie stammt (wie die Bügelfibel) aus dem Frauengrab 26. Bei dem zylindrischen Gegenstand (Ø 3, 2 cm) handelt es sich um eine Pyxis (Düwel/Nedoma 2004). Boden- und Deckelteil sind durch ein Scharnier miteinander verbunden. Er enthielt eine gelochte gelbe Perle und verdorrte Pflanzenreste (Koch 1977 I, 86). Externe Datierung: Die Bronzkapsel stammt, zusammen mit weiteren Beigaben (s. Bügelfibel von Schretzheim), aus Grab 26. Einen sicheren Anhaltspunkt für die Datierung des Grabs gibt das Fundensemble, insbesondere die beiden Münzabschläge einer Justinianmünze. Die Vorlage wurde ab 538 geprägt, war jedoch zum Zeitpunkt der Durchschläge bereits sehr abgegriffen. Die Kapsel aus Grab 26 von Schretzheim stammt nach Aussage der übrigen Beigaben bereits aus der zweiten Hälfte des 6. Jh.s (Koch 1977/1, 86). Das Grab selbst datiert in den Zeitraum zwischen 555 und 580.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "160",
+        "url": "https://www.runesdb.de/en/find/160",
+        "signum": "SG-105"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "alaguþ",
+      "span": {
+        "start": 0,
+        "end": 7
+      },
+      "normalised": "alaguþ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "leuba",
+      "span": {
+        "start": 11,
+        "end": 16
+      },
+      "normalised": "leuba",
+      "links": [
+        {
+          "entry": "gem-pro/leubaz-1",
+          "kind": "direct",
+          "basis": "compound_guess",
+          "status": "proposed",
+          "matched_form": "leuba",
+          "why": "priority review candidate for standalone continental word 'leuba'",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "160",
+              "signum": "SG-105",
+              "url": "https://www.runesdb.de/en/find/160"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "de(d)un",
+      "span": {
+        "start": 20,
+        "end": 27
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "arog(i)sd",
+      "span": {
+        "start": 30,
+        "end": 39
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

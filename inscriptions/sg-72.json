@@ -1,0 +1,144 @@
+{
+  "format_version": 2,
+  "id": "sg-72",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-72",
+  "source_id": "140",
+  "source_url": "https://www.runesdb.de/en/find/140",
+  "other_signa": [
+    "KJ139"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Liebenau, disc",
+  "title_de": "Scheibe von Liebenau",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Liebenau",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 52.6,
+        "lon": 9.1
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Landesmuseum Hannover",
+    "lost": false
+  },
+  "dating": {
+    "text": "400-450",
+    "period": "early_runic",
+    "year_from": 400,
+    "year_to": 450,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "ra(1-? i) |\n(ar) |",
+    "ornamental": false,
+    "certain_rune_count": 2,
+    "certainty_note": "Only 2 runes are read with certainty in the source.",
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ra(1-? i)",
+            "cleaned": "ra(1-? i)",
+            "runes": "ᚱᚨ(… ᛁ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 2,
+                "end": 9
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "(ar)",
+            "cleaned": "(ar)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: s. Düwel et al. (2020, S. 378, 380)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "140",
+        "url": "https://www.runesdb.de/en/find/140",
+        "signum": "SG-72"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "ra(1-? i)",
+      "span": {
+        "start": 0,
+        "end": 9
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "(ar)",
+      "span": {
+        "start": 12,
+        "end": 16
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

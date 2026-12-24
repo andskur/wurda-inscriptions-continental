@@ -1,0 +1,164 @@
+{
+  "format_version": 2,
+  "id": "sg-70",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-70",
+  "source_id": "449",
+  "source_url": "https://www.runesdb.de/en/find/449",
+  "other_signa": [],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Lauchheim, Gewann Wasserfurche, disc brooch",
+  "title_de": "Scheibenfibel von Lauchheim, Gewann Wasserfurche",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Lauchheim",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 48.86,
+        "lon": 10.25
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Zentrales Fundarchiv Rastatt/Landesamt für Denkmalpflege im Regierungspräsidium Stuttgart, Dienstsitz in Esslingen",
+    "lost": false
+  },
+  "dating": {
+    "text": "585-610",
+    "period": "early_runic",
+    "year_from": 585,
+    "year_to": 610,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "moto |",
+    "ornamental": false,
+    "certain_rune_count": 4,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "moto",
+            "cleaned": "moto",
+            "runes": "ᛗᛟᛏᛟ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Mōt(t)o",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "449",
+        "url": "https://www.runesdb.de/en/find/449",
+        "signum": "SG-70"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: s. Düwel et al. (2020, S. 370f.) Material: \"Grundplatte (Ag) mit überstehendem, gekerbtem Rand; Randfassung (Ag, mit Vergoldung). Stegwerk mit gewaffelter Goldfolie und planen Almandineinlagen\" (vgl. Lauchheim III, 1, Katalog der Gräber 601-900, Text; Höke et al. 2020, 181).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "449",
+        "url": "https://www.runesdb.de/en/find/449",
+        "signum": "SG-70"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "moto",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": "moto",
+      "links": [
+        {
+          "entry": "gem-pro/mota-1",
+          "kind": "direct",
+          "basis": "analyser",
+          "status": "proposed",
+          "matched_form": "moto",
+          "why": "wurda analyse (pack, Case=Acc|Number=Plur)",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "449",
+              "signum": "SG-70",
+              "url": "https://www.runesdb.de/en/find/449"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda analyse",
+              "version": "0.6.0"
+            }
+          ]
+        },
+        {
+          "entry": "gem-pro/moto-1",
+          "kind": "direct",
+          "basis": "reader",
+          "status": "proposed",
+          "matched_form": "moto",
+          "why": "wurda read (rune_key_lemma, candidate mōtō)",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "449",
+              "signum": "SG-70",
+              "url": "https://www.runesdb.de/en/find/449"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda read",
+              "version": "0.6.0"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

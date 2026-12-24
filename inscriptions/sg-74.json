@@ -1,0 +1,133 @@
+{
+  "format_version": 2,
+  "id": "sg-74",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-74",
+  "source_id": "398",
+  "source_url": "https://www.runesdb.de/en/find/398",
+  "other_signa": [
+    "NOR2002;12f",
+    "NoR 17"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Maisach, strap-end",
+  "title_de": "Riemenzunge von Maisach",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Maisach",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 48.216667,
+        "lon": 11.266667
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Museum Fürstenfeldbruck",
+    "lost": false
+  },
+  "dating": {
+    "text": "610-640",
+    "period": "early_runic",
+    "year_from": 610,
+    "year_to": 640,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "idraot ˈ (f)[0-?] |",
+    "ornamental": false,
+    "certain_rune_count": 6,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "idraot ˈ (f)[0-?]",
+            "cleaned": "idraot (f)[0-?]",
+            "runes": "ᛁᛞᚱᚨᛟᛏ (ᚠ)…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 10,
+                "end": 13
+              },
+              {
+                "kind": "lacuna",
+                "start": 13,
+                "end": 18
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: s. Düwel et al. (2020, S. 388f.)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "398",
+        "url": "https://www.runesdb.de/en/find/398",
+        "signum": "SG-74"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "idraot",
+      "span": {
+        "start": 0,
+        "end": 6
+      },
+      "normalised": "idraot",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "(f)[0-?]",
+      "span": {
+        "start": 10,
+        "end": 18
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

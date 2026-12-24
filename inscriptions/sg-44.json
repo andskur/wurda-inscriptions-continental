@@ -1,0 +1,156 @@
+{
+  "format_version": 2,
+  "id": "sg-44",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-44",
+  "source_id": "194",
+  "source_url": "https://www.runesdb.de/en/find/194",
+  "other_signa": [
+    "O20"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Griesheim, bow brooch",
+  "title_de": "Bügelfibel von Griesheim",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Griesheim",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 49.866667,
+        "lon": 8.55
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Landesamt für Denkmalpflege Hessen, Außenstelle Darmstadt",
+    "lost": false
+  },
+  "dating": {
+    "text": "560-610",
+    "period": "early_runic",
+    "year_from": 560,
+    "year_to": 610,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "kolo ˈ |\nagilaþruþ |",
+    "ornamental": false,
+    "certain_rune_count": 13,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "kolo ˈ",
+            "cleaned": "kolo",
+            "runes": "ᚲᛟᛚᛟ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "agilaþruþ",
+            "cleaned": "agilaþruþ",
+            "runes": "ᚨᚷᛁᛚᚨᚦᚱᚢᚦ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Kolo - Agilaþrūþ.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "194",
+        "url": "https://www.runesdb.de/en/find/194",
+        "signum": "SG-44"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Kolo - Agilaþrūþ.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "194",
+        "url": "https://www.runesdb.de/en/find/194",
+        "signum": "SG-44"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: s. Düwel et al. (2020, S. 240, 242f.)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "194",
+        "url": "https://www.runesdb.de/en/find/194",
+        "signum": "SG-44"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "kolo",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": "kolo",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "agilaþruþ",
+      "span": {
+        "start": 10,
+        "end": 21
+      },
+      "normalised": "agilaþruþ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

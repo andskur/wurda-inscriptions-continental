@@ -1,0 +1,255 @@
+{
+  "format_version": 2,
+  "id": "kj6",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "KJ6",
+  "source_id": "178",
+  "source_url": "https://www.runesdb.de/en/find/178",
+  "other_signa": [
+    "O10"
+  ],
+  "region_label": "Continental early runic (KJ)",
+  "title_en": "Charnay, bow brooch",
+  "title_de": "Bügelfibel von Charnay",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Charnay",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 46.939444,
+        "lon": 5.093611
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Musée d’Archéologie nationale",
+    "lost": false
+  },
+  "dating": {
+    "text": "560-590",
+    "period": "early_runic",
+    "year_from": 560,
+    "year_to": 590,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "fuþarkgwhnijïpzstbem |\nˈ uþf(1?)þai ˈ id |\ndan ˈ (l)iano |\nïia |\n(1?)r |",
+    "ornamental": false,
+    "certain_rune_count": 39,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "fuþarkgwhnijïpzstbem",
+            "cleaned": "fuþarkgwhnijïpzstbem",
+            "runes": "ᚠᚢᚦᚨᚱᚲᚷᚹᚺᚾᛁᛃᛇᛈᛉᛊᛏᛒᛖᛗ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "ˈ uþf(1?)þai ˈ id",
+            "cleaned": "uþf(1?)þai id",
+            "runes": "ᚢᚦᚠ…ᚦᚨᛁ ᛁᛞ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 7,
+                "end": 11
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "dan ˈ (l)iano",
+            "cleaned": "dan (l)iano",
+            "runes": "ᛞᚨᚾ (ᛚ)ᛁᚨᚾᛟ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 7,
+                "end": 10
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "text": "ïia",
+            "cleaned": "ïia",
+            "runes": "ᛇᛁᚨ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 4,
+            "text": "(1?)r",
+            "cleaned": "(1?)r",
+            "runes": "…ᚱ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "fuþarkgwhnijïpzstbem …",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "178",
+        "url": "https://www.runesdb.de/en/find/178",
+        "signum": "KJ6"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "fuþarkgwhnijïpzstbem …",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "178",
+        "url": "https://www.runesdb.de/en/find/178",
+        "signum": "KJ6"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "fuþarkgwhnijïpzstbem",
+      "span": {
+        "start": 0,
+        "end": 22
+      },
+      "normalised": "fuþarkgwhnijïpzstbem",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "uþf(1?)þai",
+      "span": {
+        "start": 28,
+        "end": 40
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "id",
+      "span": {
+        "start": 44,
+        "end": 46
+      },
+      "normalised": "id",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "dan",
+      "span": {
+        "start": 49,
+        "end": 52
+      },
+      "normalised": "dan",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "(l)iano",
+      "span": {
+        "start": 56,
+        "end": 63
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "ïia",
+      "span": {
+        "start": 66,
+        "end": 70
+      },
+      "normalised": "ïia",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "(1?)r",
+      "span": {
+        "start": 73,
+        "end": 78
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

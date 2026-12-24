@@ -1,0 +1,193 @@
+{
+  "format_version": 2,
+  "id": "erofris-nl-7",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "EROFris-NL-7",
+  "source_id": "707",
+  "source_url": "https://www.runesdb.de/en/find/707",
+  "other_signa": [
+    "OFRC21",
+    "05335"
+  ],
+  "region_label": "Continental North Sea / Frisian (EROFris)",
+  "title_en": "Rasquert, sword handle",
+  "title_de": "Schwertgriff von Rasquert",
+  "object": {
+    "type": "weapon/weapon accessories",
+    "object_type_en": "weapon/weapon accessories",
+    "object_type_de": "Waffe/Waffenzubehör",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "bone",
+    "material_en": "bone",
+    "material_de": "Knochen",
+    "find_place": {
+      "place": "Rasquert",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.367778,
+        "lon": 6.516667
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Openluchtmuseum Het Hoogeland",
+    "lost": false
+  },
+  "dating": {
+    "text": "700-900",
+    "period": "early_runic",
+    "year_from": 700,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(ekumæditok)a‖[.]u[..]wi",
+    "ornamental": false,
+    "certain_rune_count": 4,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(ekumæditok)a",
+            "cleaned": "(ekumæditok)a",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "frisian_or_non_elder_futhark_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 13
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[.]u[..]wi",
+            "cleaned": "[.]u[..]wi",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "frisian_or_non_elder_futhark_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "kind": "lacuna",
+                "start": 4,
+                "end": 8
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "I, Umae...",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "707",
+        "url": "https://www.runesdb.de/en/find/707",
+        "signum": "EROFris-NL-7"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Ich, Umae...",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "707",
+        "url": "https://www.runesdb.de/en/find/707",
+        "signum": "EROFris-NL-7"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Transliteration und Übersetzung: Siehe Kaiser (2021: 371). Datierungsart/Ext.Datierung: Looijenga/Van Es (1991:152) datieren das Objekt stilistisch zur zweiten Hälfte des 8. Jh bis zum 9. Jh. Dabei gehen sie davon aus, dass es zu karolingischen Zeiten hergestellt wurde. Im Vergleich dazu wird das Arum Schwert zum 6.-7- Jh. durch Boeles (1951:348), basierend auf den Runenformen, datiert. Gysseling (1980:18; ?8.-9. Jh.), Quak (1990:363; 9. Jh.) und Looijenga (1996:95, 2003:316; spätes 8. Jh.) präsentieren Datierungen ohne Kommentar. Objekttyp: Die Funktion des Schwertes wird als symbolisch gesehen. Mit Bezug auf Looijenga/Van Es (1991:152) listet Kaiser mehrere Möglichkeiten des Gebrauchs, entweder als Statussymbol, Amulett, magisches Objekt oder eine Kombination daraus; möglich sei auch eine Funktion als Webschwert, wobei hier die Form dagegen spreche.(Kaiser 2021).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "707",
+        "url": "https://www.runesdb.de/en/find/707",
+        "signum": "EROFris-NL-7"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration and Translation: cf. Kaiser (2021: 371) Dating type/Ext. Dating: Looijenga/Van Es (1991:152) date the object stylistically to the second half of the 8th to the 9th century, assuming that it was manufactured in Carolingian times. In comparison, the wooden sword from Arum is dated to the 6th-7th centuries by Boeles (1951:348), based on the rune-forms. Datings without comment are presented by Gysseling (1980:18; ?8th-9th centuries), Quak (1990:363; 9th century) and Looijenga (1996:95, 2003:316; late 8th century). Type of object: The sword's function is commonly regarded as symbolic. With reference to Looijenga/Van Es (1991:152) Kaiser lists\"several uses, either as a status-symbol, an amulet, a magical object or a combination of all these\", adding, \"It might have had a profane function as a weaving sword, but the form seems to contradict this.\" (Kaiser 2021.)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "707",
+        "url": "https://www.runesdb.de/en/find/707",
+        "signum": "EROFris-NL-7"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(ekumæditok)a",
+      "span": {
+        "start": 0,
+        "end": 14
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "B",
+      "raw": "[.]u[..]wi",
+      "span": {
+        "start": 17,
+        "end": 27
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

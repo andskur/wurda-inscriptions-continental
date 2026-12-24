@@ -1,0 +1,126 @@
+{
+  "format_version": 2,
+  "id": "sg-11",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-11",
+  "source_id": "163",
+  "source_url": "https://www.runesdb.de/en/find/163",
+  "other_signa": [
+    "KJ160",
+    "O3"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Balingen, disc brooch",
+  "title_de": "Scheibenfibel von Balingen",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Balingen",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 48.266667,
+        "lon": 8.85
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Landesmuseum Württemberg",
+    "lost": false
+  },
+  "dating": {
+    "text": "585-610",
+    "period": "early_runic",
+    "year_from": 585,
+    "year_to": 610,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "a(suz)dnloam(1?)lu(k) |",
+    "ornamental": false,
+    "certain_rune_count": 9,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "a(suz)dnloam(1?)lu(k)",
+            "cleaned": "a(suz)dnloam(1?)lu(k)",
+            "runes": "ᚨ(ᛊᚢᛉ)ᛞᚾᛚᛟᚨᛗ…ᛚᚢ(ᚲ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 1,
+                "end": 6
+              },
+              {
+                "kind": "unreadable",
+                "start": 12,
+                "end": 16
+              },
+              {
+                "kind": "uncertain",
+                "start": 18,
+                "end": 21
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: s. Düwel et al. (2020, S. 69f.)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "163",
+        "url": "https://www.runesdb.de/en/find/163",
+        "signum": "SG-11"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "a(suz)dnloam(1?)lu(k)",
+      "span": {
+        "start": 0,
+        "end": 21
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "format_version": 2,
+  "id": "sg-53",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-53",
+  "source_id": "241",
+  "source_url": "https://www.runesdb.de/en/find/241",
+  "other_signa": [
+    "O26"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Hohenstadt, bow brooch",
+  "title_de": "Bügelfibel von Hohenstadt",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Hohenstadt",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 48.55,
+        "lon": 9.666667
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Landesmuseum Württemberg",
+    "lost": false
+  },
+  "dating": {
+    "text": "560-585",
+    "period": "early_runic",
+    "year_from": 560,
+    "year_to": 585,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(2? nhsig)ll |\n(1Z) |\n(1Z) |\n(1Z) |\n(1Z) |\n(1Z) |",
+    "ornamental": false,
+    "certain_rune_count": 2,
+    "certainty_note": "Only 2 runes are read with certainty in the source.",
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(2? nhsig)ll",
+            "cleaned": "(2? nhsig)ll",
+            "runes": "(… ᚾᚺᛊᛁᚷ)ᛚᛚ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 10
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "(1Z)",
+            "cleaned": "(1Z)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 2,
+            "text": "(1Z)",
+            "cleaned": "(1Z)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 3,
+            "text": "(1Z)",
+            "cleaned": "(1Z)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 4,
+            "text": "(1Z)",
+            "cleaned": "(1Z)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 5,
+            "text": "(1Z)",
+            "cleaned": "(1Z)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: s. Düwel et al. (2020, S. 284ff.)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "241",
+        "url": "https://www.runesdb.de/en/find/241",
+        "signum": "SG-53"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(2? nhsig)ll",
+      "span": {
+        "start": 0,
+        "end": 12
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "(1Z)",
+      "span": {
+        "start": 15,
+        "end": 19
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "non_lexical"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "(1Z)",
+      "span": {
+        "start": 22,
+        "end": 26
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "non_lexical"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "(1Z)",
+      "span": {
+        "start": 29,
+        "end": 33
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "non_lexical"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "(1Z)",
+      "span": {
+        "start": 36,
+        "end": 40
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "non_lexical"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "(1Z)",
+      "span": {
+        "start": 43,
+        "end": 47
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "non_lexical"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

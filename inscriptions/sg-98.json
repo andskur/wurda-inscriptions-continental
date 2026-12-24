@@ -1,0 +1,285 @@
+{
+  "format_version": 2,
+  "id": "sg-98",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-98",
+  "source_id": "377",
+  "source_url": "https://www.runesdb.de/en/find/377",
+  "other_signa": [
+    "NOR1997;19",
+    "NoR 12"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Pforzen, ivory ring",
+  "title_de": "Einfassungsring von Pforzen",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "ivory",
+    "material_en": "ivory",
+    "material_de": "Elfenbein",
+    "find_place": {
+      "place": "Pforzen",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 47.933333,
+        "lon": 10.616667
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Archäologische Staatssammlung",
+    "lost": false
+  },
+  "dating": {
+    "text": "585-610",
+    "period": "early_runic",
+    "year_from": 585,
+    "year_to": 610,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "[0-?](1? e) ˈ aodliþ ˈ urait ˈ runa ˈ |\n(1?)l(u)(1?u) ˈ gisali [0-?] |",
+    "ornamental": false,
+    "certain_rune_count": 22,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[0-?](1? e) ˈ aodliþ ˈ urait ˈ runa ˈ",
+            "cleaned": "[0-?](1? e) aodliþ urait runa",
+            "runes": "…(… ᛖ) ᚨᛟᛞᛚᛁᚦ ᚢᚱᚨᛁᛏ ᚱᚢᚾᚨ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 5
+              },
+              {
+                "kind": "uncertain",
+                "start": 5,
+                "end": 11
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "(1?)l(u)(1?u) ˈ gisali [0-?]",
+            "cleaned": "(1?)l(u)(1?u) gisali [0-?]",
+            "runes": "…ᛚ(ᚢ)(…ᚢ) ᚷᛁᛊᚨᛚᛁ …",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 4
+              },
+              {
+                "kind": "uncertain",
+                "start": 5,
+                "end": 8
+              },
+              {
+                "kind": "uncertain",
+                "start": 8,
+                "end": 13
+              },
+              {
+                "kind": "lacuna",
+                "start": 24,
+                "end": 29
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "… Aodlinþ schrieb die Runen. … Gisali",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "377",
+        "url": "https://www.runesdb.de/en/find/377",
+        "signum": "SG-98"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "… Aodlinþ wrote the runes. … Gisali",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "377",
+        "url": "https://www.runesdb.de/en/find/377",
+        "signum": "SG-98"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Aufbewahrungsort: Früheren Angaben zufolge befanden sich die Funde aus Pforzen im Römischen Museum Kempten. Dieses wurde 2015 wegen Renovierungsarbeiten geschlossen, der Verbleib der Funde aus Pforzen ist unbekannt. Externe Datierung: s. Düwel et al. (2020, S. 524f.)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "377",
+        "url": "https://www.runesdb.de/en/find/377",
+        "signum": "SG-98"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "[0-?](1? e)",
+      "span": {
+        "start": 0,
+        "end": 11
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "aodliþ",
+      "span": {
+        "start": 15,
+        "end": 22
+      },
+      "normalised": "aodliþ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "urait",
+      "span": {
+        "start": 26,
+        "end": 31
+      },
+      "normalised": "urait",
+      "links": [
+        {
+          "entry": "gem-pro/writana-1",
+          "kind": "direct",
+          "basis": "compound_guess",
+          "status": "proposed",
+          "matched_form": "urait",
+          "why": "priority review candidate for standalone continental word 'urait'",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "377",
+              "signum": "SG-98",
+              "url": "https://www.runesdb.de/en/find/377"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "runa",
+      "span": {
+        "start": 35,
+        "end": 39
+      },
+      "normalised": "runa",
+      "links": [
+        {
+          "entry": "gem-pro/runo-1",
+          "kind": "direct",
+          "basis": "compound_guess",
+          "status": "proposed",
+          "matched_form": "runa",
+          "why": "priority review candidate for standalone continental word 'runa'",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "377",
+              "signum": "SG-98",
+              "url": "https://www.runesdb.de/en/find/377"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "(1?)l(u)(1?u)",
+      "span": {
+        "start": 45,
+        "end": 58
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "gisali",
+      "span": {
+        "start": 62,
+        "end": 68
+      },
+      "normalised": "gisali",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "[0-?]",
+      "span": {
+        "start": 69,
+        "end": 74
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

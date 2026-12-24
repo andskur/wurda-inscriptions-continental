@@ -1,0 +1,116 @@
+{
+  "format_version": 2,
+  "id": "sg-63",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-63",
+  "source_id": "374",
+  "source_url": "https://www.runesdb.de/en/find/374",
+  "other_signa": [
+    "NOR1996;13",
+    "NoR 11"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Kirchheim unter Teck, disc brooch",
+  "title_de": "Scheibenfibel von Kirchheim unter Teck",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Kirchheim unter Teck",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 48.65,
+        "lon": 9.45
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Landesmuseum Württemberg",
+    "lost": false
+  },
+  "dating": {
+    "text": "585-610",
+    "period": "early_runic",
+    "year_from": 585,
+    "year_to": 610,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "ar(1?)gis |",
+    "ornamental": false,
+    "certain_rune_count": 5,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ar(1?)gis",
+            "cleaned": "ar(1?)gis",
+            "runes": "ᚨᚱ…ᚷᛁᛊ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 2,
+                "end": 6
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: s. Düwel et al. (2020, S. 337f.)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "374",
+        "url": "https://www.runesdb.de/en/find/374",
+        "signum": "SG-63"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "ar(1?)gis",
+      "span": {
+        "start": 0,
+        "end": 9
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

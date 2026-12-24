@@ -1,0 +1,196 @@
+{
+  "format_version": 2,
+  "id": "sg-97",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-97",
+  "source_id": "201",
+  "source_url": "https://www.runesdb.de/en/find/201",
+  "other_signa": [
+    "NOR1993;10f",
+    "NoR 8"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Pforzen, buckle",
+  "title_de": "Schnalle von Pforzen",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Pforzen",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 47.933333,
+        "lon": 10.616667
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Archäologische Staatssammlung",
+    "lost": false
+  },
+  "dating": {
+    "text": "585-610",
+    "period": "early_runic",
+    "year_from": 585,
+    "year_to": 610,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "aigilandiaïlrun ˈ (1Z) |\nltahugasokun |",
+    "ornamental": false,
+    "certain_rune_count": 27,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "aigilandiaïlrun ˈ (1Z)",
+            "cleaned": "aigilandiaïlrun (1Z)",
+            "runes": "ᚨᛁᚷᛁᛚᚨᚾᛞᛁᚨᛇᛚᚱᚢᚾ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "ltahugasokun",
+            "cleaned": "ltahugasokun",
+            "runes": "ᛚᛏᚨᚺᚢᚷᚨᛊᛟᚲᚢᚾ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Aigil und Ailrun …",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "201",
+        "url": "https://www.runesdb.de/en/find/201",
+        "signum": "SG-97"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Aigil and Ailrun …",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "201",
+        "url": "https://www.runesdb.de/en/find/201",
+        "signum": "SG-97"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Aufbewahrungsort: Früheren Angaben zufolge befanden sich die Funde aus Pforzen im Römischen Museum Kempten. Dieses wurde 2015 wegen Renovierungsarbeiten geschlossen, der Verbleib der Funde aus Pforzen ist unbekannt. Externe Datierung: s. Düwel et al. (2020, S. 511, 513)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "201",
+        "url": "https://www.runesdb.de/en/find/201",
+        "signum": "SG-97"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "aigilandiaïlrun",
+      "span": {
+        "start": 0,
+        "end": 16
+      },
+      "normalised": "aigilandiaïlrun",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "(1Z)",
+      "span": {
+        "start": 20,
+        "end": 24
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "non_lexical"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "ltahugasokun",
+      "span": {
+        "start": 27,
+        "end": 39
+      },
+      "normalised": "ltahugasokun",
+      "links": [
+        {
+          "entry": "gem-pro/gasakana-1",
+          "kind": "compound",
+          "basis": "compound_guess",
+          "status": "proposed",
+          "matched_form": "ltahugasokun",
+          "why": "embedded form 'gasokun' matches goh ᚷᚨᛊᛟᚲᚢᚾ in Wiktionary",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "201",
+              "signum": "SG-97",
+              "url": "https://www.runesdb.de/en/find/201"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Reconstruction:Proto-Germanic/gasakaną",
+              "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/gasakan%C4%85",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.10.01-3",
+              "term": "ᚷᚨᛊᛟᚲᚢᚾ",
+              "lang": "goh"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

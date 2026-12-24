@@ -1,0 +1,113 @@
+{
+  "format_version": 2,
+  "id": "sg-94",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-94",
+  "source_id": "209",
+  "source_url": "https://www.runesdb.de/en/find/209",
+  "other_signa": [],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Oettingen, disc brooch",
+  "title_de": "Scheibenfibel von Oettingen",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Oettingen",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 48.95,
+        "lon": 10.6
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Heimatmuseum Oettingen",
+    "lost": false
+  },
+  "dating": {
+    "text": "560-585",
+    "period": "early_runic",
+    "year_from": 560,
+    "year_to": 585,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(1-2?)ijabirg |",
+    "ornamental": false,
+    "certain_rune_count": 7,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(1-2?)ijabirg",
+            "cleaned": "(1-2?)ijabirg",
+            "runes": "…ᛁᛃᚨᛒᛁᚱᚷ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 6
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: s. Düwel et al. (2020, S. 490ff.)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "209",
+        "url": "https://www.runesdb.de/en/find/209",
+        "signum": "SG-94"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(1-2?)ijabirg",
+      "span": {
+        "start": 0,
+        "end": 13
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

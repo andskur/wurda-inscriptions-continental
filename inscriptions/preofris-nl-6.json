@@ -1,0 +1,146 @@
+{
+  "format_version": 2,
+  "id": "preofris-nl-6",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "PreOFris-NL-6",
+  "source_id": "706",
+  "source_url": "https://www.runesdb.de/en/find/706",
+  "other_signa": [
+    "OFRC10",
+    "N14787"
+  ],
+  "region_label": "Continental North Sea / Frisian (PreOFris)",
+  "title_en": "Harlingen, solidus",
+  "title_de": "Solidus von Harlingen",
+  "object": {
+    "type": "coin",
+    "object_type_en": "coin",
+    "object_type_de": "Münze",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "gold",
+    "material_en": "gold",
+    "material_de": "Gold",
+    "find_place": {
+      "place": "Harlingen",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.173611,
+        "lon": 5.424444
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Fries Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "575-625",
+    "period": "early_runic",
+    "year_from": 575,
+    "year_to": 625,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "hᴀdᴀ",
+    "ornamental": false,
+    "certain_rune_count": 4,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "hᴀdᴀ",
+            "cleaned": "hᴀdᴀ",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "frisian_or_non_elder_futhark_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "PN Had(d)a",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "706",
+        "url": "https://www.runesdb.de/en/find/706",
+        "signum": "PreOFris-NL-6"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "PN Had(d)a",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "706",
+        "url": "https://www.runesdb.de/en/find/706",
+        "signum": "PreOFris-NL-6"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Kontext: Vgl. Kaiser (2021: 231) zur Unklarheit über den genauen Fundort.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "706",
+        "url": "https://www.runesdb.de/en/find/706",
+        "signum": "PreOFris-NL-6"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Context: cf. Kaiser (2021: 231) on the uncertainty of the find-circumstances.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "706",
+        "url": "https://www.runesdb.de/en/find/706",
+        "signum": "PreOFris-NL-6"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "hᴀdᴀ",
+      "span": {
+        "start": 0,
+        "end": 8
+      },
+      "normalised": "hᴀdᴀ",
+      "links": [],
+      "unlinked_reason": "non_elder_futhark"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

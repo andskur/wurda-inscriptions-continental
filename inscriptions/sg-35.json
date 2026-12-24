@@ -1,0 +1,134 @@
+{
+  "format_version": 2,
+  "id": "sg-35",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-35",
+  "source_id": "142",
+  "source_url": "https://www.runesdb.de/en/find/142",
+  "other_signa": [
+    "KJ141",
+    "O17"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Friedberg, disc brooch",
+  "title_de": "Scheibenfibel von Friedberg",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Friedberg",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 50.333333,
+        "lon": 8.75
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "560-585",
+    "period": "early_runic",
+    "year_from": 560,
+    "year_to": 585,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "þuruþhild |",
+    "ornamental": false,
+    "certain_rune_count": 9,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "þuruþhild",
+            "cleaned": "þuruþhild",
+            "runes": "ᚦᚢᚱᚢᚦᚺᛁᛚᛞ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Þrūþhild.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "142",
+        "url": "https://www.runesdb.de/en/find/142",
+        "signum": "SG-35"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Þrūþhild.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "142",
+        "url": "https://www.runesdb.de/en/find/142",
+        "signum": "SG-35"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Aufbewahrungsort: Die Fibel befand sich früher im Hessischen Landesmuseum Darmstadt, ist dort aber seit dem Krieg verschollen; vermutlich ist sie in der Brandnacht im September 1944 mit verbrannt (briefl. Auskunft des Museums). Externe Datierung/Provenienz: Die Fibel ist wahrscheinlich fränkischen Ursprungs und stammt aus der zweiten Hälfte bzw. dem Ende des 6. Jh.s. Sie gehört zu einer Gruppe teils entwickelter und teils später Scheibenfibeln, die in der Zeit zwischen dem zweiten Viertel des 6. Jh.s und den Jahren um 600 in die Gräber gelangte (Martin 2004, 180, s. auch Düwel et al. 2020, S. 201).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "142",
+        "url": "https://www.runesdb.de/en/find/142",
+        "signum": "SG-35"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "þuruþhild",
+      "span": {
+        "start": 0,
+        "end": 11
+      },
+      "normalised": "þuruþhild",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

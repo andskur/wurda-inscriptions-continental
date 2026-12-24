@@ -1,0 +1,193 @@
+{
+  "format_version": 2,
+  "id": "erofris-nl-15",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "EROFris-NL-15",
+  "source_id": "715",
+  "source_url": "https://www.runesdb.de/en/find/715",
+  "other_signa": [
+    "OFRC23",
+    "31-39"
+  ],
+  "region_label": "Continental North Sea / Frisian (EROFris)",
+  "title_en": "Hantum, bone plate",
+  "title_de": "Knochenplatte von Hantum",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "ivory",
+    "material_en": "ivory",
+    "material_de": "Elfenbein",
+    "find_place": {
+      "place": "Hantum",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.3625,
+        "lon": 5.963889
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Fries Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "700-900",
+    "period": "early_runic",
+    "year_from": 700,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "](*):æhæ:k[‖[.]BA",
+    "ornamental": false,
+    "certain_rune_count": 4,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "](*):æhæ:k[",
+            "cleaned": "](*):æhæ:k[",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "frisian_or_non_elder_futhark_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 1,
+                "end": 4
+              },
+              {
+                "kind": "lacuna",
+                "start": 12,
+                "end": 13
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[.]BA",
+            "cleaned": "[.]BA",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "contains_latin_letters",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Ich, Æhæ.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "715",
+        "url": "https://www.runesdb.de/en/find/715",
+        "signum": "EROFris-NL-15"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "I, Æhæ.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "715",
+        "url": "https://www.runesdb.de/en/find/715",
+        "signum": "EROFris-NL-15"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Transliteration: modifiziert nach Kaiser (2021: 390) Übersetzung: vorafries. PN Æhæ, ōn-Stamm, Nom. Sg. Fem. + Pers.. Pron.. ek ‘I, Æhæ,’ (Kaiser 2021) oder PN Nom. Sg. Mask. n-Stamm (Looijenga 2003: 316); Falls die Inschrift ca. 550-600 geschrieben wurde, dann muss die Inschrift einen femininen Namen repräsentieren, weil die Endung des Nom. Sg. Mask. n-Stamm /ɔ/ war (Waxenberger 2018).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "715",
+        "url": "https://www.runesdb.de/en/find/715",
+        "signum": "EROFris-NL-15"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration: based on Kaiser (f2ß021:390) Translation: Pre-OFris PN Æhæ, ōn-stem, nsf. pers. pron. ek ‘I, Æhæ,’ (Kaier 2021) or nsm. (Looijenga 2003: 316). A feminine noun is more likely if the inscription was written 550-600, as the ending of the nsm. of the n-stems was /ɔ/ (Waxenberger 2018).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "715",
+        "url": "https://www.runesdb.de/en/find/715",
+        "signum": "EROFris-NL-15"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(*):æhæ:k[",
+      "span": {
+        "start": 1,
+        "end": 13
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 1,
+      "section": "B",
+      "raw": "[.]BA",
+      "span": {
+        "start": 16,
+        "end": 21
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

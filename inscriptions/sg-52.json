@@ -1,0 +1,133 @@
+{
+  "format_version": 2,
+  "id": "sg-52",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-52",
+  "source_id": "156",
+  "source_url": "https://www.runesdb.de/en/find/156",
+  "other_signa": [
+    "KJ154",
+    "O25"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Herbrechtingen, bow brooch",
+  "title_de": "Bügelfibel von Herbrechtingen",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Herbrechtingen",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 48.6333,
+        "lon": 10.166666
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Germanisches Nationalmuseum",
+    "lost": false
+  },
+  "dating": {
+    "text": "550-610",
+    "period": "early_runic",
+    "year_from": 550,
+    "year_to": 610,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "fþae |\n(1Z) |",
+    "ornamental": false,
+    "certain_rune_count": 4,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "fþae",
+            "cleaned": "fþae",
+            "runes": "ᚠᚦᚨᛖ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "(1Z)",
+            "cleaned": "(1Z)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: Die Bügelfibel stammt, zusammen mit anderen Beigaben, aus einem reich ausgestatteten Frauengrab, das wahrscheinlich in das letzte Drittel des 6. Jh.s datiert (Quast 1999, 396). Durch die kaum abgenutzten Münzanhänger in dem Grab ist auch eine Datierung in die Mitte oder das dritte Viertel des 6. Jh.s denkbar (Martin 2004, 179).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "156",
+        "url": "https://www.runesdb.de/en/find/156",
+        "signum": "SG-52"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "fþae",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": "fþae",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "(1Z)",
+      "span": {
+        "start": 8,
+        "end": 12
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "non_lexical"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

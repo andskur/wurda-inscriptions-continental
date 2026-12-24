@@ -1,0 +1,130 @@
+{
+  "format_version": 2,
+  "id": "sg-90",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-90",
+  "source_id": "239",
+  "source_url": "https://www.runesdb.de/en/find/239",
+  "other_signa": [
+    "O35"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Oberflacht, Sieblöffel",
+  "title_de": "Sieblöffel von Oberflacht",
+  "object": {
+    "type": "tool/implement",
+    "object_type_en": "tool/implement",
+    "object_type_de": "Werkzeug/Gerät",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Oberflacht",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 48.016667,
+        "lon": 8.733333
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "560-610",
+    "period": "early_runic",
+    "year_from": 560,
+    "year_to": 610,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(2-?)(1?)a(1?)du(1-2?)þafd |",
+    "ornamental": false,
+    "certain_rune_count": 7,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(2-?)(1?)a(1?)du(1-2?)þafd",
+            "cleaned": "(2-?)(1?)a(1?)du(1-2?)þafd",
+            "runes": "……ᚨ…ᛞᚢ…ᚦᚨᚠᛞ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 5
+              },
+              {
+                "kind": "unreadable",
+                "start": 5,
+                "end": 9
+              },
+              {
+                "kind": "unreadable",
+                "start": 10,
+                "end": 14
+              },
+              {
+                "kind": "unreadable",
+                "start": 16,
+                "end": 22
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Inschrift: Die erste Lesung der Inschrift erfolgte durch Jänichen (1967a, 237), der jedoch der Runenfolge keinen Sinn abgewinnen konnte. Eine Neulesung der Runenfolge als: g(b)a ? du(l)þafd | und einen ersten Deutungsversuch legte wenige Jahre später Klingenberg (1974) vor. Diese Lesung hat bis heute Bestand und wurde in der Folge sowohl von Opitz (1977, Nr. 35) als auch von Düwel (2002e, 479) vertreten. Externe Datierung: Silberne Sieblöffel und Löffel sind in spätkaiserzeitlichen und merowingerzeitlichen Gräbern in Mitteleuropa weit verbreitet (Miloj?i? 1970, 115f. Abb.1-2; s. auch Düwel et al. 2020, S. 480). Allerdings tritt die Zahl der Sieblöffel deutlich hinter den normalen Löffeln zurück. Aufgrund dieser Beobachtung und auf der Basis weiterer Vergleiche läßt sich der Sieblöffel aus Oberflacht in das letzte Drittel des 6. Jh.s datieren (Düwel 1994b, 244; 2002e, 479; s. auch Düwel et al. 2020, S. 478, 480).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "239",
+        "url": "https://www.runesdb.de/en/find/239",
+        "signum": "SG-90"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(2-?)(1?)a(1?)du(1-2?)þafd",
+      "span": {
+        "start": 0,
+        "end": 27
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

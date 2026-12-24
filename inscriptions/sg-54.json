@@ -1,0 +1,166 @@
+{
+  "format_version": 2,
+  "id": "sg-54",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-54",
+  "source_id": "367",
+  "source_url": "https://www.runesdb.de/en/find/367",
+  "other_signa": [
+    "NOR1997;18",
+    "NoR 12"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Hüfingen, bracteate 1",
+  "title_de": "Kleinbrakteat 1 von Hüfingen",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "gold",
+    "material_en": "gold",
+    "material_de": "Gold",
+    "find_place": {
+      "place": "Hüfingen",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 47.933333,
+        "lon": 8.483333
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Archäologisches Museum Colombischlössle",
+    "lost": false
+  },
+  "dating": {
+    "text": "585-610",
+    "period": "early_runic",
+    "year_from": 585,
+    "year_to": 610,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "VVIT(1? 1Z 1? 1Z) |\nalu |",
+    "ornamental": false,
+    "certain_rune_count": 3,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "VVIT(1? 1Z 1? 1Z)",
+            "cleaned": "VVIT(1? 1Z 1? 1Z)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "contains_latin_letters",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 4,
+                "end": 17
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "alu",
+            "cleaned": "alu",
+            "runes": "ᚨᛚᚢ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Träger: Es existieren zwei modelgleiche Exemplare vom selben Fundort. Externe Datierung: s. Düwel et al. (2020, S. 291, 293)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "367",
+        "url": "https://www.runesdb.de/en/find/367",
+        "signum": "SG-54"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "VVIT(1? 1Z 1? 1Z)",
+      "span": {
+        "start": 0,
+        "end": 17
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "alu",
+      "span": {
+        "start": 20,
+        "end": 23
+      },
+      "normalised": "alu",
+      "links": [
+        {
+          "entry": "gem-pro/alu-1",
+          "kind": "direct",
+          "basis": "compound_guess",
+          "status": "proposed",
+          "matched_form": "alu",
+          "why": "matches Proto-Norse (gmq-pro) form ᚨᛚᚢ in Wiktionary; gmq-pro does not auto-accept for continental finds",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "367",
+              "signum": "SG-54",
+              "url": "https://www.runesdb.de/en/find/367"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Reconstruction:Proto-Germanic/alu",
+              "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/alu",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.10.01-3",
+              "term": "ᚨᛚᚢ",
+              "lang": "gmq-pro"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

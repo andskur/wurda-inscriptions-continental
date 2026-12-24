@@ -1,0 +1,191 @@
+{
+  "format_version": 2,
+  "id": "sg-125-b",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-125",
+  "source_id": "149",
+  "source_url": "https://www.runesdb.de/en/find/149",
+  "other_signa": [
+    "KJ147",
+    "O50"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Weimar, bow brooch B",
+  "title_de": "Bügelfibel B von Weimar",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Weimar",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 50.983333,
+        "lon": 11.333333
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Staatliche Museen zu Berlin, Preußischer Kulturbesitz, Museum für Vor- und Frühgeschichte",
+    "lost": false
+  },
+  "dating": {
+    "text": "535-585",
+    "period": "early_runic",
+    "year_from": 535,
+    "year_to": 585,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "si(g)[?] |\nbubo ˈ |\nhiba ˈ |",
+    "ornamental": false,
+    "certain_rune_count": 10,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "si(g)[?]",
+            "cleaned": "si(g)[?]",
+            "runes": "ᛊᛁ(ᚷ)…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 2,
+                "end": 5
+              },
+              {
+                "kind": "lacuna",
+                "start": 5,
+                "end": 8
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "bubo ˈ",
+            "cleaned": "bubo",
+            "runes": "ᛒᚢᛒᛟ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 2,
+            "text": "hiba ˈ",
+            "cleaned": "hiba",
+            "runes": "ᚺᛁᛒᚨ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Sig... Bubo – Hiba",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "149",
+        "url": "https://www.runesdb.de/en/find/149",
+        "signum": "SG-125"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Sig... Bubo – Hiba",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "149",
+        "url": "https://www.runesdb.de/en/find/149",
+        "signum": "SG-125"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung/Provenienz: Die beiden Bügelfibeln aus Grab 57 zeigen deutliche langobardische Einflüsse und stammen vermutlich aus der Zeit nach der pannonischen Landnahme der Langobarden ab 526 (Fenge 1995, 117; s. auch Düwel et al. 2020, S. 673). Sie wurden wahrscheinlich in der ersten Hälfte des 6. Jh.s gefertigt, vor der Grablege jedoch über einen längeren Zeitraum hinweg getragen.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "149",
+        "url": "https://www.runesdb.de/en/find/149",
+        "signum": "SG-125"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "si(g)[?]",
+      "span": {
+        "start": 0,
+        "end": 8
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "bubo",
+      "span": {
+        "start": 11,
+        "end": 15
+      },
+      "normalised": "bubo",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "hiba",
+      "span": {
+        "start": 21,
+        "end": 25
+      },
+      "normalised": "hiba",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "format_version": 2,
+  "id": "sg-112",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-112",
+  "source_id": "203",
+  "source_url": "https://www.runesdb.de/en/find/203",
+  "other_signa": [
+    "NOR1990;6f",
+    "NoR 5"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Stetten, ball-headed pin",
+  "title_de": "Kugelkopfnadel von Stetten",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Stetten",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 48.021944,
+        "lon": 8.873055
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Archäologisches Museum Colombischlössle",
+    "lost": false
+  },
+  "dating": {
+    "text": "670-695",
+    "period": "early_runic",
+    "year_from": 670,
+    "year_to": 695,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "amelkud |\nf |",
+    "ornamental": false,
+    "certain_rune_count": 8,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "amelkud",
+            "cleaned": "amelkud",
+            "runes": "ᚨᛗᛖᛚᚲᚢᛞ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "f",
+            "cleaned": "f",
+            "runes": "ᚠ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Amelgund ...",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "203",
+        "url": "https://www.runesdb.de/en/find/203",
+        "signum": "SG-112"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Amelgund ...",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "203",
+        "url": "https://www.runesdb.de/en/find/203",
+        "signum": "SG-112"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Fundort: Der Fundort wird in der Literatur u.a. mit \"Stetten on the Danube\" (Pieper 1990), \"Stetten an der Donau\" (Pieper 1993; Weis 1999), \"Stetten, Stadt Mühlheim a.D.\" (Weis 1991) und \"Stetten (Stadt Mühlheim)\" (Nedoma 2004) angegeben. Der offizielle Ortsname lautet \"Mühlheim an der Donau-Stetten\". Träger: Bei dem Träger handelt es sich um ein halbkugeliges Objekt aus Silberblech, dessen genaue Funktion unklar ist. Es wurde angenommen, dass es sich um den oberen Teil eines Bommelohrrings oder das Fragment einer kugelkopfförmigen Nadel handeln könnte (Pieper 1990a, S. 6). Eine Ansprache als Amulettkapsel erscheint aufgrund der geringen Größe und der fehlenden Funktionsdetails unwahrscheinlich. Die Lage innerhalb des Grabes und das Vorhandensein von einem Ohrringpaar sprechen eher für eine Deutung als Bestandteil einer Kugelkopfnadel, möglicherweise einer Schleiernadel (Weis et al. 1991, S. 311; Weis 1999, S. 65f.). Externe Datierung: Das kleine Silberobjekt wurde in der Verfüllung von Grab 133 gefunden und dürfte zum Inventar des Grabes gehört haben. Zu den Beigaben gehörten auch zwei reifenförmige Ohrringe, die den jüngsten Teil des Inventars bilden und somit maßgeblich für die Datierung sind. Nach Roth/Theune (1988, S. 28f.) datieren Ohrringe mit Haken-Ösenverschluß und einem Durchmesser über 5 cm in die Phase zwischen 670 und 720. Vor diesem Zeitpunkt kann die Frau in Grab 133 demnach nicht bestattet worden sein. Die Kugelkopfnadeln sind im fränkisch-alamannischen Gebiet ab dem frühen 7. Jh. vertreten (Weis 1999, S. 66, s. auch Düwel et al. 2020, S. 611).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "203",
+        "url": "https://www.runesdb.de/en/find/203",
+        "signum": "SG-112"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "amelkud",
+      "span": {
+        "start": 0,
+        "end": 7
+      },
+      "normalised": "amelkud",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "f",
+      "span": {
+        "start": 10,
+        "end": 11
+      },
+      "normalised": "f",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

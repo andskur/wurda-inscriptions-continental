@@ -1,0 +1,215 @@
+{
+  "format_version": 2,
+  "id": "sg-4",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-4",
+  "source_id": "147",
+  "source_url": "https://www.runesdb.de/en/find/147",
+  "other_signa": [
+    "KJ146"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Arlon, capsule",
+  "title_de": "Kapsel von Arlon",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Arlon",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 49.684722,
+        "lon": 5.815556
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "IInstitut Archéologique du Luxembourg, Le Musée Archéologique d‘Arlon",
+    "lost": false
+  },
+  "dating": {
+    "text": "610-640",
+    "period": "early_runic",
+    "year_from": 610,
+    "year_to": 640,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "godu(n) ˈ [0-1?](u)lo ˈ þe(0-1?)s ˈ rasuwa(1-2? u)d(0-1?)wo(1-2?)oþ[?](0-1?) |",
+    "ornamental": false,
+    "certain_rune_count": 20,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "godu(n) ˈ [0-1?](u)lo ˈ þe(0-1?)s ˈ rasuwa(1-2? u)d(0-1?)wo(1-2?)oþ[?](0-1?)",
+            "cleaned": "godu(n) [0-1?](u)lo þe(0-1?)s rasuwa(1-2? u)d(0-1?)wo(1-2?)oþ[?](0-1?)",
+            "runes": "ᚷᛟᛞᚢ(ᚾ) …(ᚢ)ᛚᛟ ᚦᛖ…ᛊ ᚱᚨᛊᚢᚹᚨ(… ᚢ)ᛞ…ᚹᛟ…ᛟᚦ……",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 4,
+                "end": 7
+              },
+              {
+                "kind": "lacuna",
+                "start": 11,
+                "end": 17
+              },
+              {
+                "kind": "uncertain",
+                "start": 17,
+                "end": 20
+              },
+              {
+                "kind": "unreadable",
+                "start": 29,
+                "end": 35
+              },
+              {
+                "kind": "uncertain",
+                "start": 46,
+                "end": 54
+              },
+              {
+                "kind": "unreadable",
+                "start": 55,
+                "end": 61
+              },
+              {
+                "kind": "unreadable",
+                "start": 63,
+                "end": 69
+              },
+              {
+                "kind": "lacuna",
+                "start": 72,
+                "end": 75
+              },
+              {
+                "kind": "unreadable",
+                "start": 75,
+                "end": 81
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "… Rāsuwamund …",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "147",
+        "url": "https://www.runesdb.de/en/find/147",
+        "signum": "SG-4"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "… Rāsuwamund …",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "147",
+        "url": "https://www.runesdb.de/en/find/147",
+        "signum": "SG-4"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: Die Kapsel aus Arlon datiert aufgrund der formalen Ähnlichkeiten mit Funden aus Wittislingen und Wonsheim an den Beginn des 7. Jh.s, die Grablege erfolgte wohl innerhalb des ersten Drittels des 7. Jh.s (Düwel 1994b, 294; Vida 1995, 251; Schwab 1998, 425; s. auch Düwel et al. 2020, S. 23, 25f.). Externe Datierung: s. Düwel et al. (2020, S. 23, 25f.) Träger/Objekttyp: Es handelt sich um eine kugelig gestaltete Kapsel aus Silberblech, die zumeist als Amulett betrachtet wird. Sie stammt aus einem Frauengrab, wo sie zwischen den Schenkeln der Toten lag und an einem Gürtelgehänge befestigt gewesen sein dürfte (Werner 1950, 41; Vida 1995, 257f.).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "147",
+        "url": "https://www.runesdb.de/en/find/147",
+        "signum": "SG-4"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "godu(n)",
+      "span": {
+        "start": 0,
+        "end": 7
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "[0-1?](u)lo",
+      "span": {
+        "start": 11,
+        "end": 22
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "þe(0-1?)s",
+      "span": {
+        "start": 26,
+        "end": 36
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "rasuwa(1-2? u)d(0-1?)wo(1-2?)oþ[?](0-1?)",
+      "span": {
+        "start": 40,
+        "end": 81
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

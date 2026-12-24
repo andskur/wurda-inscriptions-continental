@@ -1,0 +1,107 @@
+{
+  "format_version": 2,
+  "id": "ik-156",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "IK 156",
+  "source_id": "135",
+  "source_url": "https://www.runesdb.de/en/find/135",
+  "other_signa": [
+    "KJ134"
+  ],
+  "region_label": "Continental bracteate (IK)",
+  "title_en": "Sievern, bracteate (A-type)",
+  "title_de": "Brakteat (A-Typ) von Sievern",
+  "object": {
+    "type": "bracteate",
+    "object_type_en": "bracteate",
+    "object_type_de": "Brakteat",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "gold",
+    "material_en": "gold",
+    "material_de": "Gold",
+    "find_place": {
+      "place": "Sievern",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.645556,
+        "lon": 8.604444
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Historisches Museum Bremerhaven",
+    "lost": false
+  },
+  "dating": {
+    "text": "460-490",
+    "period": "early_runic",
+    "year_from": 460,
+    "year_to": 490,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(1? w)ri(1?)u |",
+    "ornamental": false,
+    "certain_rune_count": 3,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(1? w)ri(1?)u",
+            "cleaned": "(1? w)ri(1?)u",
+            "runes": "(… ᚹ)ᚱᛁ…ᚢ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 6
+              },
+              {
+                "kind": "unreadable",
+                "start": 8,
+                "end": 12
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(1? w)ri(1?)u",
+      "span": {
+        "start": 0,
+        "end": 13
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

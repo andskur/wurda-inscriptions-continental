@@ -1,0 +1,134 @@
+{
+  "format_version": 2,
+  "id": "krause1969-153",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "Krause1969;153",
+  "source_id": "210",
+  "source_url": "https://www.runesdb.de/en/find/210",
+  "other_signa": [],
+  "region_label": "Continental early runic (Krause)",
+  "title_en": "Lețcani, spindle-whorl",
+  "title_de": "Spinnwirtel von Lețcani",
+  "object": {
+    "type": "tool/implement",
+    "object_type_en": "tool/implement",
+    "object_type_de": "Werkzeug/Gerät",
+    "material_type": null,
+    "material_type_en": null,
+    "material": null,
+    "material_en": null,
+    "material_de": null,
+    "find_place": {
+      "place": "Lețcani",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 47.183333,
+        "lon": 27.416667
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Palatul Culturii, Complexul Muzeal Național Moldova",
+    "lost": false
+  },
+  "dating": {
+    "text": "unknown",
+    "period": "early_runic",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "ra(1?)o |\n(1?)donsuf(1? he) ˈ",
+    "ornamental": false,
+    "certain_rune_count": 9,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ra(1?)o",
+            "cleaned": "ra(1?)o",
+            "runes": "ᚱᚨ…ᛟ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 2,
+                "end": 6
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "(1?)donsuf(1? he) ˈ",
+            "cleaned": "(1?)donsuf(1? he)",
+            "runes": "…ᛞᛟᚾᛊᚢᚠ(… ᚺᛖ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 4
+              },
+              {
+                "kind": "uncertain",
+                "start": 10,
+                "end": 17
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "ra(1?)o",
+      "span": {
+        "start": 0,
+        "end": 7
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "(1?)donsuf(1? he)",
+      "span": {
+        "start": 10,
+        "end": 27
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

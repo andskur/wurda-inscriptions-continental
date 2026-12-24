@@ -1,0 +1,117 @@
+{
+  "format_version": 2,
+  "id": "nor1994-16",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "NOR1994;16",
+  "source_id": "264",
+  "source_url": "https://www.runesdb.de/en/find/264",
+  "other_signa": [
+    "NoR 9",
+    "NoR 10",
+    "NOR1995;13"
+  ],
+  "region_label": "Continental early runic (NOR)",
+  "title_en": "Osterrönfeld, shard",
+  "title_de": "Scherbe von Osterrönfeld",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "pottery",
+    "material_en": "pottery",
+    "material_de": "Keramik",
+    "find_place": {
+      "place": "Osterrönfeld",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 54.283,
+        "lon": 9.7
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Museum für Archäologie Schloss Gottorf",
+    "lost": false
+  },
+  "dating": {
+    "text": "up to 100",
+    "period": "early_runic",
+    "year_from": null,
+    "year_to": 100,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(3?) |",
+    "ornamental": false,
+    "certain_rune_count": 0,
+    "certainty_note": "No runes are read with certainty in the source.",
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(3?)",
+            "cleaned": "(3?)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: Die Scherbe mit Runenzeichen stammt aus einer geschlossenen, durch keramische Beifunde sicher zu datierenden Absatzschicht (natürliche Sedimentation) aus dem Inneren einer Zisterne, die in das 1. Jh. datiert (Marold 1994, 16; Dietz et al. 1996, 182f.). Die Datierung ist durch keramische Beifunde gesichert (Jöns 1993, 51f.).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "264",
+        "url": "https://www.runesdb.de/en/find/264",
+        "signum": "NOR1994;16"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(3?)",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

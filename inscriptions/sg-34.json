@@ -1,0 +1,236 @@
+{
+  "format_version": 2,
+  "id": "sg-34",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-34",
+  "source_id": "145",
+  "source_url": "https://www.runesdb.de/en/find/145",
+  "other_signa": [
+    "KJ144",
+    "O16"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Frei-Laubersheim, bow brooch",
+  "title_de": "Bügelfibel von Frei-Laubersheim",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Frei-Laubersheim",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 49.800278,
+        "lon": 7.900833
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Landesmuseum Mainz",
+    "lost": false
+  },
+  "dating": {
+    "text": "520-560",
+    "period": "early_runic",
+    "year_from": 520,
+    "year_to": 560,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "boso ˈ wraetruna ˈ |\n(2?) ˈ da(1?)ïna ˈ g(2-5?) |",
+    "ornamental": false,
+    "certain_rune_count": 19,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "boso ˈ wraetruna ˈ",
+            "cleaned": "boso wraetruna",
+            "runes": "ᛒᛟᛊᛟ ᚹᚱᚨᛖᛏᚱᚢᚾᚨ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "(2?) ˈ da(1?)ïna ˈ g(2-5?)",
+            "cleaned": "(2?) da(1?)ïna g(2-5?)",
+            "runes": "… ᛞᚨ…ᛇᚾᚨ ᚷ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 4
+              },
+              {
+                "kind": "unreadable",
+                "start": 10,
+                "end": 14
+              },
+              {
+                "kind": "unreadable",
+                "start": 23,
+                "end": 29
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Bōso ritzte die Rune/Runen. …",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "145",
+        "url": "https://www.runesdb.de/en/find/145",
+        "signum": "SG-34"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Bōso carved the rune/runes. …",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "145",
+        "url": "https://www.runesdb.de/en/find/145",
+        "signum": "SG-34"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Fundort: In der älteren Literatur wird der Fundort mit \"Freilaubersheim\" angegeben, die jetzige Schreibung ist \"Frei-Laubersheim\". Externe Datierung: Aus typologischen Erwägungen kann die Herstellung des Fibelpaares in die Mitte des 6. Jh.s bzw. in das 3. Viertel des 6. Jh.s datiert werden (Martin 2004, 178f., s. auch Düwel et al. 2020, S. 187, 189).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "145",
+        "url": "https://www.runesdb.de/en/find/145",
+        "signum": "SG-34"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "boso",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": "boso",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "wraetruna",
+      "span": {
+        "start": 8,
+        "end": 17
+      },
+      "normalised": "wraetruna",
+      "links": [
+        {
+          "entry": "gem-pro/writana-1",
+          "kind": "compound",
+          "basis": "compound_guess",
+          "status": "proposed",
+          "matched_form": "wraetruna",
+          "why": "embedded form 'wraet' matches goh ᚹᚱᚨᛖᛏ in Wiktionary",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "145",
+              "signum": "SG-34",
+              "url": "https://www.runesdb.de/en/find/145"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Reconstruction:Proto-Germanic/wrītaną",
+              "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/wr%C4%ABtan%C4%85",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.10.01-3",
+              "term": "ᚹᚱᚨᛖᛏ",
+              "lang": "goh"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "(2?)",
+      "span": {
+        "start": 23,
+        "end": 27
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "da(1?)ïna",
+      "span": {
+        "start": 31,
+        "end": 41
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "g(2-5?)",
+      "span": {
+        "start": 45,
+        "end": 52
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

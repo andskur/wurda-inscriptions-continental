@@ -1,0 +1,19 @@
+{
+  "corpus_id": "continental",
+  "corpus_label": "Germany and neighbours",
+  "pack_prefix": "wurda-inscriptions-continental",
+  "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+  "version": "RuneS Zenodo 17531311 (2025-11-05)",
+  "updated": "2025-11-05",
+  "archive": "merged_lido.xml",
+  "download_url": "https://zenodo.org/records/17531311/files/merged_lido.xml",
+  "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+  "md5": "32c60c3e7be733a72021af312a07e8c7",
+  "downloaded": "2026-12-24",
+  "official_url": "https://zenodo.org/records/17531311",
+  "site_url": "https://www.runesdb.de",
+  "licence": "CC-BY-SA-4.0",
+  "attribution": "Based on RunesDB.de find data, Göttingen Academy of Sciences and Humanities in Lower Saxony (RuneS), CC BY-SA 4.0, https://zenodo.org/records/17531311",
+  "lexicon_pack_version": "2026.10.01-3",
+  "wiktionary_dump_date": "2026-10-01"
+}

@@ -1,0 +1,210 @@
+{
+  "format_version": 2,
+  "id": "r-nl-13",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "R-NL-13",
+  "source_id": "713",
+  "source_url": "https://www.runesdb.de/en/find/713",
+  "other_signa": [
+    "OFRC19",
+    "1918-11-0001"
+  ],
+  "region_label": "Continental early runic (R)",
+  "title_en": "Westeremden, rune stick/rúnakefli",
+  "title_de": "Runenstäbchen/rúnakefli von Westeremden",
+  "object": {
+    "type": "rune stick/rúnakefli",
+    "object_type_en": "rune stick/rúnakefli",
+    "object_type_de": "Runenstäbchen/rúnakefli",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "yew",
+    "material_en": "yew",
+    "material_de": "Eibe",
+    "find_place": {
+      "place": "Westeremden",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.342778,
+        "lon": 6.710556
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Groninger Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "unknown",
+    "period": "early_runic",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "ophæmuᴊi:(gd)aæmluþ‖wimœ(?)ahþu(s)n‖iwioku(?)dunal(e):",
+    "ornamental": false,
+    "certain_rune_count": 34,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ophæmuᴊi:(gd)aæmluþ",
+            "cleaned": "ophæmuᴊi:(gd)aæmluþ",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "frisian_or_non_elder_futhark_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 12,
+                "end": 16
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "wimœ(?)ahþu(s)n",
+            "cleaned": "wimœ(?)ahþu(s)n",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "frisian_or_non_elder_futhark_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 5,
+                "end": 8
+              },
+              {
+                "kind": "uncertain",
+                "start": 13,
+                "end": 16
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "iwioku(?)dunal(e):",
+            "cleaned": "iwioku(?)dunal(e):",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "frisian_or_non_elder_futhark_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 6,
+                "end": 9
+              },
+              {
+                "kind": "uncertain",
+                "start": 14,
+                "end": 17
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Transliteration: Looijenga (2003:312).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "713",
+        "url": "https://www.runesdb.de/en/find/713",
+        "signum": "R-NL-13"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration: Looijenga (2003:312).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "713",
+        "url": "https://www.runesdb.de/en/find/713",
+        "signum": "R-NL-13"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "ophæmuᴊi:(gd)aæmluþ",
+      "span": {
+        "start": 0,
+        "end": 24
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "B",
+      "raw": "wimœ(?)ahþu(s)n",
+      "span": {
+        "start": 27,
+        "end": 44
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "C",
+      "raw": "iwioku(?)dunal(e):",
+      "span": {
+        "start": 47,
+        "end": 65
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

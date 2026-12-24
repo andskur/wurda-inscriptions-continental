@@ -1,0 +1,152 @@
+{
+  "format_version": 2,
+  "id": "sg-77",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-77",
+  "source_id": "144",
+  "source_url": "https://www.runesdb.de/en/find/144",
+  "other_signa": [
+    "KJ143",
+    "O15"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Mayen, bow brooch",
+  "title_de": "Bügelfibel von Mayen",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Mayen",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 50.329722,
+        "lon": 7.2225
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "585-610",
+    "period": "early_runic",
+    "year_from": 585,
+    "year_to": 610,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "leub |",
+    "ornamental": false,
+    "certain_rune_count": 4,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "leub",
+            "cleaned": "leub",
+            "runes": "ᛚᛖᚢᛒ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Liebes/Leub.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "144",
+        "url": "https://www.runesdb.de/en/find/144",
+        "signum": "SG-77"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "the best/Leub.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "144",
+        "url": "https://www.runesdb.de/en/find/144",
+        "signum": "SG-77"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Fundort: In der älteren Forschung wurde die Fibel unter den Fundortangaben Engers oder Kaltenengers behandelt (vgl. z.B. Krause/Jankuhn 1966, 282f.; Opitz 1977, 19). Neuere Untersuchungen haben ergeben, dass die Fibel von einem Gräberfeld in Mayen stammt (Grünewald 2011, 13 Anm. 63). Aufbewahrungsort: Die Fibel befand sich früher im Museum zu Worms, wurde aber 1922 gestohlen und eingeschmolzen. Externe Datierung: Der Vergleich mit Fibeln des gleichen Typs, wie sie aus Bopfingen, Heidelberg-Kirchheim, Worms-Bollwerk und Nocera Umbra bekannt sind, datiert die Herstellung der Fibel von Engers in das letzte Drittel des 6. Jh.s (Haseloff 1981, 629; s. auch Düwel et al. 2020, S. 402, 404).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "144",
+        "url": "https://www.runesdb.de/en/find/144",
+        "signum": "SG-77"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "leub",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": "leub",
+      "links": [
+        {
+          "entry": "gem-pro/leubaz-1",
+          "kind": "direct",
+          "basis": "compound_guess",
+          "status": "proposed",
+          "matched_form": "leub",
+          "why": "priority review candidate for standalone continental word 'leub'",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "144",
+              "signum": "SG-77",
+              "url": "https://www.runesdb.de/en/find/144"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

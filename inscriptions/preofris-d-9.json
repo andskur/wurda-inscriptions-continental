@@ -1,0 +1,152 @@
+{
+  "format_version": 2,
+  "id": "preofris-d-9",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "PreOFris-D-9",
+  "source_id": "709",
+  "source_url": "https://www.runesdb.de/en/find/709",
+  "other_signa": [
+    "OFRC9",
+    "MK-A 251"
+  ],
+  "region_label": "Continental North Sea / Frisian (PreOFris)",
+  "title_en": "Schweindorf, solidus",
+  "title_de": "Solidus von Schweindorf",
+  "object": {
+    "type": "coin",
+    "object_type_en": "coin",
+    "object_type_de": "Münze",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "gold",
+    "material_en": "gold",
+    "material_de": "Gold",
+    "find_place": {
+      "place": "Schweindorf",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.598611,
+        "lon": 7.4725
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Ostfriesisches Landesmuseum",
+    "lost": false
+  },
+  "dating": {
+    "text": "575-625",
+    "period": "early_runic",
+    "year_from": 575,
+    "year_to": 625,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "welad(u/V)",
+    "ornamental": false,
+    "certain_rune_count": 5,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "welad(u/V)",
+            "cleaned": "welad(u/V)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "contains_latin_letters",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 5,
+                "end": 10
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Wieland",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "709",
+        "url": "https://www.runesdb.de/en/find/709",
+        "signum": "PreOFris-D-9"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Weland",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "709",
+        "url": "https://www.runesdb.de/en/find/709",
+        "signum": "PreOFris-D-9"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Datierungsart: c. 575-625 (Blackburn 1991:169); spätes 5. Jahrhundert oder frühes 6. Jahrhundert (Nicolay 2014:167-8) Transliteration: Falls Rune sechs ein lateinisches V ist, gehört es zum lateinischen Teil der Inschrift auf der Münze; Rune 1 könnte auch als þ gelesen werden, aber es wird im Allgemeinen als w gelesen (Looijenga 2003: 308). Übersetzung: Der Nasal n könnte ausgelassen worden sein. Nom. sg. mask. u-Stamm. Allerdings verweist die -u Endung normalerweise auf den Instrumental 'mittels' (Looijenga 2003: 308).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "709",
+        "url": "https://www.runesdb.de/en/find/709",
+        "signum": "PreOFris-D-9"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Method of dating: c. 575-625 (Blackburn 1991:169); late 5th century or early decades of the 6th century (Nicolay 2014:167-8) Transliteration: If rune six is a Latin V it belongs to the Latin inscription on the coin; Rune 1 could also be read as þ but it is generally read as w (Looijenga 2003: 308). Translation: The nasal n could have been omitted. Nom. sg. masc. u-stem. However, normally the -u ending indicates the instrumental 'by means of' (Looijenga 2003: 308).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "709",
+        "url": "https://www.runesdb.de/en/find/709",
+        "signum": "PreOFris-D-9"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "welad(u/V)",
+      "span": {
+        "start": 0,
+        "end": 10
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

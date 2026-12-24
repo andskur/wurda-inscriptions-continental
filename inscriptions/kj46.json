@@ -1,0 +1,181 @@
+{
+  "format_version": 2,
+  "id": "kj46",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "KJ46",
+  "source_id": "40",
+  "source_url": "https://www.runesdb.de/en/find/40",
+  "other_signa": [],
+  "region_label": "Continental early runic (KJ)",
+  "title_en": "Karlino, ring",
+  "title_de": "Ring von Karlino",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "gold",
+    "material_en": "gold",
+    "material_de": "Gold",
+    "find_place": {
+      "place": "Karlino",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 54.035278,
+        "lon": 15.876944
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "unknown",
+    "period": "early_runic",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "alu |\nal |",
+    "ornamental": false,
+    "certain_rune_count": 5,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "alu",
+            "cleaned": "alu",
+            "runes": "ᚨᛚᚢ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "al",
+            "cleaned": "al",
+            "runes": "ᚨᛚ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "alu - alu",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "40",
+        "url": "https://www.runesdb.de/en/find/40",
+        "signum": "KJ46"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "alu - alu",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "40",
+        "url": "https://www.runesdb.de/en/find/40",
+        "signum": "KJ46"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Fundort/Namen: Der Fundort wird in den (älteren) Standardwerken mit \"Körlin\" angegeben (vgl. Krause Jankuhn 1966, S. 105f.). Heute heißt der Ort \"Karlino\" (vgl. auch den Brakteaten IK367 Unbekannter Fundort-C).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "40",
+        "url": "https://www.runesdb.de/en/find/40",
+        "signum": "KJ46"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "alu",
+      "span": {
+        "start": 0,
+        "end": 3
+      },
+      "normalised": "alu",
+      "links": [
+        {
+          "entry": "gem-pro/alu-1",
+          "kind": "direct",
+          "basis": "compound_guess",
+          "status": "proposed",
+          "matched_form": "alu",
+          "why": "matches Proto-Norse (gmq-pro) form ᚨᛚᚢ in Wiktionary; gmq-pro does not auto-accept for continental finds",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "40",
+              "signum": "KJ46",
+              "url": "https://www.runesdb.de/en/find/40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Reconstruction:Proto-Germanic/alu",
+              "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/alu",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.10.01-3",
+              "term": "ᚨᛚᚢ",
+              "lang": "gmq-pro"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "al",
+      "span": {
+        "start": 6,
+        "end": 8
+      },
+      "normalised": "al",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

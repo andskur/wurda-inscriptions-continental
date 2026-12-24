@@ -1,0 +1,197 @@
+{
+  "format_version": 2,
+  "id": "sg-21",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-21",
+  "source_id": "212",
+  "source_url": "https://www.runesdb.de/en/find/212",
+  "other_signa": [
+    "NOR1999;12f",
+    "NoR 14"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Chéhéry, disc brooch",
+  "title_de": "Scheibenfibel von Chéhéry",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": null,
+    "material_en": null,
+    "material_de": null,
+    "find_place": {
+      "place": "Chéhéry",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 49.644167,
+        "lon": 4.873889
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "585-610",
+    "period": "early_runic",
+    "year_from": 585,
+    "year_to": 610,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "DEOS ˈ DE |\nE ˈ dita(n) |\ns(um)[1-2?] |",
+    "ornamental": false,
+    "certain_rune_count": 5,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "DEOS ˈ DE",
+            "cleaned": "DEOS DE",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "contains_latin_letters",
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "E ˈ dita(n)",
+            "cleaned": "E dita(n)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "contains_latin_letters",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 9,
+                "end": 12
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "s(um)[1-2?]",
+            "cleaned": "s(um)[1-2?]",
+            "runes": "ᛊ(ᚢᛗ)…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 1,
+                "end": 5
+              },
+              {
+                "kind": "lacuna",
+                "start": 5,
+                "end": 11
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Landschaft: Der Fundort gehörte früher zur Région Champagne-Ardenne. Diese wurde im Januar 2016 mit Alsace und Lorraine zur Région Alsace-Champagne-Ardenne-Lorraine zusammengelegt. Externe Datierung: s. Düwel et al. (2020, S. 130, 132)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "212",
+        "url": "https://www.runesdb.de/en/find/212",
+        "signum": "SG-21"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "DEOS",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "DE",
+      "span": {
+        "start": 8,
+        "end": 10
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "E",
+      "span": {
+        "start": 13,
+        "end": 14
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "dita(n)",
+      "span": {
+        "start": 18,
+        "end": 25
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "s(um)[1-2?]",
+      "span": {
+        "start": 28,
+        "end": 39
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "format_version": 2,
+  "id": "sg-12",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-12",
+  "source_id": "177",
+  "source_url": "https://www.runesdb.de/en/find/177",
+  "other_signa": [
+    "KJ8",
+    "O4"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Beuchte, bow brooch",
+  "title_de": "Bügelfibel von Beuchte",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Beuchte",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 51.985833,
+        "lon": 10.519167
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Braunschweigisches Landesmuseum, Archäologisches Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "560-585",
+    "period": "early_runic",
+    "year_from": 560,
+    "year_to": 585,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "fuþar(z)j |\nbuirso |\n(1Z) |",
+    "ornamental": false,
+    "certain_rune_count": 12,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "fuþar(z)j",
+            "cleaned": "fuþar(z)j",
+            "runes": "ᚠᚢᚦᚨᚱ(ᛉ)ᛃ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 6,
+                "end": 9
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "buirso",
+            "cleaned": "buirso",
+            "runes": "ᛒᚢᛁᚱᛊᛟ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 2,
+            "text": "(1Z)",
+            "cleaned": "(1Z)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "fuþar …",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "177",
+        "url": "https://www.runesdb.de/en/find/177",
+        "signum": "SG-12"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "fuþar …",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "177",
+        "url": "https://www.runesdb.de/en/find/177",
+        "signum": "SG-12"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: Der Entstehungszeitraum der Fibel läßt sich anhand der Tierstilverzierungen relativ sicher bestimmen, er lag vermutlich in dem ersten Viertel des 6. Jh.s (Haseloff 1981, 501-505; Düwel 1992c, 55; s. auch Düwel et al. 2020, S. 76ff.). Die Bestattung selbst ist nach weiteren Beigaben spätestens in die Mitte des 6. Jh.s zu datieren (Busch 2000, 228; Ludowici 2005, 88; s. auch Düwel et al. 2020, S. 78).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "177",
+        "url": "https://www.runesdb.de/en/find/177",
+        "signum": "SG-12"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "fuþar(z)j",
+      "span": {
+        "start": 0,
+        "end": 10
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "buirso",
+      "span": {
+        "start": 13,
+        "end": 19
+      },
+      "normalised": "buirso",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "(1Z)",
+      "span": {
+        "start": 22,
+        "end": 26
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "non_lexical"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "format_version": 2,
+  "id": "sg-135",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-135",
+  "source_id": "211",
+  "source_url": "https://www.runesdb.de/en/find/211",
+  "other_signa": [
+    "NoR 9",
+    "NOR1994;14"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Wremen, stool",
+  "title_de": "Schemel von Wremen",
+  "object": {
+    "type": "inventory",
+    "object_type_en": "inventory",
+    "object_type_de": "Inventar",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "norway/sycamore maple",
+    "material_en": "norway/sycamore maple",
+    "material_de": "Spitz-/Bergahorn",
+    "find_place": {
+      "place": "Wremen",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.649167,
+        "lon": 8.508333
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Museum Burg Bederkesa",
+    "lost": false
+  },
+  "dating": {
+    "text": "425-450",
+    "period": "early_runic",
+    "year_from": 425,
+    "year_to": 450,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "ksamella |\nlguskaþi |",
+    "ornamental": false,
+    "certain_rune_count": 16,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ksamella",
+            "cleaned": "ksamella",
+            "runes": "ᚲᛊᚨᛗᛖᛚᛚᚨ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "lguskaþi",
+            "cleaned": "lguskaþi",
+            "runes": "ᛚᚷᚢᛊᚲᚨᚦᛁ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Schemel ...",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "211",
+        "url": "https://www.runesdb.de/en/find/211",
+        "signum": "SG-135"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "stool ...",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "211",
+        "url": "https://www.runesdb.de/en/find/211",
+        "signum": "SG-135"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Fundort: Der seit August 1962 bekannte Fundplatz des Gräberfeldes von Wremen liegt auf dem leicht erhöhten Strandwall der Unterweser (etwa +2 m NN) im Land Wursten, etwa 2 km südlich der bekannten Wurt Feddersen Wierde. 200 m südlich des Gräberfeldes befindet sich die große Dorfwurt Fallward, zu der der Friedhof höchstwahrscheinlich gehörte. Externe Datierung: s. Düwel et al. (2020, S. 737, 739)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "211",
+        "url": "https://www.runesdb.de/en/find/211",
+        "signum": "SG-135"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "ksamella",
+      "span": {
+        "start": 0,
+        "end": 8
+      },
+      "normalised": "ksamella",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "lguskaþi",
+      "span": {
+        "start": 11,
+        "end": 20
+      },
+      "normalised": "lguskaþi",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

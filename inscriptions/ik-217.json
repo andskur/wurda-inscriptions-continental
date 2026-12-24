@@ -1,0 +1,107 @@
+{
+  "format_version": 2,
+  "id": "ik-217",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "IK 217",
+  "source_id": "320",
+  "source_url": "https://www.runesdb.de/en/find/320",
+  "other_signa": [],
+  "region_label": "Continental bracteate (IK)",
+  "title_en": "Zagórzyn, bracteate (C-type)",
+  "title_de": "Brakteat (C-Typ) von Zagórzyn",
+  "object": {
+    "type": "bracteate",
+    "object_type_en": "bracteate",
+    "object_type_de": "Brakteat",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "gold",
+    "material_en": "gold",
+    "material_de": "Gold",
+    "find_place": {
+      "place": "Zagórzyn",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 54.378056,
+        "lon": 16.458056
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Landesmuseum Württemberg",
+    "lost": false
+  },
+  "dating": {
+    "text": "440-490",
+    "period": "early_runic",
+    "year_from": 440,
+    "year_to": 490,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "z(1Z) |",
+    "ornamental": false,
+    "certain_rune_count": 1,
+    "certainty_note": "Only 1 rune is read with certainty in the source.",
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "z(1Z)",
+            "cleaned": "z(1Z)",
+            "runes": "ᛉ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Fundort/Namen: Der Brakteat stammt, zusammen mit einem unbeschrifteten B-Brakteaten (IK 20), aus einem Hortfund und wurde 1927 dem dänischen Nationalmuseum in Kopenhagen zum Kauf angeboten. Da die Brakteaten angeblich während des Krieges in Russland an der Beresina gefunden worden waren (Mackeprang 1952, 185f.), werden sie in älteren Publikationen unter der Fundortbezeichnung \"Beresina-Raum\" behandelt. Nach neueren Untersuchungen durch Bursche (1996) gehörten sie jedoch zu dem Hortfund von Zagórzyn (Wielkopolska, Polen), der 1926/1927 in einem Bronzekessel aufgefunden wurde (s. auch Axboe et al. 2011, 897). Externe Datierung: Der Hortfund von Zagórzyn enthielt u.a. römische Goldmedallions von Constantin II. (316-337) und Valentinian I. (367-375) sowie Solidi aus der zweiten Hälfte des 4. Jh.s. und weitere Objekte, wie goldene Perlen, Goldringe, eine Silberschnalle und eine goldene Menschenfigur (Axboe 2004, 326). Die Beifunde datieren die Niederlegung frühestens an das Ende des 4. Jh.s. Der Herstellungszeitraum der Goldbrakteaten umfasst nur etwa 100 Jahre von der Mitte des 5. bis in die zweite Hälfte des 6. Jh.s (Axboe 1998b, 232; Pesch 2005, 8). Insofern kann die Niederlegung des Hortfundes erst in der zweiten Hälfte des 5. Jh.s vollzogen worden sein. Die Darstellung auf dem Brakteaten gehört zudem bereits zu den stilisierten, entwickelten Formen, die eher am Ende des 5. Jh.s auftreten (Axboe 1998b, 233-248). Inschrift/Inschriftcharakter: Auf dem Brakteaten befinden sich eine Swastika und ein Zeichen, das wie eine Besenrune aussieht, beide mit punktförmigen Verdickungen an den Enden. Axboe et al. (1986, 19) halten eine Vergesellschaftung von Rune und Zeichen für möglich. Nowak (2003, 564) hingegen hält es für fraglich, ob in dem Zeichen eine Rune vorliegt.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "320",
+        "url": "https://www.runesdb.de/en/find/320",
+        "signum": "IK 217"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "z(1Z)",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

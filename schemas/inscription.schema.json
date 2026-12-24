@@ -1,0 +1,466 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://wurda.org/schemas/inscriptions/continental-inscription.schema.json",
+  "title": "Wurda Continental Inscription Record",
+  "description": "One continental early runic inscription record based on RunesDB.de find data (RuneS, CC BY-SA 4.0).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format_version",
+    "id",
+    "corpus",
+    "corpus_label",
+    "signum",
+    "source_id",
+    "source_url",
+    "other_signa",
+    "region_label",
+    "title_en",
+    "title_de",
+    "object",
+    "dating",
+    "inscription",
+    "readings",
+    "tokens",
+    "source"
+  ],
+  "properties": {
+    "format_version": { "type": "integer", "const": 2 },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "corpus": { "type": "string", "const": "continental" },
+    "corpus_label": { "type": "string", "const": "Germany and neighbours" },
+    "signum": { "type": "string", "minLength": 1 },
+    "source_id": { "type": "string", "pattern": "^[0-9]+$" },
+    "source_url": {
+      "type": "string",
+      "pattern": "^https://www\\.runesdb\\.de/en/find/[0-9]+$"
+    },
+    "other_signa": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "region_label": { "type": "string", "minLength": 1 },
+    "title_en": { "type": ["string", "null"] },
+    "title_de": { "type": ["string", "null"] },
+    "object": { "$ref": "#/$defs/Object" },
+    "dating": { "$ref": "#/$defs/Dating" },
+    "inscription": { "$ref": "#/$defs/Inscription" },
+    "readings": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/Reading" }
+    },
+    "tokens": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/Token" }
+    },
+    "source": { "$ref": "#/$defs/CorpusSource" }
+  },
+  "$defs": {
+    "Coordinates": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["lat", "lon"],
+      "properties": {
+        "lat": { "type": "number", "minimum": -90, "maximum": 90 },
+        "lon": { "type": "number", "minimum": -180, "maximum": 180 }
+      }
+    },
+    "FindPlace": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "place",
+        "parish",
+        "district",
+        "municipality",
+        "country",
+        "coordinates",
+        "unknown_provenance"
+      ],
+      "properties": {
+        "place": { "type": ["string", "null"] },
+        "parish": { "type": ["string", "null"] },
+        "district": { "type": ["string", "null"] },
+        "municipality": { "type": ["string", "null"] },
+        "country": { "type": ["string", "null"] },
+        "coordinates": {
+          "oneOf": [
+            { "type": "null" },
+            { "$ref": "#/$defs/Coordinates" }
+          ]
+        },
+        "unknown_provenance": { "type": "boolean" }
+      }
+    },
+    "Object": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "object_type_en",
+        "object_type_de",
+        "material_type",
+        "material_type_en",
+        "material",
+        "material_en",
+        "material_de",
+        "find_place",
+        "current_location",
+        "lost"
+      ],
+      "properties": {
+        "type": { "type": ["string", "null"] },
+        "object_type_en": { "type": ["string", "null"] },
+        "object_type_de": { "type": ["string", "null"] },
+        "material_type": { "type": ["string", "null"] },
+        "material_type_en": { "type": ["string", "null"] },
+        "material": { "type": ["string", "null"] },
+        "material_en": { "type": ["string", "null"] },
+        "material_de": { "type": ["string", "null"] },
+        "find_place": { "$ref": "#/$defs/FindPlace" },
+        "current_location": { "type": ["string", "null"] },
+        "lost": { "type": "boolean" }
+      }
+    },
+    "Dating": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "period", "year_from", "year_to", "basis"],
+      "properties": {
+        "text": { "type": "string", "minLength": 1 },
+        "period": {
+          "type": "string",
+          "enum": ["early_runic"]
+        },
+        "year_from": { "type": ["integer", "null"] },
+        "year_to": { "type": ["integer", "null"] },
+        "basis": { "type": ["string", "null"] }
+      }
+    },
+    "LetterId": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "variant", "status"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "variant": { "type": ["string", "null"] },
+        "status": {
+          "type": "string",
+          "enum": ["clear", "uncertain", "lost"]
+        }
+      }
+    },
+    "DamageSpan": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "start", "end"],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": ["uncertain", "supplied", "lacuna", "unreadable"]
+        },
+        "start": { "type": "integer", "minimum": 0 },
+        "end": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "Line": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "index",
+        "text",
+        "cleaned",
+        "runes",
+        "runes_basis",
+        "runes_reason",
+        "letter_ids",
+        "direction",
+        "damage"
+      ],
+      "properties": {
+        "index": { "type": "integer", "minimum": 0 },
+        "text": { "type": "string" },
+        "cleaned": { "type": "string" },
+        "runes": { "type": ["string", "null"] },
+        "runes_basis": {
+          "type": ["string", "null"],
+          "enum": [null, "rendering_of_reading"]
+        },
+        "runes_reason": { "type": ["string", "null"] },
+        "letter_ids": {
+          "type": ["array", "null"],
+          "items": { "$ref": "#/$defs/LetterId" }
+        },
+        "direction": {
+          "type": ["string", "null"],
+          "enum": [null, "ltr", "rtl", "boustrophedon"]
+        },
+        "damage": {
+          "type": ["array", "null"],
+          "items": { "$ref": "#/$defs/DamageSpan" }
+        }
+      }
+    },
+    "Section": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["label", "variant_group", "period", "lines"],
+      "properties": {
+        "label": { "type": "string", "minLength": 1 },
+        "variant_group": { "type": ["string", "null"] },
+        "period": {
+          "type": "string",
+          "enum": ["early_runic", "other"]
+        },
+        "lines": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/Line" }
+        }
+      }
+    },
+    "Inscription": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "transliteration",
+        "ornamental",
+        "certain_rune_count",
+        "certainty_note",
+        "sections"
+      ],
+      "properties": {
+        "transliteration": { "type": "string" },
+        "ornamental": { "type": "boolean" },
+        "certain_rune_count": { "type": "integer", "minimum": 0 },
+        "certainty_note": { "type": ["string", "null"] },
+        "sections": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/Section" }
+        }
+      }
+    },
+    "ReadingSource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["database", "runes_id", "url", "signum"],
+      "properties": {
+        "database": { "type": "string", "minLength": 1 },
+        "runes_id": { "type": "string", "pattern": "^[0-9]+$" },
+        "url": {
+          "type": "string",
+          "pattern": "^https://www\\.runesdb\\.de/en/find/[0-9]+$"
+        },
+        "signum": { "type": "string", "minLength": 1 }
+      }
+    },
+    "Reading": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "language_label", "text", "scholar", "source"],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": ["translation_en", "translation_de", "note_en", "note_de"]
+        },
+        "language_label": { "type": "string", "minLength": 1 },
+        "text": { "type": "string", "minLength": 1 },
+        "scholar": { "type": ["string", "null"] },
+        "source": { "$ref": "#/$defs/ReadingSource" }
+      }
+    },
+    "Span": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["start", "end"],
+      "properties": {
+        "start": { "type": "integer", "minimum": 0 },
+        "end": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "RunesDbLinkSource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "database", "runes_id", "signum", "url"],
+      "properties": {
+        "kind": { "const": "runesdb" },
+        "database": { "type": "string", "minLength": 1 },
+        "runes_id": { "type": "string", "pattern": "^[0-9]+$" },
+        "signum": { "type": "string", "minLength": 1 },
+        "url": {
+          "type": "string",
+          "pattern": "^https://www\\.runesdb\\.de/en/find/[0-9]+$"
+        }
+      }
+    },
+    "WiktionaryLinkSource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "page", "url", "dump_date", "lexicon_pack"],
+      "properties": {
+        "kind": { "const": "wiktionary" },
+        "page": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "pattern": "^https://" },
+        "dump_date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "lexicon_pack": { "type": "string", "minLength": 1 },
+        "term": { "type": "string", "minLength": 1 },
+        "lang": { "type": "string", "minLength": 1 }
+      }
+    },
+    "ToolLinkSource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "tool", "version"],
+      "properties": {
+        "kind": { "const": "tool" },
+        "tool": { "type": "string", "minLength": 1 },
+        "version": { "type": "string", "minLength": 1 }
+      }
+    },
+    "LinkSource": {
+      "oneOf": [
+        { "$ref": "#/$defs/RunesDbLinkSource" },
+        { "$ref": "#/$defs/WiktionaryLinkSource" },
+        { "$ref": "#/$defs/ToolLinkSource" }
+      ]
+    },
+    "TokenLink": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["entry", "kind", "basis", "status", "matched_form", "sources"],
+      "properties": {
+        "entry": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(?:-[a-z0-9]+)*/[a-z0-9]+(?:-[a-z0-9]+)*-[1-9][0-9]*$"
+        },
+        "kind": {
+          "type": "string",
+          "enum": ["direct", "compound"]
+        },
+        "basis": {
+          "type": "string",
+          "enum": ["sources_agree", "reviewed", "analyser", "reader", "compound_guess"]
+        },
+        "status": {
+          "type": "string",
+          "enum": ["accepted", "proposed"]
+        },
+        "matched_form": { "type": "string", "minLength": 1 },
+        "why": { "type": "string", "minLength": 1 },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/LinkSource" }
+        },
+        "by": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9_-]*$"
+        },
+        "date": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "status": { "const": "accepted" } } },
+          "then": {
+            "properties": {
+              "basis": { "enum": ["sources_agree", "reviewed"] }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "basis": { "const": "reviewed" } } },
+          "then": {
+            "required": ["by", "date"],
+            "properties": { "status": { "const": "accepted" } }
+          },
+          "else": {
+            "not": {
+              "anyOf": [
+                { "required": ["by"] },
+                { "required": ["date"] }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "Token": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "index",
+        "section",
+        "raw",
+        "span",
+        "normalised",
+        "links",
+        "unlinked_reason"
+      ],
+      "properties": {
+        "index": { "type": "integer", "minimum": 0 },
+        "section": { "type": "string", "minLength": 1 },
+        "raw": { "type": "string", "minLength": 1 },
+        "span": { "$ref": "#/$defs/Span" },
+        "normalised": { "type": ["string", "null"] },
+        "links": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/TokenLink" }
+        },
+        "unlinked_reason": {
+          "type": ["string", "null"],
+          "enum": [
+            null,
+            "unmatched_pending",
+            "no_entry",
+            "lacuna",
+            "uncertain_reading",
+            "latin_script",
+            "non_elder_futhark",
+            "futhark_row",
+            "non_lexical"
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "links": { "maxItems": 0 } } },
+          "then": {
+            "properties": { "unlinked_reason": { "type": "string", "minLength": 1 } }
+          },
+          "else": {
+            "properties": { "unlinked_reason": { "type": "null" } }
+          }
+        }
+      ]
+    },
+    "CorpusSource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "database",
+        "version",
+        "archive",
+        "sha256",
+        "downloaded",
+        "url",
+        "licence"
+      ],
+      "properties": {
+        "database": { "type": "string", "minLength": 1 },
+        "version": { "type": "string", "minLength": 1 },
+        "archive": { "type": "string", "minLength": 1 },
+        "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "downloaded": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "url": { "type": "string", "pattern": "^https://" },
+        "licence": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

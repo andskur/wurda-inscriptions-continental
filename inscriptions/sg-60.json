@@ -1,0 +1,110 @@
+{
+  "format_version": 2,
+  "id": "sg-60",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-60",
+  "source_id": "388",
+  "source_url": "https://www.runesdb.de/en/find/388",
+  "other_signa": [
+    "NOR1998;17",
+    "NoR 13"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Kaltbrunn, strap-end",
+  "title_de": "Riemenzunge von Kaltbrunn",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "bronze",
+    "material_en": "bronze",
+    "material_de": "Bronze",
+    "find_place": {
+      "place": "Kaltbrunn",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 47.716667,
+        "lon": 9.066667
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "670-695",
+    "period": "early_runic",
+    "year_from": 670,
+    "year_to": 695,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "?",
+    "ornamental": false,
+    "certain_rune_count": 0,
+    "certainty_note": "No runes are read with certainty in the source.",
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "?",
+            "cleaned": "?",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Aufbewahrungsort/Kontext/Vollständigkeit/Erhaltungszustand/Objektmaße: Es gibt zu der Inschrift nur eine kurze Publikation mit unvollständigen Informationen (NOR1998;17). Externe Datierung: s. Düwel et al. (2020, S. 322)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "388",
+        "url": "https://www.runesdb.de/en/find/388",
+        "signum": "SG-60"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "?",
+      "span": {
+        "start": 0,
+        "end": 1
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "format_version": 2,
+  "id": "ik-239",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "IK 239",
+  "source_id": "326",
+  "source_url": "https://www.runesdb.de/en/find/326",
+  "other_signa": [],
+  "region_label": "Continental bracteate (IK)",
+  "title_en": "Elstertrebnitz, bracteate (A-type)",
+  "title_de": "Brakteat (A-Typ) von Elstertrebnitz",
+  "object": {
+    "type": "bracteate",
+    "object_type_en": "bracteate",
+    "object_type_de": "Brakteat",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "gold",
+    "material_en": "gold",
+    "material_de": "Gold",
+    "find_place": {
+      "place": "Elstertrebnitz",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 51.15,
+        "lon": 12.233333
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Historiska museet",
+    "lost": false
+  },
+  "dating": {
+    "text": "440-510",
+    "period": "early_runic",
+    "year_from": 440,
+    "year_to": 510,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(3Z) |\nI |",
+    "ornamental": false,
+    "certain_rune_count": 0,
+    "certainty_note": "No runes are read with certainty in the source.",
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(3Z)",
+            "cleaned": "(3Z)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "I",
+            "cleaned": "I",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "contains_latin_letters",
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(3Z)",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "non_lexical"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "I",
+      "span": {
+        "start": 7,
+        "end": 8
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "format_version": 2,
+  "id": "sg-62",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-62",
+  "source_id": "196",
+  "source_url": "https://www.runesdb.de/en/find/196",
+  "other_signa": [
+    "O27"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Kirchheim unter Teck, bow brooch",
+  "title_de": "Bügelfibel von Kirchheim unter Teck",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Kirchheim unter Teck",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 48.65,
+        "lon": 9.45
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Landesmuseum Württemberg",
+    "lost": false
+  },
+  "dating": {
+    "text": "560-610",
+    "period": "early_runic",
+    "year_from": 560,
+    "year_to": 610,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(1?) |\nbada(h 1? ali) |",
+    "ornamental": false,
+    "certain_rune_count": 4,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(1?)",
+            "cleaned": "(1?)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 4
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "bada(h 1? ali)",
+            "cleaned": "bada(h 1? ali)",
+            "runes": "ᛒᚨᛞᚨ(ᚺ … ᚨᛚᛁ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 4,
+                "end": 14
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: s. Düwel et al. (2020, S. 331, 333)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "196",
+        "url": "https://www.runesdb.de/en/find/196",
+        "signum": "SG-62"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(1?)",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "bada(h 1? ali)",
+      "span": {
+        "start": 7,
+        "end": 21
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "format_version": 2,
+  "id": "sg-80",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-80",
+  "source_id": "393",
+  "source_url": "https://www.runesdb.de/en/find/393",
+  "other_signa": [
+    "NOR2000;11",
+    "NoR 15"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Mertingen, bow brooch",
+  "title_de": "Bügelfibel von Mertingen",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Mertingen",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 48.65,
+        "lon": 10.8
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Kunstsammlungen und Museen Augsburg",
+    "lost": false
+  },
+  "dating": {
+    "text": "560-585",
+    "period": "early_runic",
+    "year_from": 560,
+    "year_to": 585,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "ieo(k) |\naun |",
+    "ornamental": false,
+    "certain_rune_count": 6,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ieo(k)",
+            "cleaned": "ieo(k)",
+            "runes": "ᛁᛖᛟ(ᚲ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 3,
+                "end": 6
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "aun",
+            "cleaned": "aun",
+            "runes": "ᚨᚢᚾ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: s. Düwel et al. (2020, S. 412ff.)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "393",
+        "url": "https://www.runesdb.de/en/find/393",
+        "signum": "SG-80"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "ieo(k)",
+      "span": {
+        "start": 0,
+        "end": 6
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "aun",
+      "span": {
+        "start": 9,
+        "end": 12
+      },
+      "normalised": "aun",
+      "links": [
+        {
+          "entry": "gem-pro/aunaz-1",
+          "kind": "direct",
+          "basis": "analyser",
+          "status": "proposed",
+          "matched_form": "aun",
+          "why": "wurda analyse (pack, Case=Voc|Number=Sing)",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "393",
+              "signum": "SG-80",
+              "url": "https://www.runesdb.de/en/find/393"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda analyse",
+              "version": "0.6.0"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

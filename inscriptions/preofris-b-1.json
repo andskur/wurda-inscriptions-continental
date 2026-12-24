@@ -1,0 +1,152 @@
+{
+  "format_version": 2,
+  "id": "preofris-b-1",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "PreOFris-B-1",
+  "source_id": "701",
+  "source_url": "https://www.runesdb.de/en/find/701",
+  "other_signa": [
+    "I, 7380",
+    "OFRC2"
+  ],
+  "region_label": "Continental North Sea / Frisian (PreOFris)",
+  "title_en": "Amay, comb",
+  "title_de": "Kamm von Amay",
+  "object": {
+    "type": "tool/implement",
+    "object_type_en": "tool/implement",
+    "object_type_de": "Werkzeug/Gerät",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "bone",
+    "material_en": "bone",
+    "material_de": "Knochen",
+    "find_place": {
+      "place": "Amay",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 50.555833,
+        "lon": 5.339444
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Grand Curtius",
+    "lost": false
+  },
+  "dating": {
+    "text": "575-625",
+    "period": "early_runic",
+    "year_from": 575,
+    "year_to": 625,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "](e)da",
+    "ornamental": false,
+    "certain_rune_count": 2,
+    "certainty_note": "Only 2 runes are read with certainty in the source.",
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "](e)da",
+            "cleaned": "](e)da",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "frisian_or_non_elder_futhark_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 1,
+                "end": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "machte",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "701",
+        "url": "https://www.runesdb.de/en/find/701",
+        "signum": "PreOFris-B-1"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "did, made",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "701",
+        "url": "https://www.runesdb.de/en/find/701",
+        "signum": "PreOFris-B-1"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Transliteration:s. Kaiser demnächst. Übersetzung: wahrscheinlich 'machte' 3. Ps. Sg. Prät. (Kaiser demnächst)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "701",
+        "url": "https://www.runesdb.de/en/find/701",
+        "signum": "PreOFris-B-1"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration: cf. Kaiser forthccoming. Translation: probably 'did, made' 3. ps. sg. pret. (cf. Kaiser forthc.)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "701",
+        "url": "https://www.runesdb.de/en/find/701",
+        "signum": "PreOFris-B-1"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(e)da",
+      "span": {
+        "start": 1,
+        "end": 6
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

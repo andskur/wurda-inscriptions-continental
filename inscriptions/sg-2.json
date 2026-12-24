@@ -1,0 +1,181 @@
+{
+  "format_version": 2,
+  "id": "sg-2",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-2",
+  "source_id": "176",
+  "source_url": "https://www.runesdb.de/en/find/176",
+  "other_signa": [
+    "KJ7",
+    "O1"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Aquincum, bow brooch",
+  "title_de": "Bügelfibel von Aquincum",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Aquincum",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 47.56361,
+        "lon": 19.049166
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Budapesti Történeti Múzeum, Aquincumi Múzeum és Régészeti Park",
+    "lost": false
+  },
+  "dating": {
+    "text": "535-560",
+    "period": "early_runic",
+    "year_from": 535,
+    "year_to": 560,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "fuþarkg(w) |\n(1?)lain ˈ kŋia |",
+    "ornamental": false,
+    "certain_rune_count": 15,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "fuþarkg(w)",
+            "cleaned": "fuþarkg(w)",
+            "runes": "ᚠᚢᚦᚨᚱᚲᚷ(ᚹ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 8,
+                "end": 11
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "(1?)lain ˈ kŋia",
+            "cleaned": "(1?)lain kŋia",
+            "runes": "…ᛚᚨᛁᚾ ᚲᛜᛁᚨ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "fuþarkgw …",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "176",
+        "url": "https://www.runesdb.de/en/find/176",
+        "signum": "SG-2"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "fuþarkgw …",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "176",
+        "url": "https://www.runesdb.de/en/find/176",
+        "signum": "SG-2"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Fundort: Bei \"Aquincum\" handelt es sich um den Namen der römischen Stadt, die an der Stelle des heutigen Budapest lag. Externe Datierung: s. Düwel et al. (2020, S. 9, 10)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "176",
+        "url": "https://www.runesdb.de/en/find/176",
+        "signum": "SG-2"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "fuþarkg(w)",
+      "span": {
+        "start": 0,
+        "end": 11
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "(1?)lain",
+      "span": {
+        "start": 14,
+        "end": 22
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "kŋia",
+      "span": {
+        "start": 26,
+        "end": 31
+      },
+      "normalised": "kŋia",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

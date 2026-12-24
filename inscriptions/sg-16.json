@@ -1,0 +1,133 @@
+{
+  "format_version": 2,
+  "id": "sg-16",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-16",
+  "source_id": "191",
+  "source_url": "https://www.runesdb.de/en/find/191",
+  "other_signa": [
+    "O7"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Bopfingen, animal brooch",
+  "title_de": "Vierpassfibel von Bopfingen",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Bopfingen",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 48.85,
+        "lon": 10.35
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Landesmuseum Württemberg",
+    "lost": false
+  },
+  "dating": {
+    "text": "520-620",
+    "period": "early_runic",
+    "year_from": 520,
+    "year_to": 620,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "mauo |",
+    "ornamental": false,
+    "certain_rune_count": 4,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "mauo",
+            "cleaned": "mauo",
+            "runes": "ᛗᚨᚢᛟ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Mauo.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "191",
+        "url": "https://www.runesdb.de/en/find/191",
+        "signum": "SG-16"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Mauo.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "191",
+        "url": "https://www.runesdb.de/en/find/191",
+        "signum": "SG-16"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: s. Düwel et al. (2020, S. 102f.)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "191",
+        "url": "https://www.runesdb.de/en/find/191",
+        "signum": "SG-16"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "mauo",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": "mauo",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "format_version": 2,
+  "id": "ik-386",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "IK 386",
+  "source_id": "139",
+  "source_url": "https://www.runesdb.de/en/find/139",
+  "other_signa": [
+    "KJ138"
+  ],
+  "region_label": "Continental bracteate (IK)",
+  "title_en": "Wapno, bracteate (C-type)",
+  "title_de": "Brakteat (C-Typ) von Wapno",
+  "object": {
+    "type": "bracteate",
+    "object_type_en": "bracteate",
+    "object_type_de": "Brakteat",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "gold",
+    "material_en": "gold",
+    "material_de": "Gold",
+    "find_place": {
+      "place": "Wapno",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 52.908333,
+        "lon": 17.4725
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Staatliche Museen zu Berlin, Preußischer Kulturbesitz, Museum für Vor- und Frühgeschichte",
+    "lost": false
+  },
+  "dating": {
+    "text": "440-590",
+    "period": "early_runic",
+    "year_from": 440,
+    "year_to": 590,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "sabar |",
+    "ornamental": false,
+    "certain_rune_count": 5,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "sabar",
+            "cleaned": "sabar",
+            "runes": "ᛊᚨᛒᚨᚱ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Träger/Aufbewahrungsort: Der Brakteat war nach 1945 verschollen (s. Krause/Jankuhn 1966, S. 275), befindet sich aber jetzt wieder im Museum (s. IK 386). Ursprünglich existierte noch ein zweites modelgleiches Exemplar, das aber seit 1874 unauffindbar ist.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "139",
+        "url": "https://www.runesdb.de/en/find/139",
+        "signum": "IK 386"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "sabar",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": "sabar",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

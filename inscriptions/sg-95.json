@@ -1,0 +1,172 @@
+{
+  "format_version": 2,
+  "id": "sg-95",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-95",
+  "source_id": "146",
+  "source_url": "https://www.runesdb.de/en/find/146",
+  "other_signa": [
+    "KJ145",
+    "O36"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Osthofen, disc brooch",
+  "title_de": "Scheibenfibel von Osthofen",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "bronze",
+    "material_en": "bronze",
+    "material_de": "Bronze",
+    "find_place": {
+      "place": "Osthofen",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 49.7,
+        "lon": 8.333333
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Landesmuseum Mainz",
+    "lost": false
+  },
+  "dating": {
+    "text": "585-610",
+    "period": "early_runic",
+    "year_from": 585,
+    "year_to": 610,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "go[1?] ˈ furad[1?](h)d(e)o(f)ile(1Z) |",
+    "ornamental": false,
+    "certain_rune_count": 12,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "go[1?] ˈ furad[1?](h)d(e)o(f)ile(1Z)",
+            "cleaned": "go[1?] furad[1?](h)d(e)o(f)ile(1Z)",
+            "runes": "ᚷᛟ… ᚠᚢᚱᚨᛞ…(ᚺ)ᛞ(ᛖ)ᛟ(ᚠ)ᛁᛚᛖ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 2,
+                "end": 6
+              },
+              {
+                "kind": "lacuna",
+                "start": 15,
+                "end": 19
+              },
+              {
+                "kind": "uncertain",
+                "start": 19,
+                "end": 22
+              },
+              {
+                "kind": "uncertain",
+                "start": 23,
+                "end": 26
+              },
+              {
+                "kind": "uncertain",
+                "start": 27,
+                "end": 30
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "… Teufel/Theophilus",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "146",
+        "url": "https://www.runesdb.de/en/find/146",
+        "signum": "SG-95"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "… devil/Theophilus",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "146",
+        "url": "https://www.runesdb.de/en/find/146",
+        "signum": "SG-95"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: Die Pressblechfibel datiert typologisch in die Jahrzehnte vor und um 600 (Klein-Pfeuffer 1993, 136f.; Martin 2004, 181; s. auch Düwel et al. 2020, S. 497, 499f.).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "146",
+        "url": "https://www.runesdb.de/en/find/146",
+        "signum": "SG-95"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "go[1?]",
+      "span": {
+        "start": 0,
+        "end": 6
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "furad[1?](h)d(e)o(f)ile(1Z)",
+      "span": {
+        "start": 10,
+        "end": 37
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "format_version": 2,
+  "id": "sg-36",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-36",
+  "source_id": "441",
+  "source_url": "https://www.runesdb.de/en/find/441",
+  "other_signa": [],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Frienstedt, comb",
+  "title_de": "Kamm von Frienstedt",
+  "object": {
+    "type": "tool/implement",
+    "object_type_en": "tool/implement",
+    "object_type_de": "Werkzeug/Gerät",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "antler",
+    "material_en": "antler",
+    "material_de": "Geweih",
+    "find_place": {
+      "place": "Frienstedt",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 50.955555,
+        "lon": 10.908055
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Thüringisches Landesamt für Denkmalpflege und Archäologie",
+    "lost": false
+  },
+  "dating": {
+    "text": "250-320",
+    "period": "early_runic",
+    "year_from": 250,
+    "year_to": 320,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "kaba |",
+    "ornamental": false,
+    "certain_rune_count": 4,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "kaba",
+            "cleaned": "kaba",
+            "runes": "ᚲᚨᛒᚨ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Kamm.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "441",
+        "url": "https://www.runesdb.de/en/find/441",
+        "signum": "SG-36"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "comb.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "441",
+        "url": "https://www.runesdb.de/en/find/441",
+        "signum": "SG-36"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Fundjahr: Das Objekt wurde bei Ausgrabungen im Jahr 2000 gefunden; die Inschrift wurde 2011 im Archäologischen Landesmuseum Schloss Gottorf, Schleswig entdeckt (müdl. Auskunft Chr. Schmidt 5/2012). Externe Datierung: s. Düwel et al. (2020, S. 204, 206)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "441",
+        "url": "https://www.runesdb.de/en/find/441",
+        "signum": "SG-36"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "kaba",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": "kaba",
+      "links": [
+        {
+          "entry": "gem-pro/kambaz-1",
+          "kind": "direct",
+          "basis": "sources_agree",
+          "status": "accepted",
+          "matched_form": "kaba",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "441",
+              "signum": "SG-36",
+              "url": "https://www.runesdb.de/en/find/441"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Reconstruction:Proto-Germanic/kambaz",
+              "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/kambaz",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.10.01-3",
+              "term": "ᚲᚨᛒᚨ",
+              "lang": "gmw-pro"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

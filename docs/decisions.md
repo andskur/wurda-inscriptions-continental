@@ -1,0 +1,41 @@
+# Design Decisions
+
+## Separate CC BY-SA 4.0 repository
+
+RunesDB.de find data is licensed under CC BY-SA 4.0. The Scandinavian corpus in
+`andskur/wurda-inscriptions` is derived from Rundata 3.1 under ODbL 1.0 and
+DbCL 1.0. Because both are share-alike licences, the two corpora live in
+separate repositories, packs, and releases. Nothing is copied between them.
+
+## No invented language labels
+
+RuneS does not assign a language field to these finds. Each record carries
+`region_label` built from the scholarly number family and region (for example
+`South Germanic (SG)`). Records are not labelled Proto-Germanic or Proto-Norse.
+The `dating.period` field uses the neutral value `early_runic`.
+
+## Linking rule
+
+Automatic links (`basis: "sources_agree"`, `status: "accepted"`) require an
+exact match between a clearly read token and an unstarred, unbracketed runic
+descendant form listed by Wiktionary for one of the continental languages
+(`goh`, `osx`, `odt`, `ofs`, `gmw-pro`, `got`). Proto-Norse (`gmq-pro`) forms
+are never auto-accepted for continental finds; they appear only as proposals.
+Generated forms from `wurda analyse` or `wurda read` never prove a link.
+
+## Provenance and zero-date handling
+
+- `0` in RuneS dating fields means unknown. Ranges such as Meldorf (`0` to `200`)
+  and Osterrönfeld (`0` to `100`) record `year_from: null` and their stated
+  `year_to`.
+- SG-122 ("Berlin") was bought on the art market without a known find spot, and
+  SG-121 has no known find spot. Both set `unknown_provenance: true`, `place: null`,
+  `country: null`, and `coordinates: null`, while keeping the RuneS notes verbatim.
+- Shared scholarly numbers (`SG-10`, `SG-13`, `SG-23`, `SG-82`, `SG-118`,
+  `SG-119`, `SG-125`, `SG-134`) receive deterministic suffixes (`-a`, `-b`, `-c`)
+  ordered by title suffix and RuneS numeric ID.
+
+## Empty reviewer registry
+
+`reviewers.yaml` starts empty (`reviewers: {}`). Entries are added only by the
+maintainer or with explicit consent.

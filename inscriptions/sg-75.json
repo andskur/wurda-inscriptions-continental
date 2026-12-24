@@ -1,0 +1,183 @@
+{
+  "format_version": 2,
+  "id": "sg-75",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-75",
+  "source_id": "443",
+  "source_url": "https://www.runesdb.de/en/find/443",
+  "other_signa": [],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Mannheim-Seckenheim, capsule",
+  "title_de": "Kapsel von Mannheim-Seckenheim",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "bronze",
+    "material_en": "bronze",
+    "material_de": "Bronze",
+    "find_place": {
+      "place": "Mannheim-Seckenheim",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 49.466388,
+        "lon": 8.564444
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Reiss-Engelhorn-Museen",
+    "lost": false
+  },
+  "dating": {
+    "text": "640-670",
+    "period": "early_runic",
+    "year_from": 640,
+    "year_to": 670,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "beraad |\nod |\n(ud)o |",
+    "ornamental": false,
+    "certain_rune_count": 9,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "beraad",
+            "cleaned": "beraad",
+            "runes": "ᛒᛖᚱᚨᚨᛞ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "od",
+            "cleaned": "od",
+            "runes": "ᛟᛞ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 2,
+            "text": "(ud)o",
+            "cleaned": "(ud)o",
+            "runes": "(ᚢᛞ)ᛟ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Bera – A(n)do – Dudo",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "443",
+        "url": "https://www.runesdb.de/en/find/443",
+        "signum": "SG-75"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Bera – A(n)do – Dudo",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "443",
+        "url": "https://www.runesdb.de/en/find/443",
+        "signum": "SG-75"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: s. Düwel et al. (2020, S. 393, 395)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "443",
+        "url": "https://www.runesdb.de/en/find/443",
+        "signum": "SG-75"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "beraad",
+      "span": {
+        "start": 0,
+        "end": 6
+      },
+      "normalised": "beraad",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "od",
+      "span": {
+        "start": 9,
+        "end": 11
+      },
+      "normalised": "od",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "(ud)o",
+      "span": {
+        "start": 14,
+        "end": 19
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

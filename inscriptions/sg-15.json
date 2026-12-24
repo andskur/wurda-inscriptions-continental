@@ -1,0 +1,142 @@
+{
+  "format_version": 2,
+  "id": "sg-15",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-15",
+  "source_id": "220",
+  "source_url": "https://www.runesdb.de/en/find/220",
+  "other_signa": [],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Bopfingen, scabbard mouthpiece",
+  "title_de": "Scheidenmundblech von Bopfingen",
+  "object": {
+    "type": "weapon/weapon accessories",
+    "object_type_en": "weapon/weapon accessories",
+    "object_type_de": "Waffe/Waffenzubehör",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Bopfingen",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 48.85,
+        "lon": 10.35
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Stadtmuseum Nördlingen",
+    "lost": false
+  },
+  "dating": {
+    "text": "535-560",
+    "period": "early_runic",
+    "year_from": 535,
+    "year_to": 560,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(lku) |\n(ah) |",
+    "ornamental": false,
+    "certain_rune_count": 0,
+    "certainty_note": "No runes are read with certainty in the source.",
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(lku)",
+            "cleaned": "(lku)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "(ah)",
+            "cleaned": "(ah)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Inschriftcharakter: Arntz (Arntz/Böhner 1954, 147-149) sieht in den Zeichen keine eigentliche Runeninschrift, nimmt aber an, daß es sich um \"Nachfahren echter Runen\" handelt. Die Zeichen an sich würden eine Interpretation als (verderbte) lat. oder runische Schriftzeichen zulassen; daß es sich um Runen handelt, schließt Arntz aus der skandinavischen Herkunft des Objekts, der Existenz von Runenimitation v.a. auf Brakteaten und im Vergleich mit anderen von ihm als Weiheinschriften interpretierten Inschriften (vgl. Bezenye A, Sax von Hailfingen, Bernsteinperle von Weimar, Lanzenschaft von Kragehul, Schnalle von Vimose, Fonnås und Steindorf). Externe Datierung: s. Düwel et al. (2020, S. 98f.)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "220",
+        "url": "https://www.runesdb.de/en/find/220",
+        "signum": "SG-15"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(lku)",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "(ah)",
+      "span": {
+        "start": 8,
+        "end": 12
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

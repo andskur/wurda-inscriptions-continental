@@ -1,0 +1,126 @@
+{
+  "format_version": 2,
+  "id": "sg-89",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-89",
+  "source_id": "154",
+  "source_url": "https://www.runesdb.de/en/find/154",
+  "other_signa": [
+    "KJ152",
+    "O34"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Nordendorf, bow brooch 2",
+  "title_de": "Bügelfibel 2 von Nordendorf",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Nordendorf",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 48.595085,
+        "lon": 10.831102
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Kunstsammlungen und Museen Augsburg",
+    "lost": false
+  },
+  "dating": {
+    "text": "585-610",
+    "period": "early_runic",
+    "year_from": 585,
+    "year_to": 610,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(1?)irl(1?)ioel(1?) |",
+    "ornamental": false,
+    "certain_rune_count": 7,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(1?)irl(1?)ioel(1?)",
+            "cleaned": "(1?)irl(1?)ioel(1?)",
+            "runes": "…ᛁᚱᛚ…ᛁᛟᛖᛚ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 4
+              },
+              {
+                "kind": "unreadable",
+                "start": 7,
+                "end": 11
+              },
+              {
+                "kind": "unreadable",
+                "start": 15,
+                "end": 19
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: Aufgrund der Ähnlichkeit mit den Bügelfibeln aus Bopfingen und Straubing dürfte die Fibel II aus Nordendorf in die Mitte oder die zweite Hälfte des 6. Jh.s zu datieren sein, wobei der Tierstil I seinen Höhepunkt wohl in der Mitte des 6. Jh.s erreichte (Haseloff 1981, 566-569; s. auch Düwel et al. 2020, S. 471ff.).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "154",
+        "url": "https://www.runesdb.de/en/find/154",
+        "signum": "SG-89"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(1?)irl(1?)ioel(1?)",
+      "span": {
+        "start": 0,
+        "end": 19
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "format_version": 2,
+  "id": "sg-103",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-103",
+  "source_id": "451",
+  "source_url": "https://www.runesdb.de/en/find/451",
+  "other_signa": [],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Saint-Dizier, La Tuilerie Gräberfeld, sword pommel",
+  "title_de": "Schwertknauf von Saint-Dizier, La Tuilerie Gräberfeld",
+  "object": {
+    "type": "weapon/weapon accessories",
+    "object_type_en": "weapon/weapon accessories",
+    "object_type_de": "Waffe/Waffenzubehör",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Saint-Dizier",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 48.637778,
+        "lon": 4.948889
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Musée municipal de Saint-Dizier",
+    "lost": false
+  },
+  "dating": {
+    "text": "535-560",
+    "period": "early_runic",
+    "year_from": 535,
+    "year_to": 560,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(?)lu |",
+    "ornamental": false,
+    "certain_rune_count": 2,
+    "certainty_note": "Only 2 runes are read with certainty in the source.",
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(?)lu",
+            "cleaned": "(?)lu",
+            "runes": "…ᛚᚢ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "alu.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "451",
+        "url": "https://www.runesdb.de/en/find/451",
+        "signum": "SG-103"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: s. Düwel et al. (2020, S. 549, 551)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "451",
+        "url": "https://www.runesdb.de/en/find/451",
+        "signum": "SG-103"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(?)lu",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "format_version": 2,
+  "id": "ik-76",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "IK 76",
+  "source_id": "289",
+  "source_url": "https://www.runesdb.de/en/find/289",
+  "other_signa": [
+    "OFRC7",
+    "68-42"
+  ],
+  "region_label": "Continental bracteate (IK)",
+  "title_en": "Wurt Hitsum, bracteate (A-type)",
+  "title_de": "Brakteat (A-Typ) von Wurt Hitsum",
+  "object": {
+    "type": "bracteate",
+    "object_type_en": "bracteate",
+    "object_type_de": "Brakteat",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "gold",
+    "material_en": "gold",
+    "material_de": "Gold",
+    "find_place": {
+      "place": "Wurt Hitsum",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.165278,
+        "lon": 5.518333
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Fries Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "460-490",
+    "period": "early_runic",
+    "year_from": 460,
+    "year_to": 490,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "fozo |\ng(1?)o(1?)a |",
+    "ornamental": false,
+    "certain_rune_count": 7,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "fozo",
+            "cleaned": "fozo",
+            "runes": "ᚠᛟᛉᛟ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "g(1?)o(1?)a",
+            "cleaned": "g(1?)o(1?)a",
+            "runes": "ᚷ…ᛟ…ᚨ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 1,
+                "end": 5
+              },
+              {
+                "kind": "unreadable",
+                "start": 6,
+                "end": 10
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Fundort/Namen: Der Brakteat wird in der Forschung zumeist unter \"IK 76 Wurt Hitsum-A\" behandelt. Die Schreibung des Fundorts - westfries. \"Hitsum\" - lautet im Niederländischen \"Hitzum\". Externe Datierung: Die Brakteaten werden im allgemeinen in den Zeitraum zwischen 450 und 550 nach Chr. datiert (Düwel 1970, 284; Pesch 2005, 8). Die frühen Stücke, zu denen auch der A-Brakteat aus Hitsum zu zählen ist, stammen aus der zweiten Hälfte bzw. überwiegend aus dem letzten Viertel des 5. Jh.s (Seebold 1996, 184).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "289",
+        "url": "https://www.runesdb.de/en/find/289",
+        "signum": "IK 76"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "fozo",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": "fozo",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "g(1?)o(1?)a",
+      "span": {
+        "start": 7,
+        "end": 18
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

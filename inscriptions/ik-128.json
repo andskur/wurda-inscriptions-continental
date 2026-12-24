@@ -1,0 +1,155 @@
+{
+  "format_version": 2,
+  "id": "ik-128",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "IK 128",
+  "source_id": "134",
+  "source_url": "https://www.runesdb.de/en/find/134",
+  "other_signa": [
+    "KJ133"
+  ],
+  "region_label": "Continental bracteate (IK)",
+  "title_en": "Nebenstedt (I), bracteate (B-type)",
+  "title_de": "Brakteat (B-Typ) von Nebenstedt (I)",
+  "object": {
+    "type": "bracteate",
+    "object_type_en": "bracteate",
+    "object_type_de": "Brakteat",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "gold",
+    "material_en": "gold",
+    "material_de": "Gold",
+    "find_place": {
+      "place": "Nebenstedt (I)",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.098056,
+        "lon": 11.126667
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Nationalmuseet",
+    "lost": false
+  },
+  "dating": {
+    "text": "400-500",
+    "period": "early_runic",
+    "year_from": 400,
+    "year_to": 500,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "glïaugizu |\nïur(1?)z(0-1?) |",
+    "ornamental": false,
+    "certain_rune_count": 13,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "glïaugizu",
+            "cleaned": "glïaugizu",
+            "runes": "ᚷᛚᛇᚨᚢᚷᛁᛉᚢ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "ïur(1?)z(0-1?)",
+            "cleaned": "ïur(1?)z(0-1?)",
+            "runes": "ᛇᚢᚱ…ᛉ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 4,
+                "end": 8
+              },
+              {
+                "kind": "unreadable",
+                "start": 9,
+                "end": 15
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Glīaugiz …",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "134",
+        "url": "https://www.runesdb.de/en/find/134",
+        "signum": "IK 128"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Glīaugiz …",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "134",
+        "url": "https://www.runesdb.de/en/find/134",
+        "signum": "IK 128"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "glïaugizu",
+      "span": {
+        "start": 0,
+        "end": 10
+      },
+      "normalised": "glïaugizu",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "ïur(1?)z(0-1?)",
+      "span": {
+        "start": 13,
+        "end": 28
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "format_version": 2,
+  "id": "duwel-gebuhr1981-168",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "Düwel/Gebühr1981;168",
+  "source_id": "197",
+  "source_url": "https://www.runesdb.de/en/find/197",
+  "other_signa": [],
+  "region_label": "Continental early runic (D)",
+  "title_en": "Meldorf, brooch (Almgren Type II)",
+  "title_de": "Rollenkappenfibel von Meldorf",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "bronze",
+    "material_en": "bronze",
+    "material_de": "Bronze",
+    "find_place": {
+      "place": "Meldorf",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 54.08972,
+        "lon": 9.0725
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Museum für Archäologie Schloss Gottorf",
+    "lost": false
+  },
+  "dating": {
+    "text": "up to 200",
+    "period": "early_runic",
+    "year_from": null,
+    "year_to": 200,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(4?) |",
+    "ornamental": false,
+    "certain_rune_count": 0,
+    "certainty_note": "No runes are read with certainty in the source.",
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(4?)",
+            "cleaned": "(4?)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Fundjahr: Der Beschriftung nach muss die Fibel spätestens während des zweiten Weltkriegs in den Besitz des Museums gekommen sein, sie wurde aber erst 1968 ausgepackt und magaziniert (Düwel/Gebühr 1981, 159-161). Die Runeninschrift wurde 1979 durch Michael Gebühr entdeckt (Düwel 2007, 167). Externe Datierung: Die Fibel wurde aufgrund von typologischen Erwägungen wohl noch in der 1. Hälfte des 1. Jh.s (Stufe B1 nach Eggers) angefertigt, aufgrund der starken Abnutzung aber möglicherweise bis in das 2. Jh. hinein genutzt (Leube 1998, 61; Düwel/Gebühr 2001, 521). Inschriftcharakter: Es handelt sich bei der Inschrift um Proto-Runen oder lateinische Kapitalis.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "197",
+        "url": "https://www.runesdb.de/en/find/197",
+        "signum": "Düwel/Gebühr1981;168"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(4?)",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

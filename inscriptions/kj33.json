@@ -1,0 +1,120 @@
+{
+  "format_version": 2,
+  "id": "kj33",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "KJ33",
+  "source_id": "23",
+  "source_url": "https://www.runesdb.de/en/find/23",
+  "other_signa": [
+    "AZ2"
+  ],
+  "region_label": "Continental early runic (KJ)",
+  "title_en": "Kovel, lance head",
+  "title_de": "Lanzenblatt von Kovel",
+  "object": {
+    "type": "weapon/weapon accessories",
+    "object_type_en": "weapon/weapon accessories",
+    "object_type_de": "Waffe/Waffenzubehör",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "iron",
+    "material_en": "iron",
+    "material_de": "Eisen",
+    "find_place": {
+      "place": "Kovel",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 51.216667,
+        "lon": 24.716667
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "240-340",
+    "period": "early_runic",
+    "year_from": 240,
+    "year_to": 340,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(t)ilari(d)s",
+    "ornamental": false,
+    "certain_rune_count": 6,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(t)ilari(d)s",
+            "cleaned": "(t)ilari(d)s",
+            "runes": "(ᛏ)ᛁᛚᚨᚱᛁ(ᛞ)ᛊ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "kind": "uncertain",
+                "start": 8,
+                "end": 11
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Fundort/Namen/Bezirk: Das Lanzenblatt wird in der Forschung meist unter dem Fundortnamen \"Kowel\" behandelt (vgl. z.B. Krause/Jankuhn 1966, S. 77). Es wurde auf dem Feld von Suszyczno, Kr. Kowel, gefunden. Die ukrain. Schreibung lautet \"Kovel\". Kowel ist eine kreisfreie Stadt. Inschriftcharakter: Nach Seebold (1994b, 73) handelt es sich nicht um eine reine Runeninschrift, da t und d nicht runisch sind. Aufbewahrungsort: Das Lanzenblatt (gefunden1858) befand sich einst im Besitz des polnischen Altertümersammlers Alexander Szumowski. Es wurde in dieser Zeit auf verschiedenen Ausstellungen gezeigt und photographiert; im Museum für Vor- und Frühgeschichte Berlin wurde 1880 ein Abguss hergestellt. Nach Szumowskis Tod war die Lanzenspitze zeitweilig verschollen, kam aber im Herbst 1939 in Warschau wieder zum Vorschein und gelangte kurz darauf nach Berlin-Dahlem, wo sie von Wolfgang Krause in Augenschein genommen werden konnte. Gegen Ende des Zweiten Weltkriegs ging das Stück wieder verloren und gilt seither als verschollen (vgl. Krause/Jankuhn 1966, 78). Externe Datierung: Das Lanzenblatt kann anhand der Form und Verzierungen, wie auch der Fund aus Dahmsdorf, in die Mitte des 3. Jh.s datiert werden (Düwel 1984a, 179). Hachmann (1993, 390f.) schlägt eine etwas jüngere Datierung in das späte 3. oder frühe 4. Jh. vor, die er durch die Zusammenstellung der Verzierungen und der Runen verifiziert.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "23",
+        "url": "https://www.runesdb.de/en/find/23",
+        "signum": "KJ33"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(t)ilari(d)s",
+      "span": {
+        "start": 0,
+        "end": 12
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

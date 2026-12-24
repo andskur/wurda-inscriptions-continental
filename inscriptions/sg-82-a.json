@@ -1,0 +1,156 @@
+{
+  "format_version": 2,
+  "id": "sg-82-a",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-82",
+  "source_id": "198",
+  "source_url": "https://www.runesdb.de/en/find/198",
+  "other_signa": [
+    "O28"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "München-Aubing, bow brooch 1",
+  "title_de": "Bügelfibel 1 von München-Aubing",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "München-Aubing",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 48.156944,
+        "lon": 11.414444
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Archäologische Staatssammlung",
+    "lost": false
+  },
+  "dating": {
+    "text": "535-610",
+    "period": "early_runic",
+    "year_from": 535,
+    "year_to": 610,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "segalo |\nsigila |",
+    "ornamental": false,
+    "certain_rune_count": 12,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "segalo",
+            "cleaned": "segalo",
+            "runes": "ᛊᛖᚷᚨᛚᛟ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "sigila",
+            "cleaned": "sigila",
+            "runes": "ᛊᛁᚷᛁᛚᚨ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Segalo - Sigila.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "198",
+        "url": "https://www.runesdb.de/en/find/198",
+        "signum": "SG-82"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Segalo- Sigila.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "198",
+        "url": "https://www.runesdb.de/en/find/198",
+        "signum": "SG-82"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: s. Düwel et al. (2020, S. 420, 422)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "198",
+        "url": "https://www.runesdb.de/en/find/198",
+        "signum": "SG-82"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "segalo",
+      "span": {
+        "start": 0,
+        "end": 6
+      },
+      "normalised": "segalo",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "sigila",
+      "span": {
+        "start": 9,
+        "end": 15
+      },
+      "normalised": "sigila",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

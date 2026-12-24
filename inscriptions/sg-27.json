@@ -1,0 +1,213 @@
+{
+  "format_version": 2,
+  "id": "sg-27",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-27",
+  "source_id": "447",
+  "source_url": "https://www.runesdb.de/en/find/447",
+  "other_signa": [],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Elgg, Florastraße, eagle-headed pin",
+  "title_de": "Adlerkopfnadel von Elgg, Florastraße",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "bronze",
+    "material_en": "bronze",
+    "material_de": "Bronze",
+    "find_place": {
+      "place": "Elgg",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 47.49393,
+        "lon": 8.864268
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Amt für Raumentwicklung, Kantonsarchäologie Zürich/Schweizerischen Nationalmuseums, Lan- desmuseum Zürich (Zürich, CH)",
+    "lost": false
+  },
+  "dating": {
+    "text": "610-640",
+    "period": "early_runic",
+    "year_from": 610,
+    "year_to": 640,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "domo |\n[0-2?](k)in(1-2?)i(n)i(k) |",
+    "ornamental": false,
+    "certain_rune_count": 8,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "domo",
+            "cleaned": "domo",
+            "runes": "ᛞᛟᛗᛟ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "[0-2?](k)in(1-2?)i(n)i(k)",
+            "cleaned": "[0-2?](k)in(1-2?)i(n)i(k)",
+            "runes": "…(ᚲ)ᛁᚾ…ᛁ(ᚾ)ᛁ(ᚲ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 6
+              },
+              {
+                "kind": "uncertain",
+                "start": 6,
+                "end": 9
+              },
+              {
+                "kind": "unreadable",
+                "start": 11,
+                "end": 17
+              },
+              {
+                "kind": "uncertain",
+                "start": 18,
+                "end": 21
+              },
+              {
+                "kind": "uncertain",
+                "start": 22,
+                "end": 25
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Dōmo ...",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "447",
+        "url": "https://www.runesdb.de/en/find/447",
+        "signum": "SG-27"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: s. Düwel et al. (2020, S. 165ff.)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "447",
+        "url": "https://www.runesdb.de/en/find/447",
+        "signum": "SG-27"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "domo",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": "domo",
+      "links": [
+        {
+          "entry": "gem-pro/domaz-1",
+          "kind": "direct",
+          "basis": "analyser",
+          "status": "proposed",
+          "matched_form": "domo",
+          "why": "priority review candidate for standalone continental word 'domo'",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "447",
+              "signum": "SG-27",
+              "url": "https://www.runesdb.de/en/find/447"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda analyse",
+              "version": "0.6.0"
+            }
+          ]
+        },
+        {
+          "entry": "gem-pro/domaz-2",
+          "kind": "direct",
+          "basis": "analyser",
+          "status": "proposed",
+          "matched_form": "domo",
+          "why": "wurda analyse (pack, Case=Gen|Number=Plur)",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "447",
+              "signum": "SG-27",
+              "url": "https://www.runesdb.de/en/find/447"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda analyse",
+              "version": "0.6.0"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "[0-2?](k)in(1-2?)i(n)i(k)",
+      "span": {
+        "start": 7,
+        "end": 32
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

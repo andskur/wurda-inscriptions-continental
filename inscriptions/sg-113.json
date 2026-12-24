@@ -1,0 +1,146 @@
+{
+  "format_version": 2,
+  "id": "sg-113",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-113",
+  "source_id": "174",
+  "source_url": "https://www.runesdb.de/en/find/174",
+  "other_signa": [
+    "KJ167",
+    "O43",
+    "AZ32"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Szabadbattyán, belt buckle",
+  "title_de": "Gürtelschnalle von Szabadbattyán",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Szabadbattyán",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 47.12,
+        "lon": 18.373055
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Magyar Nemzeti Múzeum",
+    "lost": false
+  },
+  "dating": {
+    "text": "440-450",
+    "period": "early_runic",
+    "year_from": 440,
+    "year_to": 450,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "mar(0-1?)ŋ |\ns(1-2?) |",
+    "ornamental": false,
+    "certain_rune_count": 5,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "mar(0-1?)ŋ",
+            "cleaned": "mar(0-1?)ŋ",
+            "runes": "ᛗᚨᚱ…ᛜ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 3,
+                "end": 9
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "s(1-2?)",
+            "cleaned": "s(1-2?)",
+            "runes": "ᛊ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 1,
+                "end": 7
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Fundort/Weiterer Kontext: Das Objekt wurde durch das Nationalmuseum im Handel erworben. Die genauen Fundumstände sind unbekannt, ebenso der Finder. Auch der angegebene Fundplatz kann nicht als gesichert gelten, muss jedoch als wahrscheinlich angenommen werden (Kiss 1980, 105-108). Vermutlich stammt der Fund von dem Sonderfriedhof einer ostgermanischen Bevölkerungsgruppe der Oberschicht vor Ort. Externe Datierung: s. Düwel et al. (2020, S. 616ff.)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "174",
+        "url": "https://www.runesdb.de/en/find/174",
+        "signum": "SG-113"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "mar(0-1?)ŋ",
+      "span": {
+        "start": 0,
+        "end": 11
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "s(1-2?)",
+      "span": {
+        "start": 14,
+        "end": 21
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

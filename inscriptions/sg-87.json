@@ -1,0 +1,200 @@
+{
+  "format_version": 2,
+  "id": "sg-87",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-87",
+  "source_id": "200",
+  "source_url": "https://www.runesdb.de/en/find/200",
+  "other_signa": [
+    "O32"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Niederstotzingen, strap-end",
+  "title_de": "Riemenzunge von Niederstotzingen",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Niederstotzingen",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 48.533333,
+        "lon": 10.233333
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Landesmuseum Württemberg",
+    "lost": false
+  },
+  "dating": {
+    "text": "585-610",
+    "period": "early_runic",
+    "year_from": 585,
+    "year_to": 610,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "b(i)g(w)s(1-2?)liub |\n(ue2?)   d(1?)du(1?) |",
+    "ornamental": false,
+    "certain_rune_count": 10,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "b(i)g(w)s(1-2?)liub",
+            "cleaned": "b(i)g(w)s(1-2?)liub",
+            "runes": "ᛒ(ᛁ)ᚷ(ᚹ)ᛊ…ᛚᛁᚢᛒ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 1,
+                "end": 4
+              },
+              {
+                "kind": "uncertain",
+                "start": 5,
+                "end": 8
+              },
+              {
+                "kind": "unreadable",
+                "start": 9,
+                "end": 15
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "(ue2?)   d(1?)du(1?)",
+            "cleaned": "(ue2?) d(1?)du(1?)",
+            "runes": "(ᚢᛖ…) ᛞ…ᛞᚢ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 6
+              },
+              {
+                "kind": "unreadable",
+                "start": 10,
+                "end": 14
+              },
+              {
+                "kind": "unreadable",
+                "start": 16,
+                "end": 20
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "… lieb/Liebes …",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "200",
+        "url": "https://www.runesdb.de/en/find/200",
+        "signum": "SG-87"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "… dear/the best …",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "200",
+        "url": "https://www.runesdb.de/en/find/200",
+        "signum": "SG-87"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: s. Düwel et al. (2020, S. 452, 454)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "200",
+        "url": "https://www.runesdb.de/en/find/200",
+        "signum": "SG-87"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "b(i)g(w)s(1-2?)liub",
+      "span": {
+        "start": 0,
+        "end": 19
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "(ue2?)",
+      "span": {
+        "start": 22,
+        "end": 28
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "d(1?)du(1?)",
+      "span": {
+        "start": 31,
+        "end": 42
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

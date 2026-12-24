@@ -1,0 +1,127 @@
+{
+  "format_version": 2,
+  "id": "r-nl-20",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "R-NL-20",
+  "source_id": "721",
+  "source_url": "https://www.runesdb.de/en/find/721",
+  "other_signa": [
+    "OFRC24"
+  ],
+  "region_label": "Continental early runic (R)",
+  "title_en": "Wijnaldum, piece of antler",
+  "title_de": "Geweihstück von Wijnaldum",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "antler",
+    "material_en": "antler",
+    "material_de": "Geweih",
+    "find_place": {
+      "place": "Wijnaldum",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.195556,
+        "lon": 5.46
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Fries Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "unknown",
+    "period": "early_runic",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "?zŋzuŋizŋ(***)",
+    "ornamental": false,
+    "certain_rune_count": 8,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "?zŋzuŋizŋ(***)",
+            "cleaned": "?zŋzuŋizŋ(***)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "frisian_or_non_elder_futhark_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 12,
+                "end": 17
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Transliteration: Alternative Transliteration: zwfuwizw??? (Looijenga 2003, 325)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "721",
+        "url": "https://www.runesdb.de/en/find/721",
+        "signum": "R-NL-20"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration: Alternative transliteration: zwfuwizw??? (Looijenga 2003, 325)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "721",
+        "url": "https://www.runesdb.de/en/find/721",
+        "signum": "R-NL-20"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "?zŋzuŋizŋ(***)",
+      "span": {
+        "start": 0,
+        "end": 17
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

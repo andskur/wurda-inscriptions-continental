@@ -1,0 +1,113 @@
+{
+  "format_version": 2,
+  "id": "sg-134-b",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-134",
+  "source_id": "206",
+  "source_url": "https://www.runesdb.de/en/find/206",
+  "other_signa": [],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Unterweser, rune bone 2",
+  "title_de": "Runenknochen 2 von Unterweser",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "bone",
+    "material_en": "bone",
+    "material_de": "Knochen",
+    "find_place": {
+      "place": "Unterweser",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.331515,
+        "lon": 8.497221
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Landesmuseum Natur und Mensch Oldenburg",
+    "lost": false
+  },
+  "dating": {
+    "text": "400-500",
+    "period": "early_runic",
+    "year_from": 400,
+    "year_to": 500,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "lokom(1?)her |",
+    "ornamental": false,
+    "certain_rune_count": 8,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "lokom(1?)her",
+            "cleaned": "lokom(1?)her",
+            "runes": "ᛚᛟᚲᛟᛗ…ᚺᛖᚱ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 5,
+                "end": 9
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Fundort/Bezirk/Gemeinde: Die in der Forschung zumeist als \"Weserrunenknochen\" bezeichneten Stücke wurden auf dem Badestrand Harriersand (ältere Schreibung: Harrier-Sand) gefunden (Pieper 1989, 11-14). Die Flussinsel Harriersand gehörte zu der Zeit, als der Fund gemacht wurde, zur Gemeinde Brake, heute gehört sie zur Gemeinde Schwanewede. Externe Datierung: s. Düwel et al. (2020, S. 723, 725f.)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "206",
+        "url": "https://www.runesdb.de/en/find/206",
+        "signum": "SG-134"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "lokom(1?)her",
+      "span": {
+        "start": 0,
+        "end": 12
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

@@ -1,0 +1,20 @@
+name: CI
+
+on:
+  pull_request:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    uses: andskur/wurda-ci/.github/workflows/data-ci.yml@97df496bdfb74bf51fddba7985879f854dae3af8
+    with:
+      validate-command: "python3 -m pip install --quiet --no-cache-dir jsonschema==4.23.0 PyYAML==6.0.2 && python3 scripts/validate.py && python3 -m unittest discover -s scripts -p 'test_*.py'"

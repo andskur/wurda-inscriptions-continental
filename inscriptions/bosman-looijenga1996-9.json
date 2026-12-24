@@ -1,0 +1,229 @@
+{
+  "format_version": 2,
+  "id": "bosman-looijenga1996-9",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "Bosman/Looijenga1996;9",
+  "source_id": "378",
+  "source_url": "https://www.runesdb.de/en/find/378",
+  "other_signa": [
+    "NoR12"
+  ],
+  "region_label": "Continental early runic (Bosman)",
+  "title_en": "Bergakker, scabbard mouthpiece",
+  "title_de": "Scheidenmundblech von Bergakker",
+  "object": {
+    "type": "weapon/weapon accessories",
+    "object_type_en": "weapon/weapon accessories",
+    "object_type_de": "Waffe/Waffenzubehör",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Bergakker",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 51.887778,
+        "lon": 5.386111
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Museum Het Valkhof",
+    "lost": false
+  },
+  "dating": {
+    "text": "360-440",
+    "period": "early_runic",
+    "year_from": 360,
+    "year_to": 440,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "ha(2?)þ(3?)s ˈ ann ˈ k(1?)sjam ˈ |\nˈ log(1?)ns ˈ |",
+    "ornamental": false,
+    "certain_rune_count": 17,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ha(2?)þ(3?)s ˈ ann ˈ k(1?)sjam ˈ",
+            "cleaned": "ha(2?)þ(3?)s ann k(1?)sjam",
+            "runes": "ᚺᚨ…ᚦ…ᛊ ᚨᚾᚾ ᚲ…ᛊᛃᚨᛗ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 2,
+                "end": 6
+              },
+              {
+                "kind": "unreadable",
+                "start": 8,
+                "end": 12
+              },
+              {
+                "kind": "unreadable",
+                "start": 25,
+                "end": 29
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "ˈ log(1?)ns ˈ",
+            "cleaned": "log(1?)ns",
+            "runes": "ᛚᛟᚷ…ᚾᛊ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 6,
+                "end": 10
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: Der Fund stammt aus einer Siedlung des späten 4. und frühen 5. Jh.s und datiert in das frühe 5. Jh., möglicherweise auch noch in das ausgehende 4. Jh. (Looijenga 1999c, 141; Odenstedt 1999, 164; Seebold 1999a, 157). Kontext: Der Fundplatz Bergakker war im 2. und 3. Jahrhundert ein Opferplatz, der durch einen römischen Altarstein sicher nachgewiesen werden konnte; bislang ist unbekannt, wie lange diese Nutzung andauerte (Looijenga 1999c, 145). Es muss jedoch auch eine profane Deutung des Komplexes, als Restedepot zum Umschmelzen, in Betracht gezogen werden (Bosman/Looijenga 1996, 9f.; Looijenga 2003b, 317; Quak 1997a, 15; 1997b, 39).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "378",
+        "url": "https://www.runesdb.de/en/find/378",
+        "signum": "Bosman/Looijenga1996;9"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "ha(2?)þ(3?)s",
+      "span": {
+        "start": 0,
+        "end": 13
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "ann",
+      "span": {
+        "start": 17,
+        "end": 20
+      },
+      "normalised": "ann",
+      "links": [
+        {
+          "entry": "gem-pro/ann-1",
+          "kind": "direct",
+          "basis": "sources_agree",
+          "status": "accepted",
+          "matched_form": "ann",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "378",
+              "signum": "Bosman/Looijenga1996;9",
+              "url": "https://www.runesdb.de/en/find/378"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Reconstruction:Proto-Germanic/ann",
+              "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/ann",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.10.01-3",
+              "term": "ᚨᚾᚾ",
+              "lang": "odt"
+            }
+          ]
+        },
+        {
+          "entry": "gem-pro/unnana-1",
+          "kind": "direct",
+          "basis": "sources_agree",
+          "status": "accepted",
+          "matched_form": "ann",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "378",
+              "signum": "Bosman/Looijenga1996;9",
+              "url": "https://www.runesdb.de/en/find/378"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Reconstruction:Proto-Germanic/unnaną",
+              "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/unnan%C4%85",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.10.01-3",
+              "term": "ᚨᚾᚾ",
+              "lang": "odt"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "k(1?)sjam",
+      "span": {
+        "start": 24,
+        "end": 33
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "log(1?)ns",
+      "span": {
+        "start": 42,
+        "end": 51
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

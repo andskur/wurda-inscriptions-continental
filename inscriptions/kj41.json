@@ -1,0 +1,169 @@
+{
+  "format_version": 2,
+  "id": "kj41",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "KJ41",
+  "source_id": "38",
+  "source_url": "https://www.runesdb.de/en/find/38",
+  "other_signa": [
+    "AZ4"
+  ],
+  "region_label": "Continental early runic (KJ)",
+  "title_en": "Pietroasele, ring",
+  "title_de": "Ring von Pietroasele",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "gold",
+    "material_en": "gold",
+    "material_de": "Gold",
+    "find_place": {
+      "place": "Pietroasele",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 45.1,
+        "lon": 26.566667
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Muzeul Național de Istorie a României",
+    "lost": false
+  },
+  "dating": {
+    "text": "410-440",
+    "period": "early_runic",
+    "year_from": 410,
+    "year_to": 440,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(g)ut(ani 1?)[0-1?](wi 0-1?)h(a)i(l)ag |\n(0-?) |",
+    "ornamental": false,
+    "certain_rune_count": 6,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(g)ut(ani 1?)[0-1?](wi 0-1?)h(a)i(l)ag",
+            "cleaned": "(g)ut(ani 1?)[0-1?](wi 0-1?)h(a)i(l)ag",
+            "runes": "(ᚷ)ᚢᛏ(ᚨᚾᛁ …)…(ᚹᛁ …)ᚺ(ᚨ)ᛁ(ᛚ)ᚨᚷ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "kind": "uncertain",
+                "start": 5,
+                "end": 13
+              },
+              {
+                "kind": "lacuna",
+                "start": 13,
+                "end": 19
+              },
+              {
+                "kind": "uncertain",
+                "start": 19,
+                "end": 28
+              },
+              {
+                "kind": "uncertain",
+                "start": 29,
+                "end": 32
+              },
+              {
+                "kind": "uncertain",
+                "start": 33,
+                "end": 36
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "(0-?)",
+            "cleaned": "(0-?)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Fundort: In der Forschungsliteratur finden sich verschiedene Schreibungen des Namens (Pietroassa, Pietroasa, Pétrossa, Petrosa, Petreosa, Petroessa); die heutige Schreibung ist \"Pietroasele\". Vereinzelt wird der Fundort auch mit Buzeu (Buzău) angegeben. Externe Datierung: Der Goldreif gehörte zu einem Hortfund, der ursprünglich weitere Goldobjekte (u.a. fünf Goldgefäße, einen cloisonnierten Halskragen, einen weiteren Ösenhalsring, drei kleinere Adlerfibeln, eine große, reich verzierte Adlerfibel) umfasste und aufgrund des Verzierungsstils der Objekte und der enthaltenen Trachtelemente in die 1. Hälfte des 5. Jh.s datiert wird (Tomescu 1994, 230; Harhoiu 2003, 148). Der Schatzfund wird zudem in der neueren Literatur mit Gainas, einem römischen General gotischer Abstammung in Verbindung gebracht. Dieser wurde im Jahr 400 auf dem Rückweg nordwärts in Dakien von den Hunnen ermordet (Tomescu 1994, 230; Nedoma/Pieper 2003, 153).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "38",
+        "url": "https://www.runesdb.de/en/find/38",
+        "signum": "KJ41"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(g)ut(ani 1?)[0-1?](wi 0-1?)h(a)i(l)ag",
+      "span": {
+        "start": 0,
+        "end": 38
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "(0-?)",
+      "span": {
+        "start": 41,
+        "end": 46
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

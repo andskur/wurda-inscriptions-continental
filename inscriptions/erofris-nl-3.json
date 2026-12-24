@@ -1,0 +1,187 @@
+{
+  "format_version": 2,
+  "id": "erofris-nl-3",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "EROFris-NL-3",
+  "source_id": "703",
+  "source_url": "https://www.runesdb.de/en/find/703",
+  "other_signa": [
+    "OFRC6",
+    "1908-6-0047"
+  ],
+  "region_label": "Continental North Sea / Frisian (EROFris)",
+  "title_en": "Oostum, comb",
+  "title_de": "Kamm von Oostum",
+  "object": {
+    "type": "tool/implement",
+    "object_type_en": "tool/implement",
+    "object_type_de": "Werkzeug/Gerät",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "antler",
+    "material_en": "antler",
+    "material_de": "Geweih",
+    "find_place": {
+      "place": "Oostum",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.28,
+        "lon": 6.497778
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Groninger Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "700-950",
+    "period": "early_runic",
+    "year_from": 700,
+    "year_to": 950,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(a)(i/n)bcabu‖dedahabucu",
+    "ornamental": false,
+    "certain_rune_count": 15,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(a)(i/n)bcabu",
+            "cleaned": "(a)(i/n)bcabu",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "frisian_or_non_elder_futhark_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "kind": "uncertain",
+                "start": 3,
+                "end": 8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "dedahabucu",
+            "cleaned": "dedahabucu",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "frisian_or_non_elder_futhark_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Habuku machte den Kamm (für) Aib",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "703",
+        "url": "https://www.runesdb.de/en/find/703",
+        "signum": "EROFris-NL-3"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Habuku made the comb (for) Aib",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "703",
+        "url": "https://www.runesdb.de/en/find/703",
+        "signum": "EROFris-NL-3"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Transliteration: nach Kaiser (2021: 175), die Runen 1,4,11,13,16 nicht transliteriert. Übersetzung: Habuku PN (Nom. Sg. mask. a-Stamm) deda (3. Ps. Sg. Prät. Ind.; cf. OFris duā) kabu (Akk. Sg. mask. a-Stamm) aib PN (Dat. Sg. i- or ja-Stamm; Endung fehlt) oder 'Aib made the comb for Habuke' Aib PN (Nom. Sg. i- or ja-Stamm; Endung fehlt) deda (3. Ps. Sg. Prät. Ind.; cf. OFris duā) kabu (Akk. Sg. mask. a-Stamm) Habuku PN (Dat. Sg. mask. a-Stamm) Siehe: Looijenga, T. (2003, 304f).; Kaiser (2021: 175ff)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "703",
+        "url": "https://www.runesdb.de/en/find/703",
+        "signum": "EROFris-NL-3"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration: cf. Kaiser (2021: 175), who retains the runes 1,4,11,13,16. Translation: Habuku PN (nom. sg. masc. a-stem) deda (3. ps. sg. pret. ind.; cf. OFris duā) kabu (acc. sg. masc. a-stem) aib PN (dat. sg. i- or ja-stem; ending is lost) or 'Aib made the comb for Habuke' Aib PN (nom. sg. i- or ja-stem; ending is lost) deda (3. ps. sg. pret. ind.; cf. OFris duā) kabu (acc. sg. masc. a-stem) Habuku PN (dat. sg. masc. a-stem) See: Looijenga, T. (2003, 304f).; Kaiser (2021: 175ff.)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "703",
+        "url": "https://www.runesdb.de/en/find/703",
+        "signum": "EROFris-NL-3"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(a)(i/n)bcabu",
+      "span": {
+        "start": 0,
+        "end": 13
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "B",
+      "raw": "dedahabucu",
+      "span": {
+        "start": 16,
+        "end": 26
+      },
+      "normalised": "dedahabucu",
+      "links": [],
+      "unlinked_reason": "non_elder_futhark"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

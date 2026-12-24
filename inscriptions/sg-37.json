@@ -1,0 +1,142 @@
+{
+  "format_version": 2,
+  "id": "sg-37",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-37",
+  "source_id": "434",
+  "source_url": "https://www.runesdb.de/en/find/434",
+  "other_signa": [],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Fützen, bronze button",
+  "title_de": "Bronzeknopf von Fützen",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "bronze",
+    "material_en": "bronze",
+    "material_de": "Bronze",
+    "find_place": {
+      "place": "Fützen",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 47.80763,
+        "lon": 8.530072
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Landesmuseum Württemberg",
+    "lost": false
+  },
+  "dating": {
+    "text": "670-695",
+    "period": "early_runic",
+    "year_from": 670,
+    "year_to": 695,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(6?) |\n(4?) |",
+    "ornamental": false,
+    "certain_rune_count": 0,
+    "certainty_note": "No runes are read with certainty in the source.",
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(6?)",
+            "cleaned": "(6?)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 4
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "(4?)",
+            "cleaned": "(4?)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: s. Düwel et al. (2020, S. 212f.)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "434",
+        "url": "https://www.runesdb.de/en/find/434",
+        "signum": "SG-37"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(6?)",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "(4?)",
+      "span": {
+        "start": 7,
+        "end": 11
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

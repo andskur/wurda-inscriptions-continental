@@ -1,0 +1,135 @@
+{
+  "format_version": 2,
+  "id": "sg-18",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-18",
+  "source_id": "402",
+  "source_url": "https://www.runesdb.de/en/find/402",
+  "other_signa": [
+    "NOR2000;12f",
+    "NoR 15",
+    "OFRC15"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Borgharen, belt buckle",
+  "title_de": "Gürtelschnalle von Borgharen",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "bronze",
+    "material_en": "bronze",
+    "material_de": "Bronze",
+    "find_place": {
+      "place": "Borgharen",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 50.880833,
+        "lon": 5.692222
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Centre Céramique",
+    "lost": false
+  },
+  "dating": {
+    "text": "575-625",
+    "period": "early_runic",
+    "year_from": 575,
+    "year_to": 625,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "bobo |",
+    "ornamental": false,
+    "certain_rune_count": 4,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "bobo",
+            "cleaned": "bobo",
+            "runes": "ᛒᛟᛒᛟ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Bobo",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "402",
+        "url": "https://www.runesdb.de/en/find/402",
+        "signum": "SG-18"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Bobo",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "402",
+        "url": "https://www.runesdb.de/en/find/402",
+        "signum": "SG-18"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Fundort: Der Fundplatz \"Op de Stein\" liegt am Ostufer der Maas nördlich von Maastricht auf dem höchsten Punkt zwischen den Orten Borgharen und Itteren (Dijkman 2003, 212). Externe Datierung: Die Gürtelschnalle stammt von Grab 7 des Gräberfelds, das anhand der Waffen und Glasbeigaben in die Phase zwischen 575 und 625 datiert werden kann (Looijenga 2003a, S. 390; s. auch Düwel et al. 2020, S. 111). Ähnliche Gürtelschnallen stammen aus Belgien und dem Rheinland; aus Maastricht stammen verschiedene Gürtelschnallen dieses Typs von dem Friedhof von St.-Servaas, die in das letzte Viertel des 6. oder in die ersten Jahrzehnte des 7. Jh.s datieren (Dijkman 2003, S. 217; s. auch Düwel et al. 2020, S. 111). Der Gürtelschnallentyp wurde seit dem dritten Viertel des 6. Jh.s genutzt (Looijenga 2000, S. 13). Der Tote war demnach in der Zeit um 600 verstorben und begraben worden (Dijkman 2003, S. 218).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "402",
+        "url": "https://www.runesdb.de/en/find/402",
+        "signum": "SG-18"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "bobo",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": "bobo",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

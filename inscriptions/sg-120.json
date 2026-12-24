@@ -1,0 +1,142 @@
+{
+  "format_version": 2,
+  "id": "sg-120",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-120",
+  "source_id": "424",
+  "source_url": "https://www.runesdb.de/en/find/424",
+  "other_signa": [],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Trossingen, wooden chair crossbar",
+  "title_de": "Holzstuhl Querstrebe von Trossingen",
+  "object": {
+    "type": "inventory",
+    "object_type_en": "inventory",
+    "object_type_de": "Inventar",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "ash",
+    "material_en": "ash",
+    "material_de": "Esche",
+    "find_place": {
+      "place": "Trossingen",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 48.083333,
+        "lon": 8.633333
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Archäologisches Landesmuseum Baden-Württemberg",
+    "lost": false
+  },
+  "dating": {
+    "text": "560-585",
+    "period": "early_runic",
+    "year_from": 560,
+    "year_to": 585,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(fuþ 1? r 1?)[0-?] |",
+    "ornamental": false,
+    "certain_rune_count": 0,
+    "certainty_note": "No runes are read with certainty in the source.",
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(fuþ 1? r 1?)[0-?]",
+            "cleaned": "(fuþ 1? r 1?)[0-?]",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 14
+              },
+              {
+                "kind": "lacuna",
+                "start": 14,
+                "end": 19
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "fuþ...",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "424",
+        "url": "https://www.runesdb.de/en/find/424",
+        "signum": "SG-120"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "fuþ...",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "424",
+        "url": "https://www.runesdb.de/en/find/424",
+        "signum": "SG-120"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: Der Holzstuhl stammt, zusammen mit weiteren Beigaben, aus dem Holzkammergrab 58. Die dendrochronologischen Untersuchungen an den Eichenbrettern der Grabkammer ergaben, dass der Mann um das Jahr 580 n. Chr. herum verstorben war (Theune-Grosskopf 2006, 280f.; Theune-Grosskopf/Nedoma 2008, 425; s. auch Düwel et al. 2020, S. 644, 646). Die einzelnen Beigaben dürften also in den Jahren oder Jahrzehnten vor seinem Tod hergestellt worden sein. Material des Holzstuhls: Esche und Ahorn: \"Alle gedrechselten Teile sind aus Ahorn, die Querstreben zwischen den Vorder- und Hinterfüßen aus Esche gefertigt\" (Theune-Grosskopf/Nedoma 2006, 40). Anbringung der Inschrift: \"Die Runenzeichen wurden auf der rechten Seite (der linken Schauseite) der Außenseite des Eschenbrettes zwischen den Vorderfüßen des Stuhles angebracht\" (Theune-Grosskopf/Nedoma 2006, 41).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "424",
+        "url": "https://www.runesdb.de/en/find/424",
+        "signum": "SG-120"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(fuþ 1? r 1?)[0-?]",
+      "span": {
+        "start": 0,
+        "end": 19
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "format_version": 2,
+  "id": "preofris-nl-18",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "PreOFris-NL-18",
+  "source_id": "719",
+  "source_url": "https://www.runesdb.de/en/find/719",
+  "other_signa": [
+    "OFRC1"
+  ],
+  "region_label": "Continental North Sea / Frisian (PreOFris)",
+  "title_en": "Kantens, comb case",
+  "title_de": "Kammfutteral von Kantens",
+  "object": {
+    "type": "tool/implement",
+    "object_type_en": "tool/implement",
+    "object_type_de": "Werkzeug/Gerät",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "antler",
+    "material_en": "antler",
+    "material_de": "Geweih",
+    "find_place": {
+      "place": "Kantens",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.365278,
+        "lon": 6.633611
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Groninger Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "400-500",
+    "period": "early_runic",
+    "year_from": 400,
+    "year_to": 500,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": ".]l(l/w)",
+    "ornamental": false,
+    "certain_rune_count": 1,
+    "certainty_note": "Only 1 rune is read with certainty in the source.",
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": ".]l(l/w)",
+            "cleaned": ".]l(l/w)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "frisian_or_non_elder_futhark_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 3,
+                "end": 8
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Transliteration: vgl. Kaiser (demn.)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "719",
+        "url": "https://www.runesdb.de/en/find/719",
+        "signum": "PreOFris-NL-18"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration: cf. Kaiser (forthc.)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "719",
+        "url": "https://www.runesdb.de/en/find/719",
+        "signum": "PreOFris-NL-18"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": ".]l(l/w)",
+      "span": {
+        "start": 0,
+        "end": 8
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

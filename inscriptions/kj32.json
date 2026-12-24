@@ -1,0 +1,133 @@
+{
+  "format_version": 2,
+  "id": "kj32",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "KJ32",
+  "source_id": "22",
+  "source_url": "https://www.runesdb.de/en/find/22",
+  "other_signa": [
+    "AZ1"
+  ],
+  "region_label": "Continental early runic (KJ)",
+  "title_en": "Dahmsdorf, lance head",
+  "title_de": "Lanzenblatt von Dahmsdorf",
+  "object": {
+    "type": "weapon/weapon accessories",
+    "object_type_en": "weapon/weapon accessories",
+    "object_type_de": "Waffe/Waffenzubehör",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "iron",
+    "material_en": "iron",
+    "material_de": "Eisen",
+    "find_place": {
+      "place": "Dahmsdorf",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 52.524799,
+        "lon": 14.102263
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "240-260",
+    "period": "early_runic",
+    "year_from": 240,
+    "year_to": 260,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "ranja |",
+    "ornamental": false,
+    "certain_rune_count": 5,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ranja",
+            "cleaned": "ranja",
+            "runes": "ᚱᚨᚾᛃᚨ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Rannja.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "22",
+        "url": "https://www.runesdb.de/en/find/22",
+        "signum": "KJ32"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Rannja.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "22",
+        "url": "https://www.runesdb.de/en/find/22",
+        "signum": "KJ32"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Fundort: Das Lanzenblatt kam 1865 zusammen mit weiteren Metallfunden bei der Anlage des Bahnhofs Dahmsdorf-Müncheberg, Brandenburg, zu Tage. Externe Datierung: Das Lanzenblatt von Dahmsdorf kann anhand der Form und Verzierungen in die Mitte des 3. Jh.s datiert werden (Hüpper-Dröge 1983, 169; Düwel 1984a, 179). Hachmann (1993, 390f.) schlägt eine etwas jüngere Datierung in das späte 3. oder frühe 4. Jahrhundert vor, die er durch die Zusammenstellung der Verzierungen und der Runen verifiziert. Er geht dabei davon aus, dass bei den ostgermanischen Stämmen etwa um diese Zeit die Runen bekannt wurden. Provenienz: Form und Inschrift des Objektes zeigen ostgermanische Einflüsse, wie sie durch die große Ähnlichkeit mit dem Lanzenblatt von Kowel unterstrichen werden. Möglicherweise besteht eine Verbindung zu den Burgundern (Krause/Jankuhn 1966, 77; Düwel 1981a, 143).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "22",
+        "url": "https://www.runesdb.de/en/find/22",
+        "signum": "KJ32"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "ranja",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": "ranja",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

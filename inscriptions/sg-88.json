@@ -1,0 +1,273 @@
+{
+  "format_version": 2,
+  "id": "sg-88",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-88",
+  "source_id": "153",
+  "source_url": "https://www.runesdb.de/en/find/153",
+  "other_signa": [
+    "KJ151",
+    "O33"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Nordendorf, bow brooch 1",
+  "title_de": "Bügelfibel 1 von Nordendorf",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Nordendorf",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 48.595085,
+        "lon": 10.831102
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Kunstsammlungen und Museen Augsburg",
+    "lost": false
+  },
+  "dating": {
+    "text": "560-585",
+    "period": "early_runic",
+    "year_from": 560,
+    "year_to": 585,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "loga(1?)ore |\nwodan(0-1?) |\nwig(1-2?)þ(0-1?)onar |\n(awal)eubwini(1-3?) |",
+    "ornamental": false,
+    "certain_rune_count": 27,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "loga(1?)ore",
+            "cleaned": "loga(1?)ore",
+            "runes": "ᛚᛟᚷᚨ…ᛟᚱᛖ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 4,
+                "end": 8
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "wodan(0-1?)",
+            "cleaned": "wodan(0-1?)",
+            "runes": "ᚹᛟᛞᚨᚾ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 5,
+                "end": 11
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "wig(1-2?)þ(0-1?)onar",
+            "cleaned": "wig(1-2?)þ(0-1?)onar",
+            "runes": "ᚹᛁᚷ…ᚦ…ᛟᚾᚨᚱ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 3,
+                "end": 9
+              },
+              {
+                "kind": "unreadable",
+                "start": 11,
+                "end": 17
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "text": "(awal)eubwini(1-3?)",
+            "cleaned": "(awal)eubwini(1-3?)",
+            "runes": "(ᚨᚹᚨᛚ)ᛖᚢᛒᚹᛁᚾᛁ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 6
+              },
+              {
+                "kind": "unreadable",
+                "start": 13,
+                "end": 19
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "… Wōdan … Awa Leubwini",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "153",
+        "url": "https://www.runesdb.de/en/find/153",
+        "signum": "SG-88"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "… Wōdan … Awa Leubwini",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "153",
+        "url": "https://www.runesdb.de/en/find/153",
+        "signum": "SG-88"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: Die Bügelfibel vom Typ Cividale wird in die Mitte oder das dritte Drittel das 6. Jh.s datiert (Werner 1962, 70; Trier 2002, 274; s. auch Düwel et al. 2020, S. 459, 461f.). Aufbewahrungsort: Das Römische Museum ist seit 2012 geschlossen, Teile der Exponate werden in der Interimsausstellung \"Römerlager - Das Römische Augsburg in Kisten\" im Zeughaus gezeigt.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "153",
+        "url": "https://www.runesdb.de/en/find/153",
+        "signum": "SG-88"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "loga(1?)ore",
+      "span": {
+        "start": 0,
+        "end": 11
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "wodan(0-1?)",
+      "span": {
+        "start": 14,
+        "end": 25
+      },
+      "normalised": null,
+      "links": [
+        {
+          "entry": "gem-pro/wodanaz-1",
+          "kind": "direct",
+          "basis": "compound_guess",
+          "status": "proposed",
+          "matched_form": "wodan(0-1?)",
+          "why": "uncertain trailing mark prevents auto-accept; compare Wōdan in RuneS translation",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "153",
+              "signum": "SG-88",
+              "url": "https://www.runesdb.de/en/find/153"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "wig(1-2?)þ(0-1?)onar",
+      "span": {
+        "start": 28,
+        "end": 49
+      },
+      "normalised": null,
+      "links": [
+        {
+          "entry": "gem-pro/thunraz-1",
+          "kind": "compound",
+          "basis": "compound_guess",
+          "status": "proposed",
+          "matched_form": "wig(1-2?)þ(0-1?)onar",
+          "why": "uncertain marks prevent auto-accept; compare goh wigiþonar in Wiktionary",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "153",
+              "signum": "SG-88",
+              "url": "https://www.runesdb.de/en/find/153"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "(awal)eubwini(1-3?)",
+      "span": {
+        "start": 52,
+        "end": 71
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

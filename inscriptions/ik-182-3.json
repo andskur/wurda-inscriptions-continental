@@ -1,0 +1,142 @@
+{
+  "format_version": 2,
+  "id": "ik-182-3",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "IK 182,3",
+  "source_id": "314",
+  "source_url": "https://www.runesdb.de/en/find/314",
+  "other_signa": [],
+  "region_label": "Continental bracteate (IK)",
+  "title_en": "Raum Debrecen, bracteate (C-type)",
+  "title_de": "Brakteat (C-Typ) von Raum Debrecen",
+  "object": {
+    "type": "bracteate",
+    "object_type_en": "bracteate",
+    "object_type_de": "Brakteat",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "gold",
+    "material_en": "gold",
+    "material_de": "Gold",
+    "find_place": {
+      "place": "Raum Debrecen",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 47.53,
+        "lon": 21.639167
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Römisch-Germanisches Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "440-560",
+    "period": "early_runic",
+    "year_from": 440,
+    "year_to": 560,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(tualeltl) |\n(lni) |",
+    "ornamental": false,
+    "certain_rune_count": 0,
+    "certainty_note": "No runes are read with certainty in the source.",
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(tualeltl)",
+            "cleaned": "(tualeltl)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 10
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "(lni)",
+            "cleaned": "(lni)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Träger: Der Brakteat ist modelgleich mit den Brakteaten von Szatmár (IK182,1 und IK182,2). Fundort: Der unter IK182,3 Raum Debrecen-C behandelte Brakteat wurde im Komitat Hajdú gefunden und gelangte von Debrecen aus in den Münzhandel in Wien. Der genaue Fundort ist unbekannt (s. Axboe et al. 1985, 313).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "314",
+        "url": "https://www.runesdb.de/en/find/314",
+        "signum": "IK 182,3"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(tualeltl)",
+      "span": {
+        "start": 0,
+        "end": 10
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "(lni)",
+      "span": {
+        "start": 13,
+        "end": 18
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

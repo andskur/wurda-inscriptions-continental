@@ -1,0 +1,245 @@
+{
+  "format_version": 2,
+  "id": "sg-126",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-126",
+  "source_id": "150",
+  "source_url": "https://www.runesdb.de/en/find/150",
+  "other_signa": [
+    "KJ148",
+    "O51"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Weimar, buckle",
+  "title_de": "Schnalle von Weimar",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "bronze",
+    "material_en": "bronze",
+    "material_de": "Bronze",
+    "find_place": {
+      "place": "Weimar",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 50.983333,
+        "lon": 11.333333
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Staatliche Museen zu Berlin, Preußischer Kulturbesitz, Museum für Vor- und Frühgeschichte",
+    "lost": false
+  },
+  "dating": {
+    "text": "535-585",
+    "period": "early_runic",
+    "year_from": 535,
+    "year_to": 585,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "ida ˈ b(1?)igina ˈ hahwar ˈ |\nˈ awimund ˈ isd ˈ (le)o(b) |\nidun ˈ |",
+    "ornamental": false,
+    "certain_rune_count": 30,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ida ˈ b(1?)igina ˈ hahwar ˈ",
+            "cleaned": "ida b(1?)igina hahwar",
+            "runes": "ᛁᛞᚨ ᛒ…ᛁᚷᛁᚾᚨ ᚺᚨᚺᚹᚨᚱ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 8,
+                "end": 12
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "ˈ awimund ˈ isd ˈ (le)o(b)",
+            "cleaned": "awimund isd (le)o(b)",
+            "runes": "ᚨᚹᛁᛗᚢᚾᛞ ᛁᛊᛞ (ᛚᛖ)ᛟ(ᛒ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 21,
+                "end": 25
+              },
+              {
+                "kind": "uncertain",
+                "start": 26,
+                "end": 29
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "idun ˈ",
+            "cleaned": "idun",
+            "runes": "ᛁᛞᚢᚾ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Ida ... Hāhwar – Awimund ...",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "150",
+        "url": "https://www.runesdb.de/en/find/150",
+        "signum": "SG-126"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Ida ... Hāhwar – Awimund ...",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "150",
+        "url": "https://www.runesdb.de/en/find/150",
+        "signum": "SG-126"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Träger: Es handelt sich um einen Schieberahmen ohne Dorn, bei dem das freie Gürtelende durch beide Öffnungen des Doppelrahmens und über den Steg geführt werden mußte. In der Fachliteratur wird das Objekt auch als \"Schnallenrahmen\" bezeichnet (s. Krause/Jankuhn 1966, S. 289). Externe Datierung: Der Schnallenrahmen stammt, ebenso wie die Bernsteinperle, aus Grab 56. Das Grabinventar dieser Bestattung kann über die enthaltenen Kleinfibeln in die erste Hälfte des 6. Jh.s datiert werden, obgleich die großen Bügelfibeln fehlen. Die Amulettperlen deuten auf eine Datierung eher in das erste Viertel des 6. Jh.s hin. Aufbewahrungsort: Das Objekt galt nach 1945 als verschollen (vgl. z.B. Opitz 1977, 47), wurde aber inzwischen im Museum in Berlin wieder aufgefunden (vgl. Fenge 1995).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "150",
+        "url": "https://www.runesdb.de/en/find/150",
+        "signum": "SG-126"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "ida",
+      "span": {
+        "start": 0,
+        "end": 3
+      },
+      "normalised": "ida",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "b(1?)igina",
+      "span": {
+        "start": 7,
+        "end": 17
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "hahwar",
+      "span": {
+        "start": 21,
+        "end": 27
+      },
+      "normalised": "hahwar",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "awimund",
+      "span": {
+        "start": 36,
+        "end": 43
+      },
+      "normalised": "awimund",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "isd",
+      "span": {
+        "start": 47,
+        "end": 50
+      },
+      "normalised": "isd",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "(le)o(b)",
+      "span": {
+        "start": 54,
+        "end": 62
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "idun",
+      "span": {
+        "start": 65,
+        "end": 69
+      },
+      "normalised": "idun",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

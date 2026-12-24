@@ -1,0 +1,162 @@
+{
+  "format_version": 2,
+  "id": "preofris-erofris-nl-21",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "PreOFris/EROFRis-NL-21",
+  "source_id": "712",
+  "source_url": "https://www.runesdb.de/en/find/712",
+  "other_signa": [
+    "OFRC18",
+    "1928-10-0001a"
+  ],
+  "region_label": "Continental North Sea / Frisian (PreOFris)",
+  "title_en": "Westeremden, weaving sword",
+  "title_de": "Webschwert von Westeremden",
+  "object": {
+    "type": "tool/implement",
+    "object_type_en": "tool/implement",
+    "object_type_de": "Werkzeug/Gerät",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "yew",
+    "material_en": "yew",
+    "material_de": "Eibe",
+    "find_place": {
+      "place": "Westeremden",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.342778,
+        "lon": 6.710556
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Groninger Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "700-900",
+    "period": "early_runic",
+    "year_from": 700,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "adu(ᴊ)islu:m^(e^þ)(ᴊ)isuhldu",
+    "ornamental": false,
+    "certain_rune_count": 15,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "adu(ᴊ)islu:m^(e^þ)(ᴊ)isuhldu",
+            "cleaned": "adu(ᴊ)islu:m^(e^þ)(ᴊ)isuhldu",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "frisian_or_non_elder_futhark_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 3,
+                "end": 8
+              },
+              {
+                "kind": "uncertain",
+                "start": 15,
+                "end": 21
+              },
+              {
+                "kind": "uncertain",
+                "start": 21,
+                "end": 26
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Adegisl mit Gisehild.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "712",
+        "url": "https://www.runesdb.de/en/find/712",
+        "signum": "PreOFris/EROFRis-NL-21"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Adegisl with Gisehild.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "712",
+        "url": "https://www.runesdb.de/en/find/712",
+        "signum": "PreOFris/EROFRis-NL-21"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Transliteration: Kaiser (2021: 337 transliteriert Rune 15 als i statt l.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "712",
+        "url": "https://www.runesdb.de/en/find/712",
+        "signum": "PreOFris/EROFRis-NL-21"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration: Kaiser (2021: 337) transliterates rune 15 as i instead of l.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "712",
+        "url": "https://www.runesdb.de/en/find/712",
+        "signum": "PreOFris/EROFRis-NL-21"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "adu(ᴊ)islu:m^(e^þ)(ᴊ)isuhldu",
+      "span": {
+        "start": 0,
+        "end": 33
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

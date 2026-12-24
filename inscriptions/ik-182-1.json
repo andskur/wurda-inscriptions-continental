@@ -1,0 +1,147 @@
+{
+  "format_version": 2,
+  "id": "ik-182-1",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "IK 182,1",
+  "source_id": "312",
+  "source_url": "https://www.runesdb.de/en/find/312",
+  "other_signa": [],
+  "region_label": "Continental bracteate (IK)",
+  "title_en": "Szatmár, bracteate (C-type)",
+  "title_de": "Brakteat (C-Typ) von Szatmár",
+  "object": {
+    "type": "bracteate",
+    "object_type_en": "bracteate",
+    "object_type_de": "Brakteat",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "gold",
+    "material_en": "gold",
+    "material_de": "Gold",
+    "find_place": {
+      "place": "Szatmár",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 47.806156,
+        "lon": 22.86
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Staatliche Museen zu Berlin, Preußischer Kulturbesitz, Münzkabinett",
+    "lost": false
+  },
+  "dating": {
+    "text": "440-560",
+    "period": "early_runic",
+    "year_from": 440,
+    "year_to": 560,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "t(u)ale(1?)tl |\nln(1?) |",
+    "ornamental": false,
+    "certain_rune_count": 8,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "t(u)ale(1?)tl",
+            "cleaned": "t(u)ale(1?)tl",
+            "runes": "ᛏ(ᚢ)ᚨᛚᛖ…ᛏᛚ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 1,
+                "end": 4
+              },
+              {
+                "kind": "unreadable",
+                "start": 7,
+                "end": 11
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "ln(1?)",
+            "cleaned": "ln(1?)",
+            "runes": "ᛚᚾ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 2,
+                "end": 6
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Träger: Der Brakteat ist modelgleich mit Szatmár (IK182,1) und Debrecen (IK182,3). Fundort/GIS-Daten: Die unter IK182,1 Szatmár-C und IK182,2 Szatmár-C behandelten Brakteaten wurden 1902 im damals ungarischen Komitat Szatmár (dt. Sathmar) gefunden. Das Komiat wurde nach 1918 aufgeteilt; der größere Teil gehört heute zu Rumänien (Kreis Satu Mare), der kleinere zu Ungarn (Szabolcs-Szatmár-Bereg megye). Es unklar, aus welchem Teil die Brakreaten genau stammen (s. Mackeprang 1952, ; Schnall 1973, 80, 81; Axboe et al 1985, 312f.). Die GIS-Daten geben einen Ort in der ungefähren Mitte des ehemaligen Komitats wieder.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "312",
+        "url": "https://www.runesdb.de/en/find/312",
+        "signum": "IK 182,1"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "t(u)ale(1?)tl",
+      "span": {
+        "start": 0,
+        "end": 13
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "ln(1?)",
+      "span": {
+        "start": 16,
+        "end": 22
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

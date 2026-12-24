@@ -1,0 +1,242 @@
+{
+  "format_version": 2,
+  "id": "r-nl-11",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "R-NL-11",
+  "source_id": "711",
+  "source_url": "https://www.runesdb.de/en/find/711",
+  "other_signa": [
+    "FM 20B-339",
+    "OFRC17"
+  ],
+  "region_label": "Continental early runic (R)",
+  "title_en": "Britsum, rune stick/rúnakefli",
+  "title_de": "Runenstäbchen/rúnakefli von Britsum",
+  "object": {
+    "type": "rune stick/rúnakefli",
+    "object_type_en": "rune stick/rúnakefli",
+    "object_type_de": "Runenstäbchen/rúnakefli",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "yew",
+    "material_en": "yew",
+    "material_de": "Eibe",
+    "find_place": {
+      "place": "Britsum",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.251944,
+        "lon": 5.785278
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Fries Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "500-800",
+    "period": "early_runic",
+    "year_from": 500,
+    "year_to": 800,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "þ(k)ni(a/æ)be(r/u)etdu(d)‖]n:b(k)(r/u)(k)dmi[‖[...]",
+    "ornamental": false,
+    "certain_rune_count": 14,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "þ(k)ni(a/æ)be(r/u)etdu(d)",
+            "cleaned": "þ(k)ni(a/æ)be(r/u)etdu(d)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "frisian_or_non_elder_futhark_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 2,
+                "end": 5
+              },
+              {
+                "kind": "uncertain",
+                "start": 7,
+                "end": 13
+              },
+              {
+                "kind": "uncertain",
+                "start": 15,
+                "end": 20
+              },
+              {
+                "kind": "uncertain",
+                "start": 24,
+                "end": 27
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "]n:b(k)(r/u)(k)dmi[",
+            "cleaned": "]n:b(k)(r/u)(k)dmi[",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "frisian_or_non_elder_futhark_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 4,
+                "end": 7
+              },
+              {
+                "kind": "uncertain",
+                "start": 7,
+                "end": 12
+              },
+              {
+                "kind": "uncertain",
+                "start": 12,
+                "end": 15
+              },
+              {
+                "kind": "lacuna",
+                "start": 18,
+                "end": 19
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[...]",
+            "cleaned": "[...]",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "frisian_or_non_elder_futhark_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "This yew (staff) carries Dud. [...] carved/cut me.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "711",
+        "url": "https://www.runesdb.de/en/find/711",
+        "signum": "R-NL-11"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Transliteration: R2, 16, 18 k: This character has the form of the k-rune /k/ of the Scandinavian Younger fuþark, but must represent a vowel concluding from its positioning. The form is compared to similar allographs on HAILFINGEN [KJ159], CHARNAY Clasp [AZ6, KJ6, O10, KIEL s.v.; ca. AD 560-590], NORDENDORF B [KJ153], where the character’s value is also uncertain (cp. Arntz/Zeiss 1939:159). It may be classified as a Waxenbgerer Type 3 k-rune, which appears on the CHESSELL DOWN Scabbard Mount [OERC17, ca. AD 525-550] or as a curious type of s-rune (cp. Waxenberger 2005:160). Kaiser (2021: 322ff). Übersetzung: s. Kaiser (2021)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "711",
+        "url": "https://www.runesdb.de/en/find/711",
+        "signum": "R-NL-11"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration: R2, 16, 18 k: This character has the form of the k-rune /k/ of the Scandinavian Younger fuþark, but must represent a vowel concluding from its positioning. The form is compared to similar allographs on HAILFINGEN [KJ159], CHARNAY Clasp [AZ6, KJ6, O10, KIEL s.v.; ca. AD 560-590], NORDENDORF B [KJ153], where the character’s value is also uncertain (cp. Arntz/Zeiss 1939:159). It may be classified as a Waxenbgerer Type 3 k-rune, which appears on the CHESSELL DOWN Scabbard Mount [OERC17, ca. AD 525-550] or as a curious type of s-rune (cp. Waxenberger 2005:160. Kaiser (2021: 322ff) Translation: cf. Kaiser (2021)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "711",
+        "url": "https://www.runesdb.de/en/find/711",
+        "signum": "R-NL-11"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "þ(k)ni(a/æ)be(r/u)etdu(d)",
+      "span": {
+        "start": 0,
+        "end": 27
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "B",
+      "raw": "n:b(k)(r/u)(k)dmi[",
+      "span": {
+        "start": 31,
+        "end": 49
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 2,
+      "section": "C",
+      "raw": "[...]",
+      "span": {
+        "start": 52,
+        "end": 57
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

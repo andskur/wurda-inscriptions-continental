@@ -1,0 +1,172 @@
+{
+  "format_version": 2,
+  "id": "erofris-nl-4",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "EROFris-NL-4",
+  "source_id": "704",
+  "source_url": "https://www.runesdb.de/en/find/704",
+  "other_signa": [
+    "OFRC5",
+    "1900-01-0364"
+  ],
+  "region_label": "Continental North Sea / Frisian (EROFris)",
+  "title_en": "Toornwerd, comb",
+  "title_de": "Kamm von Toornwerd",
+  "object": {
+    "type": "tool/implement",
+    "object_type_en": "tool/implement",
+    "object_type_de": "Werkzeug/Gerät",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "antler",
+    "material_en": "antler",
+    "material_de": "Geweih",
+    "find_place": {
+      "place": "Toornwerd",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.353611,
+        "lon": 6.635833
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Groninger Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "700-800",
+    "period": "early_runic",
+    "year_from": 700,
+    "year_to": 800,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "kobu",
+    "ornamental": false,
+    "certain_rune_count": 4,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "kobu",
+            "cleaned": "kobu",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "frisian_or_non_elder_futhark_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "durch den Kamm",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "704",
+        "url": "https://www.runesdb.de/en/find/704",
+        "signum": "EROFris-NL-4"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "by the means of the comb",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "704",
+        "url": "https://www.runesdb.de/en/find/704",
+        "signum": "EROFris-NL-4"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Transliteration: nach Kaiser (2021: 166) Kontext: The comb was found in Toornwerd, parish of Middelstum (Prov. Groningen) and inventoried at the Groninger Museum in 1900. Little is known about the findcircumstances, it remains unstratified and unassociated (Kaiser 2021: 164)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "704",
+        "url": "https://www.runesdb.de/en/find/704",
+        "signum": "EROFris-NL-4"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration: nach Kaiser (2021 166) Context: The comb was found in Toornwerd, parish of Middelstum (Prov. Groningen) and inventoried at the Groninger Museum in 1900. Little is known about the findcircumstances, it remains unstratified and unassociated (Kaiser 2021: 164)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "704",
+        "url": "https://www.runesdb.de/en/find/704",
+        "signum": "EROFris-NL-4"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "kobu",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": "kobu",
+      "links": [
+        {
+          "entry": "gem-pro/kambaz-1",
+          "kind": "direct",
+          "basis": "sources_agree",
+          "status": "accepted",
+          "matched_form": "kobu",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "704",
+              "signum": "EROFris-NL-4",
+              "url": "https://www.runesdb.de/en/find/704"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Reconstruction:Proto-Germanic/kambaz",
+              "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/kambaz",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.10.01-3",
+              "term": "ᚳᚩᛒᚢ",
+              "lang": "ofs"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

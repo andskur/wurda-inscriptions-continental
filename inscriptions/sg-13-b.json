@@ -1,0 +1,191 @@
+{
+  "format_version": 2,
+  "id": "sg-13-b",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-13",
+  "source_id": "173",
+  "source_url": "https://www.runesdb.de/en/find/173",
+  "other_signa": [
+    "KJ166",
+    "O6"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Bezenye, bow brooch B",
+  "title_de": "Bügelfibel B von Bezenye",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Bezenye",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 47.963888,
+        "lon": 17.214722
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Hansági Múzeum",
+    "lost": false
+  },
+  "dating": {
+    "text": "530-568",
+    "period": "early_runic",
+    "year_from": 530,
+    "year_to": 568,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(k)arsi(1?)oda |\nsegun |",
+    "ornamental": false,
+    "certain_rune_count": 12,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(k)arsi(1?)oda",
+            "cleaned": "(k)arsi(1?)oda",
+            "runes": "(ᚲ)ᚨᚱᛊᛁ…ᛟᛞᚨ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "kind": "unreadable",
+                "start": 7,
+                "end": 11
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "segun",
+            "cleaned": "segun",
+            "runes": "ᛊᛖᚷᚢᚾ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "… Arsiboda Segen",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "173",
+        "url": "https://www.runesdb.de/en/find/173",
+        "signum": "SG-13"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "… Arsiboda blessing",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "173",
+        "url": "https://www.runesdb.de/en/find/173",
+        "signum": "SG-13"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: s. Düwel et al. (2020, S. 86ff.)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "173",
+        "url": "https://www.runesdb.de/en/find/173",
+        "signum": "SG-13"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(k)arsi(1?)oda",
+      "span": {
+        "start": 0,
+        "end": 14
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "segun",
+      "span": {
+        "start": 17,
+        "end": 22
+      },
+      "normalised": "segun",
+      "links": [
+        {
+          "entry": "gem-pro/sehwana-1",
+          "kind": "direct",
+          "basis": "analyser",
+          "status": "proposed",
+          "matched_form": "segun",
+          "why": "priority review candidate for standalone continental word 'segun'",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "173",
+              "signum": "SG-13",
+              "url": "https://www.runesdb.de/en/find/173"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda analyse",
+              "version": "0.6.0"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

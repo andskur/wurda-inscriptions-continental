@@ -1,0 +1,180 @@
+{
+  "format_version": 2,
+  "id": "sg-109",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-109",
+  "source_id": "141",
+  "source_url": "https://www.runesdb.de/en/find/141",
+  "other_signa": [
+    "KJ140",
+    "O41"
+  ],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Soest, disc brooch",
+  "title_de": "Scheibenfibel von Soest",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "gold",
+    "material_en": "gold",
+    "material_de": "Gold",
+    "find_place": {
+      "place": "Soest",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 51.566667,
+        "lon": 8.116667
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Burghofmuseum",
+    "lost": false
+  },
+  "dating": {
+    "text": "585-610",
+    "period": "early_runic",
+    "year_from": 585,
+    "year_to": 610,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "rada ˈ daþa |\n(0-?)atano |\n(0-?) |",
+    "ornamental": false,
+    "certain_rune_count": 13,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "rada ˈ daþa",
+            "cleaned": "rada daþa",
+            "runes": "ᚱᚨᛞᚨ ᛞᚨᚦᚨ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "(0-?)atano",
+            "cleaned": "(0-?)atano",
+            "runes": "…ᚨᛏᚨᚾᛟ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "(0-?)",
+            "cleaned": "(0-?)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Inschrift/ikonographische Elemente: Die von den meisten als \"(g)atano\" gelesenen Runen bilden ein Zeichen (Monogramm?). Aufbewahrungsort: Nach Krause (KJ 140) befand sich das Stück noch im Landesmuseum Münster. Heute befindet sich die Fibel im Burghofmuseum in Soest; im Westfälischen Museum für Archäologie in Münster befindet sich ein Faksimile (Herrmann 1989, 7). Externe Datierung: Die Scheibenfibel stammt, zusammen mit weiteren Beigaben, aus Kammergrab 106. Die beigegebenen, stark abgenutzten Münzanhänger datieren die Scheibenfibel in das letzte Drittel des 6. Jh.s (Martin 2004, 180). Dabei bilden die Münzanhänger einen festen terminus post 555 n. Chr. Das Grab selber kann anhand der jüngsten Grabbeigaben in die Zeit um oder kurz nach 600 n. Chr. datiert werden (Peters 2008; s. auch Düwel et al. 2020, S. 589f.).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "141",
+        "url": "https://www.runesdb.de/en/find/141",
+        "signum": "SG-109"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "rada",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": "rada",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "daþa",
+      "span": {
+        "start": 8,
+        "end": 13
+      },
+      "normalised": "daþa",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "(0-?)atano",
+      "span": {
+        "start": 16,
+        "end": 26
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "(0-?)",
+      "span": {
+        "start": 29,
+        "end": 34
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

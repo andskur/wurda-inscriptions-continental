@@ -1,0 +1,174 @@
+{
+  "format_version": 2,
+  "id": "sg-121",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "SG-121",
+  "source_id": "452",
+  "source_url": "https://www.runesdb.de/en/find/452",
+  "other_signa": [],
+  "region_label": "South Germanic (SG)",
+  "title_en": "Unbekannter Fundort/Unknown Findspot, bow brooch",
+  "title_de": "Bügelfibel von Unbekannter Fundort/Unknown Findspot",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": null,
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": null,
+      "unknown_provenance": true
+    },
+    "current_location": "The British Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "510-535",
+    "period": "early_runic",
+    "year_from": 510,
+    "year_to": 535,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "ik(u) |\nwifa(u) |\nugamu |",
+    "ornamental": false,
+    "certain_rune_count": 11,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ik(u)",
+            "cleaned": "ik(u)",
+            "runes": "ᛁᚲ(ᚢ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 2,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "wifa(u)",
+            "cleaned": "wifa(u)",
+            "runes": "ᚹᛁᚠᚨ(ᚢ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 4,
+                "end": 7
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "ugamu",
+            "cleaned": "ugamu",
+            "runes": "ᚢᚷᚨᛗᚢ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Ich Wifa der Ungam (=Unfroh).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "452",
+        "url": "https://www.runesdb.de/en/find/452",
+        "signum": "SG-121"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Externe Datierung: s. Düwel et al. (2020, S. 651ff.)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "452",
+        "url": "https://www.runesdb.de/en/find/452",
+        "signum": "SG-121"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "ik(u)",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "wifa(u)",
+      "span": {
+        "start": 8,
+        "end": 15
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "ugamu",
+      "span": {
+        "start": 18,
+        "end": 23
+      },
+      "normalised": "ugamu",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

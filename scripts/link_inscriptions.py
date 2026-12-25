@@ -16,6 +16,7 @@ Automatic acceptance rule (basis: "sources_agree", status: "accepted"):
 All other candidates (`gmq-pro` matches, embedded forms, `wurda analyse`,
 `wurda read`, and standalone continental words) are emitted as `status:
 "proposed"` and summarised in `docs/review-<date>.md` (at most 60 entries).
+`apply_review.py` then marks those that the maintainer accepted.
 """
 
 from __future__ import annotations
@@ -28,6 +29,7 @@ import subprocess
 from typing import Any
 
 import normalise as norm
+from apply_review import apply_review
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
@@ -633,10 +635,9 @@ def link_corpus(
         "",
         f"Based on RunesDB.de find data, Göttingen Academy of Sciences and Humanities in Lower Saxony (RuneS), CC BY-SA 4.0, <{source_cfg['official_url']}>.",
         "",
-        "None of the proposals below are accepted or released. Every proposal remains",
-        "`status: \"proposed\"` in the corpus until the maintainer adds their own entry",
-        "to `reviewers.yaml` and marks approved items with `basis: \"reviewed\"`,",
-        "`status: \"accepted\"`, `by`, and `date`.",
+        "This is the list as it was put to the maintainer. The decision is in",
+        "`config/reviewed-links.json` and at the end of `reports/links.md`. A proposal that",
+        "is not accepted there stays `status: \"proposed\"` and is never released.",
         "",
         f"Total proposed links in corpus: **{total_proposed}**",
         f"Selected for this review file: **{len(review_items)}** (capped at 60, prioritising standalone words).",
@@ -731,6 +732,7 @@ def main(argv: list[str] | None = None) -> int:
         wurda_bin=args.wurda_bin,
         review_date=args.review_date,
     )
+    summary["review"] = apply_review(args.root)
     print(json.dumps(summary, indent=2, ensure_ascii=False))
     return 0
 

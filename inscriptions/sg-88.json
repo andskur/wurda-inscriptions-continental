@@ -201,10 +201,10 @@
         {
           "entry": "gem-pro/wodanaz-1",
           "kind": "direct",
-          "basis": "compound_guess",
-          "status": "proposed",
+          "basis": "reviewed",
+          "status": "accepted",
           "matched_form": "wodan(0-1?)",
-          "why": "uncertain trailing mark prevents auto-accept; compare Wōdan in RuneS translation",
+          "why": "RuneS translates the line as Wōdan; a further rune may follow",
           "sources": [
             {
               "kind": "runesdb",
@@ -213,7 +213,9 @@
               "signum": "SG-88",
               "url": "https://www.runesdb.de/en/find/153"
             }
-          ]
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
         }
       ],
       "unlinked_reason": null
@@ -231,10 +233,10 @@
         {
           "entry": "gem-pro/thunraz-1",
           "kind": "compound",
-          "basis": "compound_guess",
-          "status": "proposed",
+          "basis": "reviewed",
+          "status": "accepted",
           "matched_form": "wig(1-2?)þ(0-1?)onar",
-          "why": "uncertain marks prevent auto-accept; compare goh wigiþonar in Wiktionary",
+          "why": "Wiktionary lists Old High German wigiþonar under the entry; some runes are uncertain",
           "sources": [
             {
               "kind": "runesdb",
@@ -243,7 +245,9 @@
               "signum": "SG-88",
               "url": "https://www.runesdb.de/en/find/153"
             }
-          ]
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
         }
       ],
       "unlinked_reason": null

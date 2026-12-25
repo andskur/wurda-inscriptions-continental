@@ -122,10 +122,10 @@
         {
           "entry": "gem-pro/leubaz-1",
           "kind": "direct",
-          "basis": "compound_guess",
-          "status": "proposed",
+          "basis": "reviewed",
+          "status": "accepted",
           "matched_form": "leub",
-          "why": "priority review candidate for standalone continental word 'leub'",
+          "why": "RuneS translates leub as 'the best' or as the name Leub",
           "sources": [
             {
               "kind": "runesdb",
@@ -134,7 +134,9 @@
               "signum": "SG-77",
               "url": "https://www.runesdb.de/en/find/144"
             }
-          ]
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
         }
       ],
       "unlinked_reason": null

@@ -130,10 +130,10 @@
         {
           "entry": "gem-pro/alu-1",
           "kind": "direct",
-          "basis": "compound_guess",
-          "status": "proposed",
+          "basis": "reviewed",
+          "status": "accepted",
           "matched_form": "alu",
-          "why": "matches Proto-Norse (gmq-pro) form ᚨᛚᚢ in Wiktionary; gmq-pro does not auto-accept for continental finds",
+          "why": "alu is listed as a Proto-Norse runic form of the entry; the maintainer accepts it for this find",
           "sources": [
             {
               "kind": "runesdb",
@@ -151,7 +151,9 @@
               "term": "ᚨᛚᚢ",
               "lang": "gmq-pro"
             }
-          ]
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
         }
       ],
       "unlinked_reason": null

@@ -144,10 +144,10 @@
         {
           "entry": "gem-pro/domaz-1",
           "kind": "direct",
-          "basis": "analyser",
-          "status": "proposed",
+          "basis": "reviewed",
+          "status": "accepted",
           "matched_form": "domo",
-          "why": "priority review candidate for standalone continental word 'domo'",
+          "why": "suggested only by a form lookup; accepted by the maintainer; RuneS keeps Dōmo untranslated",
           "sources": [
             {
               "kind": "runesdb",
@@ -161,15 +161,17 @@
               "tool": "wurda analyse",
               "version": "0.6.0"
             }
-          ]
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
         },
         {
           "entry": "gem-pro/domaz-2",
           "kind": "direct",
-          "basis": "analyser",
-          "status": "proposed",
+          "basis": "reviewed",
+          "status": "accepted",
           "matched_form": "domo",
-          "why": "wurda analyse (pack, Case=Gen|Number=Plur)",
+          "why": "suggested only by a form lookup; accepted by the maintainer; RuneS keeps Dōmo untranslated",
           "sources": [
             {
               "kind": "runesdb",
@@ -183,7 +185,9 @@
               "tool": "wurda analyse",
               "version": "0.6.0"
             }
-          ]
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
         }
       ],
       "unlinked_reason": null

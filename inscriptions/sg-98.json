@@ -189,10 +189,10 @@
         {
           "entry": "gem-pro/writana-1",
           "kind": "direct",
-          "basis": "compound_guess",
-          "status": "proposed",
+          "basis": "reviewed",
+          "status": "accepted",
           "matched_form": "urait",
-          "why": "priority review candidate for standalone continental word 'urait'",
+          "why": "RuneS translates urait as 'wrote'",
           "sources": [
             {
               "kind": "runesdb",
@@ -201,7 +201,9 @@
               "signum": "SG-98",
               "url": "https://www.runesdb.de/en/find/377"
             }
-          ]
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
         }
       ],
       "unlinked_reason": null
@@ -219,10 +221,10 @@
         {
           "entry": "gem-pro/runo-1",
           "kind": "direct",
-          "basis": "compound_guess",
-          "status": "proposed",
+          "basis": "reviewed",
+          "status": "accepted",
           "matched_form": "runa",
-          "why": "priority review candidate for standalone continental word 'runa'",
+          "why": "RuneS translates runa as 'the runes'",
           "sources": [
             {
               "kind": "runesdb",
@@ -231,7 +233,9 @@
               "signum": "SG-98",
               "url": "https://www.runesdb.de/en/find/377"
             }
-          ]
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
         }
       ],
       "unlinked_reason": null

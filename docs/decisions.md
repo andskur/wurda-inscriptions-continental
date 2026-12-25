@@ -35,7 +35,14 @@ Generated forms from `wurda analyse` or `wurda read` never prove a link.
   `SG-119`, `SG-125`, `SG-134`) receive deterministic suffixes (`-a`, `-b`, `-c`)
   ordered by title suffix and RuneS numeric ID.
 
-## Empty reviewer registry
+## Reviewed links
 
-`reviewers.yaml` starts empty (`reviewers: {}`). Entries are added only by the
-maintainer or with explicit consent.
+The reviewer registry holds one key, `maintainer`, without a name. On 2026-12-25
+the maintainer accepted all 24 proposed links. They are listed with a reason in
+`config/reviewed-links.json`, and `scripts/apply_review.py` marks them in the
+records.
+
+Eight of them rest on a form lookup alone, and the maintainer accepted them
+knowing this: `segun` (RuneS translates it as "blessing", the entry means "to
+see"), `domo` (two entries), `moto` (two entries), `dede`, `aun` and `midu`.
+Their reason says so.

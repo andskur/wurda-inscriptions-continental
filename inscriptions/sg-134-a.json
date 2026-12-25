@@ -170,10 +170,10 @@
         {
           "entry": "gem-pro/haglaz-1",
           "kind": "direct",
-          "basis": "compound_guess",
-          "status": "proposed",
+          "basis": "reviewed",
+          "status": "accepted",
           "matched_form": "hagal",
-          "why": "priority review candidate for standalone continental word 'hagal'",
+          "why": "hagal has the stem of the entry; RuneS gives no translation",
           "sources": [
             {
               "kind": "runesdb",
@@ -182,7 +182,9 @@
               "signum": "SG-134",
               "url": "https://www.runesdb.de/en/find/205"
             }
-          ]
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
         }
       ],
       "unlinked_reason": null

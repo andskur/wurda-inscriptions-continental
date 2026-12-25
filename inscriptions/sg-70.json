@@ -107,10 +107,10 @@
         {
           "entry": "gem-pro/mota-1",
           "kind": "direct",
-          "basis": "analyser",
-          "status": "proposed",
+          "basis": "reviewed",
+          "status": "accepted",
           "matched_form": "moto",
-          "why": "wurda analyse (pack, Case=Acc|Number=Plur)",
+          "why": "suggested only by a form lookup; accepted by the maintainer; RuneS keeps Mōt(t)o untranslated",
           "sources": [
             {
               "kind": "runesdb",
@@ -124,15 +124,17 @@
               "tool": "wurda analyse",
               "version": "0.6.0"
             }
-          ]
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
         },
         {
           "entry": "gem-pro/moto-1",
           "kind": "direct",
-          "basis": "reader",
-          "status": "proposed",
+          "basis": "reviewed",
+          "status": "accepted",
           "matched_form": "moto",
-          "why": "wurda read (rune_key_lemma, candidate mōtō)",
+          "why": "suggested only by a form lookup; accepted by the maintainer; RuneS keeps Mōt(t)o untranslated",
           "sources": [
             {
               "kind": "runesdb",
@@ -146,7 +148,9 @@
               "tool": "wurda read",
               "version": "0.6.0"
             }
-          ]
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
         }
       ],
       "unlinked_reason": null

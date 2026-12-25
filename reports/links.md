@@ -32,9 +32,9 @@ Cross-link source: English Wiktionary via Wiktextract (`2026.10.01-3`, dump `202
 
 ## Maintainer decision (2026-12-25)
 
-The counts above are those of the automatic run. The maintainer then accepted **16** proposals
-(`basis: "reviewed"`, `config/reviewed-links.json`). **8** stay proposed and out of the packs.
-Distinct attested entries after the review: **12**.
+The counts above are those of the automatic run. The maintainer then accepted **24** proposals
+(`basis: "reviewed"`, `config/reviewed-links.json`). **0** stay proposed and out of the packs.
+Distinct attested entries after the review: **20**.
 
 | Find | Token | Entry | Kind | Reason |
 | --- | --- | --- | --- | --- |
@@ -44,24 +44,21 @@ Distinct attested entries after the review: **12**.
 | SG-104 (`sg-104`) | `leubo` | `gem-pro/leubaz-1` | direct | leubo has the stem of the entry; RuneS gives no translation |
 | SG-105 (`sg-105`) | `leuba` | `gem-pro/leubaz-1` | direct | RuneS reads leuba as the name Leuba, which has the stem of the entry |
 | SG-125 (`sg-125-a`) | `leob` | `gem-pro/leubaz-1` | direct | leob has the stem of the entry; RuneS leaves the word untranslated |
+| SG-13 (`sg-13-b`) | `segun` | `gem-pro/sehwana-1` | direct | suggested only by a form lookup, and RuneS translates segun as 'blessing'; accepted by the maintainer |
 | SG-134 (`sg-134-a`) | `hagal` | `gem-pro/haglaz-1` | direct | hagal has the stem of the entry; RuneS gives no translation |
 | SG-134 (`sg-134-c`) | `hari` | `gem-pro/harjaz-1` | direct | hari has the stem of the entry; RuneS gives no translation |
+| SG-134 (`sg-134-c`) | `dede` | `gem-pro/deana-1` | direct | suggested only by a form lookup; accepted by the maintainer; RuneS gives no translation |
+| SG-27 (`sg-27`) | `domo` | `gem-pro/domaz-1` | direct | suggested only by a form lookup; accepted by the maintainer; RuneS keeps Dōmo untranslated |
+| SG-27 (`sg-27`) | `domo` | `gem-pro/domaz-2` | direct | suggested only by a form lookup; accepted by the maintainer; RuneS keeps Dōmo untranslated |
 | SG-34 (`sg-34`) | `wraetruna` | `gem-pro/writana-1` | compound | wraet, listed by Wiktionary as Old High German, stands in wraetruna; RuneS translates 'carved the rune/runes' |
 | SG-54 (`sg-54`) | `alu` | `gem-pro/alu-1` | direct | alu is listed as a Proto-Norse runic form of the entry; the maintainer accepts it for this find |
+| SG-70 (`sg-70`) | `moto` | `gem-pro/mota-1` | direct | suggested only by a form lookup; accepted by the maintainer; RuneS keeps Mōt(t)o untranslated |
+| SG-70 (`sg-70`) | `moto` | `gem-pro/moto-1` | direct | suggested only by a form lookup; accepted by the maintainer; RuneS keeps Mōt(t)o untranslated |
 | SG-77 (`sg-77`) | `leub` | `gem-pro/leubaz-1` | direct | RuneS translates leub as 'the best' or as the name Leub |
+| SG-80 (`sg-80`) | `aun` | `gem-pro/aunaz-1` | direct | suggested only by a form lookup; accepted by the maintainer; RuneS gives no translation |
+| SG-86 (`sg-86`) | `midu` | `gem-pro/mithana-1` | direct | suggested only by a form lookup; accepted by the maintainer; RuneS gives no translation |
 | SG-88 (`sg-88`) | `wodan(0-1?)` | `gem-pro/wodanaz-1` | direct | RuneS translates the line as Wōdan; a further rune may follow |
 | SG-88 (`sg-88`) | `wig(1-2?)þ(0-1?)onar` | `gem-pro/thunraz-1` | compound | Wiktionary lists Old High German wigiþonar under the entry; some runes are uncertain |
 | SG-97 (`sg-97`) | `ltahugasokun` | `gem-pro/gasakana-1` | compound | gasokun, listed by Wiktionary as Old High German, stands in ltahugasokun; the words are run together |
 | SG-98 (`sg-98`) | `urait` | `gem-pro/writana-1` | direct | RuneS translates urait as 'wrote' |
 | SG-98 (`sg-98`) | `runa` | `gem-pro/runo-1` | direct | RuneS translates runa as 'the runes' |
-
-Still proposed:
-
-- SG-13 (`sg-13-b`): `segun` to `gem-pro/sehwana-1`
-- SG-134 (`sg-134-c`): `dede` to `gem-pro/deana-1`
-- SG-27 (`sg-27`): `domo` to `gem-pro/domaz-1`
-- SG-27 (`sg-27`): `domo` to `gem-pro/domaz-2`
-- SG-70 (`sg-70`): `moto` to `gem-pro/mota-1`
-- SG-70 (`sg-70`): `moto` to `gem-pro/moto-1`
-- SG-80 (`sg-80`): `aun` to `gem-pro/aunaz-1`
-- SG-86 (`sg-86`): `midu` to `gem-pro/mithana-1`

@@ -150,10 +150,10 @@
         {
           "entry": "gem-pro/deana-1",
           "kind": "direct",
-          "basis": "analyser",
-          "status": "proposed",
+          "basis": "reviewed",
+          "status": "accepted",
           "matched_form": "dede",
-          "why": "wurda analyse (pack, Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act)",
+          "why": "suggested only by a form lookup; accepted by the maintainer; RuneS gives no translation",
           "sources": [
             {
               "kind": "runesdb",
@@ -167,7 +167,9 @@
               "tool": "wurda analyse",
               "version": "0.6.0"
             }
-          ]
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
         }
       ],
       "unlinked_reason": null

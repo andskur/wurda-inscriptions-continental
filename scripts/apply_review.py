@@ -71,10 +71,7 @@ def apply_review(root: pathlib.Path = ROOT) -> dict[str, int]:
                 "| --- | --- | --- | --- | --- |",
                 *rows,
                 "",
-                "Still proposed:",
-                "",
-                *still_proposed,
-                "",
+                *(["Still proposed:", "", *still_proposed, ""] if still_proposed else []),
             ]
         ),
         encoding="utf-8",

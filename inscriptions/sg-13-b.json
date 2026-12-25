@@ -156,10 +156,10 @@
         {
           "entry": "gem-pro/sehwana-1",
           "kind": "direct",
-          "basis": "analyser",
-          "status": "proposed",
+          "basis": "reviewed",
+          "status": "accepted",
           "matched_form": "segun",
-          "why": "priority review candidate for standalone continental word 'segun'",
+          "why": "suggested only by a form lookup, and RuneS translates segun as 'blessing'; accepted by the maintainer",
           "sources": [
             {
               "kind": "runesdb",
@@ -173,7 +173,9 @@
               "tool": "wurda analyse",
               "version": "0.6.0"
             }
-          ]
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
         }
       ],
       "unlinked_reason": null

@@ -81,6 +81,46 @@
       "find": "sg-98",
       "entry": "gem-pro/runo-1",
       "why": "RuneS translates runa as 'the runes'"
+    },
+    {
+      "find": "sg-13-b",
+      "entry": "gem-pro/sehwana-1",
+      "why": "suggested only by a form lookup, and RuneS translates segun as 'blessing'; accepted by the maintainer"
+    },
+    {
+      "find": "sg-27",
+      "entry": "gem-pro/domaz-1",
+      "why": "suggested only by a form lookup; accepted by the maintainer; RuneS keeps Dōmo untranslated"
+    },
+    {
+      "find": "sg-27",
+      "entry": "gem-pro/domaz-2",
+      "why": "suggested only by a form lookup; accepted by the maintainer; RuneS keeps Dōmo untranslated"
+    },
+    {
+      "find": "sg-70",
+      "entry": "gem-pro/mota-1",
+      "why": "suggested only by a form lookup; accepted by the maintainer; RuneS keeps Mōt(t)o untranslated"
+    },
+    {
+      "find": "sg-70",
+      "entry": "gem-pro/moto-1",
+      "why": "suggested only by a form lookup; accepted by the maintainer; RuneS keeps Mōt(t)o untranslated"
+    },
+    {
+      "find": "sg-134-c",
+      "entry": "gem-pro/deana-1",
+      "why": "suggested only by a form lookup; accepted by the maintainer; RuneS gives no translation"
+    },
+    {
+      "find": "sg-80",
+      "entry": "gem-pro/aunaz-1",
+      "why": "suggested only by a form lookup; accepted by the maintainer; RuneS gives no translation"
+    },
+    {
+      "find": "sg-86",
+      "entry": "gem-pro/mithana-1",
+      "why": "suggested only by a form lookup; accepted by the maintainer; RuneS gives no translation"
     }
   ]
 }

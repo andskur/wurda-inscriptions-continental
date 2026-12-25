@@ -67,8 +67,8 @@ wurda build inscriptions \
 ```
 
 - `old-english/reports/import.md` shows 93 finds.
-- `old-english/docs/review-2026-12-25.md` lists the proposals. They stay
-  `status: "proposed"` until the maintainer has reviewed them.
+- `old-english/docs/review-2026-12-25.md` lists the proposals. Those not in
+  `old-english/config/reviewed-links.json` stay `status: "proposed"`.
 - Tags are shared by both packs, so use a data version that no release has yet.
 - The build needs a `wurda` that reads `script` and `orthography` from
   `config/source.json`, and a released Old English lexicon pack.

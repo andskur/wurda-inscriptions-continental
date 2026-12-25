@@ -10,8 +10,8 @@ A link is accepted (`basis: "sources_agree"`) only when all of this is true:
 - Its runes are exactly a "Runic spelling of ..." page of Wiktionary, which names the word.
 - The English translation of RuneS has the meaning or the name that the entry has.
 
-Everything else is `status: "proposed"`, listed for the maintainer in `old-english/docs/`, and never
-in a pack: exact spellings whose meaning RuneS does not give, spellings inside words that are
+Everything else is `status: "proposed"`, listed for the maintainer in `old-english/docs/`, and not in
+a pack until `old-english/config/reviewed-links.json` accepts it: exact spellings whose meaning RuneS does not give, spellings inside words that are
 written together, and words that only `wurda read` finds.
 """
 
@@ -27,6 +27,7 @@ import subprocess
 import unicodedata
 from typing import Any
 
+import apply_review
 import futhorc
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -184,7 +185,8 @@ def link_find(rec: dict[str, Any], spellings: list[dict[str, str]], wurda: Wurda
             tok["links"].append(
                 {
                     "entry": row["entry"],
-                    "kind": "direct" if exact else "compound",
+                    # A reader match that ends at a line end can be a part of a longer name, as `hild|diyþ` is.
+                    "kind": "direct" if exact and ("runes" in row or tok["raw"] in whole) else "compound",
                     "basis": "sources_agree" if accepted else "compound_guess" if "runes" in row else "reader",
                     "status": "accepted" if accepted else "proposed",
                     "matched_form": tok["normalised"],
@@ -238,7 +240,7 @@ def main() -> int:
     counts = [
         f"- Tokens: {tokens}",
         f"- Accepted links: **{len(accepted)}**, to {len({r['entry'] for r in accepted})} entries",
-        f"- Proposed links, not in any pack: **{len(proposed)}**",
+        f"- Proposed links: **{len(proposed)}**",
     ]
     sources = (
         "Sources: RunesDB.de find data (RuneS), CC BY-SA 4.0, and the \"Runic spelling of\" pages of English "
@@ -253,7 +255,8 @@ def main() -> int:
             [
                 f"# Old English finds: proposed links for review ({args.review_date})",
                 "",
-                "These links are proposals. They stay out of the packs until the maintainer accepts them.",
+                "The linking script proposed these links. Only those that the maintainer accepted, listed with the date in",
+                "`config/reviewed-links.json` and `reports/links.md`, are in the packs.",
                 "",
                 sources,
                 "",
@@ -264,6 +267,7 @@ def main() -> int:
         encoding="utf-8",
     )
     print("\n".join(counts))
+    print(json.dumps(apply_review.apply_review(CORPUS)))
     return 0
 
 

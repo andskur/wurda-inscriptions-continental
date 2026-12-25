@@ -645,10 +645,10 @@
         {
           "entry": "ang/her-1",
           "kind": "compound",
-          "basis": "compound_guess",
-          "status": "proposed",
+          "basis": "reviewed",
+          "status": "accepted",
           "matched_form": "herfegtaþ",
-          "why": "ᚻᛖᚱ (hēr) stands inside a longer run of runes, and RuneS translates with \"here\"",
+          "why": "ᚻᛖᚱ (hēr) stands inside a longer run of runes, and RuneS translates with \"here\"; accepted by the maintainer",
           "sources": [
             {
               "kind": "runesdb",
@@ -666,7 +666,9 @@
               "term": "ᚻᛖᚱ",
               "lang": "ang"
             }
-          ]
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
         }
       ],
       "unlinked_reason": null
@@ -720,10 +722,10 @@
         {
           "entry": "ang/dom-2",
           "kind": "direct",
-          "basis": "compound_guess",
-          "status": "proposed",
+          "basis": "reviewed",
+          "status": "accepted",
           "matched_form": "dom",
-          "why": "Wiktionary lists these runes for dōm, but the RuneS translation does not show the meaning",
+          "why": "Wiktionary lists these runes for dōm, but the RuneS translation does not show the meaning; accepted by the maintainer",
           "sources": [
             {
               "kind": "runesdb",
@@ -741,7 +743,9 @@
               "term": "ᛞᚩᛗ",
               "lang": "ang"
             }
-          ]
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
         }
       ],
       "unlinked_reason": null
@@ -783,10 +787,10 @@
         {
           "entry": "ang/bita-1",
           "kind": "direct",
-          "basis": "compound_guess",
-          "status": "proposed",
+          "basis": "reviewed",
+          "status": "accepted",
           "matched_form": "bita",
-          "why": "Wiktionary lists these runes for bita, but the RuneS translation does not show the meaning",
+          "why": "Wiktionary lists these runes for bita, but the RuneS translation does not show the meaning; accepted by the maintainer",
           "sources": [
             {
               "kind": "runesdb",
@@ -804,7 +808,9 @@
               "term": "ᛒᛁᛏᚪ",
               "lang": "ang"
             }
-          ]
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
         }
       ],
       "unlinked_reason": null
@@ -822,10 +828,10 @@
         {
           "entry": "ang/wudu-1",
           "kind": "direct",
-          "basis": "compound_guess",
-          "status": "proposed",
+          "basis": "reviewed",
+          "status": "accepted",
           "matched_form": "wudu",
-          "why": "Wiktionary lists these runes for wudu, but the RuneS translation does not show the meaning",
+          "why": "Wiktionary lists these runes for wudu, but the RuneS translation does not show the meaning; accepted by the maintainer",
           "sources": [
             {
               "kind": "runesdb",
@@ -843,7 +849,9 @@
               "term": "ᚹᚢᛞᚢ",
               "lang": "ang"
             }
-          ]
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
         }
       ],
       "unlinked_reason": null

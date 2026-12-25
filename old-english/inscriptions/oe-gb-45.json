@@ -192,11 +192,11 @@
       "links": [
         {
           "entry": "ang/wini-1",
-          "kind": "direct",
-          "basis": "reader",
-          "status": "proposed",
+          "kind": "compound",
+          "basis": "reviewed",
+          "status": "accepted",
           "matched_form": "wini",
-          "why": "wurda read finds wini, and RuneS translates with \"wine\"; no page lists these runes",
+          "why": "wurda read finds wini, and RuneS translates with \"wine\"; no page lists these runes; accepted by the maintainer",
           "sources": [
             {
               "kind": "runesdb",
@@ -210,7 +210,9 @@
               "tool": "wurda read",
               "version": "0.7.0"
             }
-          ]
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
         }
       ],
       "unlinked_reason": null

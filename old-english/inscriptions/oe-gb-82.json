@@ -180,10 +180,10 @@
         {
           "entry": "ang/araeran-1",
           "kind": "direct",
-          "basis": "reader",
-          "status": "proposed",
+          "basis": "reviewed",
+          "status": "accepted",
           "matched_form": "arærde",
-          "why": "wurda read finds ārǣran, and RuneS translates with \"raise\"; no page lists these runes",
+          "why": "wurda read finds ārǣran, and RuneS translates with \"raise\"; no page lists these runes; accepted by the maintainer",
           "sources": [
             {
               "kind": "runesdb",
@@ -197,7 +197,9 @@
               "tool": "wurda read",
               "version": "0.7.0"
             }
-          ]
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
         }
       ],
       "unlinked_reason": null

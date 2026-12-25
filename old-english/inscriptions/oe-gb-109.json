@@ -132,10 +132,10 @@
         {
           "entry": "ang/dead-1",
           "kind": "compound",
-          "basis": "compound_guess",
-          "status": "proposed",
+          "basis": "reviewed",
+          "status": "accepted",
           "matched_form": "dêadisdw",
-          "why": "ᛞᛠᛞ (dēad) stands inside a longer run of runes, and RuneS translates with \"dead\"",
+          "why": "ᛞᛠᛞ (dēad) stands inside a longer run of runes, and RuneS translates with \"dead\"; accepted by the maintainer",
           "sources": [
             {
               "kind": "runesdb",
@@ -153,7 +153,9 @@
               "term": "ᛞᛠᛞ",
               "lang": "ang"
             }
-          ]
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
         }
       ],
       "unlinked_reason": null

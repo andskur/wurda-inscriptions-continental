@@ -64,5 +64,7 @@ A link is accepted without review only when all of this is true:
 - The English translation of RuneS has the same meaning or name.
 
 Three words pass: ᚠᛁᛋᚳ and ᚠᛚᚩᛞᚢ on the Franks Casket (OE-F-3) and ᛒᛠᚷᚾᚩᚦ on the
-Thames sax (OE-GB-52). All other links are proposals for the maintainer, in
-`old-english/docs/review-2026-12-25.md`, and stay out of the pack.
+Thames sax (OE-GB-52). All other links are proposals, in
+`old-english/docs/review-2026-12-25.md`. On 2026-12-25 the maintainer accepted
+all 11 of them. They are listed with a reason in
+`old-english/config/reviewed-links.json` and marked `basis: "reviewed"`.

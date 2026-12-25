@@ -5,10 +5,13 @@
 import csv
 import json
 import pathlib
+import shutil
 import sys
+import tempfile
 import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import apply_review
 import futhorc
 import link_old_english as lnk
 import validate as val
@@ -72,7 +75,7 @@ class LinkTests(unittest.TestCase):
         for path in FINDS.glob("*.json"):
             for tok in json.loads(path.read_text(encoding="utf-8"))["tokens"]:
                 for link in tok["links"]:
-                    if link["status"] == "accepted":
+                    if link["basis"] == "sources_agree":
                         accepted.add((path.stem, tok["raw"], link["entry"]))
                         self.assertIn((futhorc.token_runes(tok["raw"]), link["entry"]), listed)
         self.assertEqual(
@@ -83,6 +86,18 @@ class LinkTests(unittest.TestCase):
                 ("oe-gb-52", "be^agnoþ", "ang/beagnoth-1"),
             },
         )
+
+
+    def test_reviewed_links_match_config_and_are_stable(self):
+        corpus = ROOT / "old-english"
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp) / "old-english"
+            shutil.copytree(corpus, root)
+            result = apply_review.apply_review(root)
+            for name in ("inscriptions", "reports"):
+                for path in (root / name).iterdir():
+                    self.assertEqual(path.read_bytes(), (corpus / name / path.name).read_bytes(), path.name)
+        self.assertEqual(result, {"accepted_by_review": 11, "still_proposed": 0, "attested_entries": 14})
 
 
 class RecordTests(unittest.TestCase):

@@ -121,10 +121,10 @@
         {
           "entry": "gem-pro/leubaz-1",
           "kind": "direct",
-          "basis": "compound_guess",
-          "status": "proposed",
+          "basis": "reviewed",
+          "status": "accepted",
           "matched_form": "leubo",
-          "why": "priority review candidate for standalone continental word 'leubo'",
+          "why": "leubo has the stem of the entry; RuneS gives no translation",
           "sources": [
             {
               "kind": "runesdb",
@@ -133,7 +133,9 @@
               "signum": "SG-104",
               "url": "https://www.runesdb.de/en/find/159"
             }
-          ]
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
         }
       ],
       "unlinked_reason": null

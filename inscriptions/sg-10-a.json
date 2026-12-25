@@ -145,10 +145,10 @@
         {
           "entry": "gem-pro/leubaz-1",
           "kind": "direct",
-          "basis": "compound_guess",
-          "status": "proposed",
+          "basis": "reviewed",
+          "status": "accepted",
           "matched_form": "leub",
-          "why": "priority review candidate for standalone continental word 'leub'",
+          "why": "RuneS translates the line with 'dear' or 'well' (leub)",
           "sources": [
             {
               "kind": "runesdb",
@@ -157,7 +157,9 @@
               "signum": "SG-10",
               "url": "https://www.runesdb.de/en/find/399"
             }
-          ]
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
         }
       ],
       "unlinked_reason": null

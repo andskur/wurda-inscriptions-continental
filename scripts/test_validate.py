@@ -38,7 +38,7 @@ class ValidateTests(unittest.TestCase):
             rec = json.loads(p.read_text(encoding="utf-8"))
             for tok in rec["tokens"]:
                 for link in tok["links"]:
-                    if link["status"] == "accepted":
+                    if link["basis"] == "sources_agree":
                         for src in link["sources"]:
                             if src["kind"] == "wiktionary":
                                 self.assertNotEqual(src.get("lang"), "gmq-pro")

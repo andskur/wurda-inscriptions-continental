@@ -157,10 +157,10 @@
         {
           "entry": "gem-pro/gasakana-1",
           "kind": "compound",
-          "basis": "compound_guess",
-          "status": "proposed",
+          "basis": "reviewed",
+          "status": "accepted",
           "matched_form": "ltahugasokun",
-          "why": "embedded form 'gasokun' matches goh ᚷᚨᛊᛟᚲᚢᚾ in Wiktionary",
+          "why": "gasokun, listed by Wiktionary as Old High German, stands in ltahugasokun; the words are run together",
           "sources": [
             {
               "kind": "runesdb",
@@ -178,7 +178,9 @@
               "term": "ᚷᚨᛊᛟᚲᚢᚾ",
               "lang": "goh"
             }
-          ]
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
         }
       ],
       "unlinked_reason": null

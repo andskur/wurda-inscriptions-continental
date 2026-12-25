@@ -1,0 +1,86 @@
+{
+  "reviewer": "maintainer",
+  "date": "2026-12-25",
+  "accepted": [
+    {
+      "find": "ik-74",
+      "entry": "gem-pro/alu-1",
+      "why": "alu is listed as a Proto-Norse runic form of the entry; the maintainer accepts it for this find"
+    },
+    {
+      "find": "kj46",
+      "entry": "gem-pro/alu-1",
+      "why": "alu is listed as a Proto-Norse runic form of the entry; the maintainer accepts it for this find"
+    },
+    {
+      "find": "sg-54",
+      "entry": "gem-pro/alu-1",
+      "why": "alu is listed as a Proto-Norse runic form of the entry; the maintainer accepts it for this find"
+    },
+    {
+      "find": "sg-10-a",
+      "entry": "gem-pro/leubaz-1",
+      "why": "RuneS translates the line with 'dear' or 'well' (leub)"
+    },
+    {
+      "find": "sg-77",
+      "entry": "gem-pro/leubaz-1",
+      "why": "RuneS translates leub as 'the best' or as the name Leub"
+    },
+    {
+      "find": "sg-104",
+      "entry": "gem-pro/leubaz-1",
+      "why": "leubo has the stem of the entry; RuneS gives no translation"
+    },
+    {
+      "find": "sg-105",
+      "entry": "gem-pro/leubaz-1",
+      "why": "RuneS reads leuba as the name Leuba, which has the stem of the entry"
+    },
+    {
+      "find": "sg-125-a",
+      "entry": "gem-pro/leubaz-1",
+      "why": "leob has the stem of the entry; RuneS leaves the word untranslated"
+    },
+    {
+      "find": "sg-88",
+      "entry": "gem-pro/wodanaz-1",
+      "why": "RuneS translates the line as Wōdan; a further rune may follow"
+    },
+    {
+      "find": "sg-88",
+      "entry": "gem-pro/thunraz-1",
+      "why": "Wiktionary lists Old High German wigiþonar under the entry; some runes are uncertain"
+    },
+    {
+      "find": "sg-134-a",
+      "entry": "gem-pro/haglaz-1",
+      "why": "hagal has the stem of the entry; RuneS gives no translation"
+    },
+    {
+      "find": "sg-134-c",
+      "entry": "gem-pro/harjaz-1",
+      "why": "hari has the stem of the entry; RuneS gives no translation"
+    },
+    {
+      "find": "sg-34",
+      "entry": "gem-pro/writana-1",
+      "why": "wraet, listed by Wiktionary as Old High German, stands in wraetruna; RuneS translates 'carved the rune/runes'"
+    },
+    {
+      "find": "sg-97",
+      "entry": "gem-pro/gasakana-1",
+      "why": "gasokun, listed by Wiktionary as Old High German, stands in ltahugasokun; the words are run together"
+    },
+    {
+      "find": "sg-98",
+      "entry": "gem-pro/writana-1",
+      "why": "RuneS translates urait as 'wrote'"
+    },
+    {
+      "find": "sg-98",
+      "entry": "gem-pro/runo-1",
+      "why": "RuneS translates runa as 'the runes'"
+    }
+  ]
+}

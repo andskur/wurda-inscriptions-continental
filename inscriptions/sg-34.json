@@ -161,10 +161,10 @@
         {
           "entry": "gem-pro/writana-1",
           "kind": "compound",
-          "basis": "compound_guess",
-          "status": "proposed",
+          "basis": "reviewed",
+          "status": "accepted",
           "matched_form": "wraetruna",
-          "why": "embedded form 'wraet' matches goh ᚹᚱᚨᛖᛏ in Wiktionary",
+          "why": "wraet, listed by Wiktionary as Old High German, stands in wraetruna; RuneS translates 'carved the rune/runes'",
           "sources": [
             {
               "kind": "runesdb",
@@ -182,7 +182,9 @@
               "term": "ᚹᚱᚨᛖᛏ",
               "lang": "goh"
             }
-          ]
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
         }
       ],
       "unlinked_reason": null

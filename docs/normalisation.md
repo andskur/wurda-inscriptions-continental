@@ -23,9 +23,14 @@ Derived fields follow these rules:
   clean token normalisation.
 - Uppercase ASCII letters outside ornament markers: Latin letters. Lines with
   Latin letters set `runes: null` and `runes_reason: "contains_latin_letters"`.
-- Frisian and Anglo-Frisian readings (`EROFris`, `PreOFris`, `R`, or any line
-  with `æ`, `œ`, `ᴀ`, `ᴊ`, `c`, `y`, `v`, `q`, `x`): set `runes: null` and
-  `runes_reason: "frisian_or_non_elder_futhark_runes"`.
+- Finds with a Frisian number (`EROFris`, `PreOFris`) are written in the
+  Anglo-Frisian futhorc. RuneS writes a plain `a` for more than one rune, so
+  `config/futhorc.json` says for each find which rune it is, with the source. A
+  line stays without runes where no source tells it.
+- The three finds with an `R-NL` number have rune shapes or readings that are
+  disputed: `runes: null` and `runes_reason: "rune_shapes_disputed"`.
+- Any other line with `æ`, `œ`, `ᴀ`, `ᴊ`, `c`, `y`, `v`, `q` or `x`:
+  `runes: null` and `runes_reason: "frisian_or_non_elder_futhark_runes"`.
 - Lines with zero certain Elder Futhark runes: set `runes: null` and
   `runes_reason: "no_certain_runes"`.
 - Every non-null `Line.runes` string carries `runes_basis: "rendering_of_reading"`

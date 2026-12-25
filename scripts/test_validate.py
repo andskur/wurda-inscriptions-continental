@@ -19,7 +19,7 @@ class ValidateTests(unittest.TestCase):
 
     def test_expected_count_and_traps(self):
         files = sorted((ROOT / "inscriptions").glob("*.json"))
-        self.assertEqual(len(files), 151)
+        self.assertEqual(len(files), 155)
 
         sg122 = json.loads((ROOT / "inscriptions" / "sg-122.json").read_text(encoding="utf-8"))
         self.assertTrue(sg122["object"]["find_place"]["unknown_provenance"])

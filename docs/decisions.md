@@ -46,3 +46,20 @@ Eight of them rest on a form lookup alone, and the maintainer accepted them
 knowing this: `segun` (RuneS translates it as "blessing", the entry means "to
 see"), `domo` (two entries), `moto` (two entries), `dede`, `aun` and `midu`.
 Their reason says so.
+
+## Frisian finds in the futhorc
+
+- **Runes.** Finds with a Frisian number are rendered in the Anglo-Frisian futhorc
+  and no longer left in Latin letters. The rune behind a plain `a` comes from
+  Looijenga, *Runes around the North Sea and on the Continent* (1997, chapter 9),
+  Beers, *The corpus of Frisian runic inscriptions*, or the note in RuneS. Each
+  decision is in `config/futhorc.json` with its source. `k` and `c` are both ᚳ,
+  because RuneS says that the two letters are customs of two fields of study.
+- **Four more finds.** RuneS gives 19 finds a Frisian number or a number shared with
+  Old English. Four of them were outside the area or the time of the first import:
+  Folkestone (`EROFris-GB-5`), Southampton (`OE/EROFris-GB-75`), the *skanomodu*
+  solidus (`PreOE/PreOFris-GB-71`) and Bernsterburen (`EROFris-NL-14`, 775 to 825).
+  The two finds shared with Old English are only in this pack.
+- **Not a language label.** The finds are centuries older than the Old Frisian
+  manuscripts, so they are not used to call an Old Frisian dictionary word attested
+  in runes.

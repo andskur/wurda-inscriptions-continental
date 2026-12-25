@@ -8,6 +8,7 @@ import json
 import pathlib
 import re
 import subprocess
+from collections.abc import Collection, Mapping
 from typing import Any
 
 ELDER_FUTHARK_CHARS = set("fuþarkgwhnijïpzstbemlŋod")
@@ -52,8 +53,10 @@ def is_latin_upper(ch: str) -> bool:
     return "A" <= ch <= "Z"
 
 
-def _strip_markers_for_classification(line_text: str) -> tuple[bool, bool, int]:
-    """Return (has_latin, has_non_elder_futhark, certain_elder_count)."""
+def _strip_markers_for_classification(
+    line_text: str, letters: Collection[str] = ELDER_FUTHARK_MAP
+) -> tuple[bool, bool, int]:
+    """Return (has_latin, has_other_letters, certain_count) for the rune row `letters`."""
     has_latin = False
     has_non_ef = False
     certain_count = 0
@@ -86,9 +89,7 @@ def _strip_markers_for_classification(line_text: str) -> tuple[bool, bool, int]:
                         continue
                     if is_latin_upper(c):
                         has_latin = True
-                    elif c in NON_ELDER_RUNE_CHARS:
-                        has_non_ef = True
-                    elif c not in ELDER_FUTHARK_CHARS:
+                    elif c not in letters:
                         has_non_ef = True
             i = j + 1
             continue
@@ -116,9 +117,7 @@ def _strip_markers_for_classification(line_text: str) -> tuple[bool, bool, int]:
             continue
         if is_latin_upper(ch):
             has_latin = True
-        elif ch in NON_ELDER_RUNE_CHARS:
-            has_non_ef = True
-        elif ch in ELDER_FUTHARK_CHARS:
+        elif ch in letters:
             certain_count += 1
         elif ch.isalpha():
             has_non_ef = True
@@ -209,10 +208,14 @@ def clean_line(line_text: str) -> str:
     return s
 
 
-def _render_ef_letters(text: str, alphabet_cache: dict[str, str] | None = None) -> str:
+def _render_ef_letters(
+    text: str,
+    alphabet_cache: dict[str, str] | None = None,
+    letters: Mapping[str, str] = ELDER_FUTHARK_MAP,
+) -> str:
     if alphabet_cache is not None and text in alphabet_cache:
         return alphabet_cache[text]
-    out = "".join(ELDER_FUTHARK_MAP[ch] for ch in text)
+    out = "".join(letters[ch] for ch in text)
     if alphabet_cache is not None:
         alphabet_cache[text] = out
     return out
@@ -221,19 +224,24 @@ def _render_ef_letters(text: str, alphabet_cache: dict[str, str] | None = None) 
 def render_line_runes(
     line_text: str,
     alphabet_cache: dict[str, str] | None = None,
-    force_non_elder: bool = False,
+    letters: Mapping[str, str] = ELDER_FUTHARK_MAP,
 ) -> tuple[str | None, str | None, str | None]:
-    """Render a RuneS line into Elder Futhark runes via `wurda-alphabet` mapping.
+    """Render a RuneS line into runes, by default in the Elder Futhark.
+
+    `letters` maps the letters of the reading to runes. Finds with a Frisian number pass the
+    futhorc letters of `config/futhorc.json`.
 
     Returns (runes, runes_basis, runes_reason).
-    - Never renders Latin letters or Frisian/non-Elder-Futhark lines.
+    - Never renders Latin letters, or a line with a letter that is not in `letters`.
     - Never renders an uncertain rune as certain: uncertain runs stay wrapped in `(...)`.
     - Renders unread/lost rune spans as `…`.
     """
-    has_latin, has_non_ef, certain_count = _strip_markers_for_classification(line_text)
+    has_latin, has_non_ef, certain_count = _strip_markers_for_classification(line_text, letters)
     if has_latin:
         return None, None, "contains_latin_letters"
-    if force_non_elder or has_non_ef:
+    if not letters:
+        return None, None, "rune_shapes_disputed"
+    if has_non_ef:
         return None, None, "frisian_or_non_elder_futhark_runes"
     if certain_count == 0:
         return None, None, "no_certain_runes"
@@ -274,26 +282,26 @@ def render_line_runes(
                     k = 0
                     while k < len(seg):
                         c = seg[k]
-                        if c in ELDER_FUTHARK_CHARS:
+                        if c in letters:
                             buf += c
                             k += 1
                         elif c == "^":
                             k += 1
                         elif c.isdigit() or c in "-?":
                             if buf:
-                                rendered_inner.append(_render_ef_letters(buf, alphabet_cache))
+                                rendered_inner.append(_render_ef_letters(buf, alphabet_cache, letters))
                                 buf = ""
                             while k < len(seg) and (seg[k].isdigit() or seg[k] in "-?"):
                                 k += 1
                             rendered_inner.append("…")
                         else:
                             if buf:
-                                rendered_inner.append(_render_ef_letters(buf, alphabet_cache))
+                                rendered_inner.append(_render_ef_letters(buf, alphabet_cache, letters))
                                 buf = ""
                             rendered_inner.append(c)
                             k += 1
                     if buf:
-                        rendered_inner.append(_render_ef_letters(buf, alphabet_cache))
+                        rendered_inner.append(_render_ef_letters(buf, alphabet_cache, letters))
             inner_str = re.sub(r"\s+", " ", "".join(rendered_inner)).strip()
             if inner_str == "…":
                 out_parts.append("…")
@@ -313,17 +321,21 @@ def render_line_runes(
         if ch == "^":
             i += 1
             continue
-        if ch in ELDER_FUTHARK_CHARS:
+        if ch in letters:
             j = i
-            while j < n and (line_text[j] in ELDER_FUTHARK_CHARS or line_text[j] == "^"):
+            while j < n and (line_text[j] in letters or line_text[j] == "^"):
                 j += 1
             run = line_text[i:j].replace("^", "")
-            out_parts.append(_render_ef_letters(run, alphabet_cache))
+            out_parts.append(_render_ef_letters(run, alphabet_cache, letters))
             i = j
             continue
         if ch in ":,.":
             if out_parts and not out_parts[-1].endswith(" "):
                 out_parts.append(" ")
+            i += 1
+            continue
+        if ch == "]":  # the text before the first sign is lost
+            out_parts.append("…")
             i += 1
             continue
         # Any unexpected sign stays preserved.

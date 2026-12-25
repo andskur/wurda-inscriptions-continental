@@ -1,0 +1,176 @@
+{
+  "about": "How the readings of finds with a Frisian number are written in runes. RuneS writes some different runes with the same letter: a plain a can be ᚪ (ac), ᚫ (aesc) or ᚨ (the older a-rune). So a line with a plain a is written in runes only where a source tells which rune it is.",
+  "script": "anglo-frisian-futhorc",
+  "letters": {
+    "f": "ᚠ",
+    "u": "ᚢ",
+    "þ": "ᚦ",
+    "o": "ᚩ",
+    "r": "ᚱ",
+    "c": "ᚳ",
+    "k": "ᚳ",
+    "g": "ᚷ",
+    "w": "ᚹ",
+    "h": "ᚻ",
+    "n": "ᚾ",
+    "i": "ᛁ",
+    "j": "ᛡ",
+    "ï": "ᛇ",
+    "p": "ᛈ",
+    "s": "ᛋ",
+    "t": "ᛏ",
+    "b": "ᛒ",
+    "e": "ᛖ",
+    "m": "ᛗ",
+    "l": "ᛚ",
+    "ŋ": "ᛝ",
+    "d": "ᛞ",
+    "æ": "ᚫ",
+    "y": "ᚣ",
+    "ᴀ": "ᚪ",
+    "ᴊ": "ᛡ"
+  },
+  "letters_note": "k and c are the same rune: RuneS says so for OE/EROFris-GB-75 (catæ by the custom of Old English studies, katæ by that of Old Frisian studies).",
+  "finds": {
+    "OE/EROFris-GB-75": {
+      "letters": {
+        "a": "ᚪ"
+      },
+      "why": "The reading has both æ and a, so a is not ᚫ",
+      "source": "https://www.runesdb.de/en/find/669"
+    },
+    "PreOE/PreOFris-GB-71": {
+      "letters": {},
+      "why": "RuneS marks the a-rune as ᚪ; the data file writes the mark as a capital A",
+      "source": "https://www.runesdb.de/en/find/665",
+      "notation": {
+        "A": "ᴀ"
+      }
+    },
+    "EROFris-GB-5": {
+      "letters": {},
+      "why": "The only a-rune is æ",
+      "source": "https://www.runesdb.de/en/find/705"
+    },
+    "EROFris-NL-10": {
+      "letters": {
+        "a": "ᚪ"
+      },
+      "why": "Looijenga: the text shows the Anglo-Frisian ac and os runes, so the other a-rune is æ",
+      "source": "https://www.arild-hauge.com/PDF/Runes-around-north-sea-c9.pdf"
+    },
+    "EROFris-NL-14": {
+      "letters": {
+        "a": "ᚪ"
+      },
+      "why": "The reading has both æ and a, so a is not ᚫ",
+      "source": "https://www.runesdb.de/en/find/714"
+    },
+    "EROFris-NL-15": {
+      "letters": {},
+      "why": "Looijenga: the h has two bars",
+      "source": "https://www.arild-hauge.com/PDF/Runes-around-north-sea-c9.pdf"
+    },
+    "EROFris-NL-2": {
+      "letters": {
+        "a": "ᚨ"
+      },
+      "why": "Looijenga: no particular Anglo-Frisian rune forms in this inscription",
+      "source": "https://www.arild-hauge.com/PDF/Runes-around-north-sea-c9.pdf"
+    },
+    "EROFris-NL-23": {
+      "letters": {},
+      "why": "No letter with more than one rune",
+      "source": "https://www.runesdb.de/en/find/731"
+    },
+    "EROFris-NL-3": {
+      "letters": {
+        "a": "ᚪ"
+      },
+      "why": "Looijenga writes a here and æ for ᚫ elsewhere. Beers reads the first rune as æ, so it is given both ways",
+      "source": "https://www.arild-hauge.com/PDF/Runes-around-north-sea-c9.pdf",
+      "replace": {
+        "(a)(": "(a/æ)("
+      }
+    },
+    "EROFris-NL-4": {
+      "letters": {},
+      "why": "k is ᚳ, as in Wiktionary's ᚳᚩᛒᚢ",
+      "source": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/kambaz"
+    },
+    "EROFris-NL-7": {
+      "letters": {
+        "a": "ᚪ"
+      },
+      "why": "Beers: the inscription has the a-rune and the o-rune, and the one with the value æ",
+      "source": "https://www.arild-hauge.com/PDF/Beers-The-corpus-of-frisian-runic-inscriptions.pdf"
+    },
+    "EROFris-NL-8": {
+      "letters": {
+        "a": "ᚪ"
+      },
+      "why": "Beers: Frisian runes with both a-runes; Looijenga reads æpa",
+      "source": "https://www.arild-hauge.com/PDF/Beers-The-corpus-of-frisian-runic-inscriptions.pdf"
+    },
+    "PreOFris-B-1": {
+      "letters": {
+        "a": "ᚪ"
+      },
+      "why": "Looijenga: the last rune is ac",
+      "source": "https://www.arild-hauge.com/PDF/Runes-around-north-sea-c9.pdf"
+    },
+    "PreOFris-D-9": {
+      "letters": {
+        "a": "ᚪ"
+      },
+      "why": "Looijenga: the a is represented by the ac rune. The other reading of the last sign, V, is a Latin letter and is left out",
+      "source": "https://www.arild-hauge.com/PDF/Runes-around-north-sea-c9.pdf",
+      "replace": {
+        "(u/V)": "(u)"
+      }
+    },
+    "PreOFris/EROFris-NL-19": {
+      "letters": {},
+      "why": "No letter with more than one rune",
+      "source": "https://www.runesdb.de/en/find/720"
+    },
+    "PreOFris/EROFRis-NL-21": {
+      "letters": {
+        "a": "ᚪ"
+      },
+      "why": "Looijenga: ac and the star rune are visible",
+      "source": "https://www.arild-hauge.com/PDF/Runes-around-north-sea-c9.pdf"
+    },
+    "PreOFris-NL-17": {
+      "letters": {
+        "h": "ᚺ"
+      },
+      "why": "Looijenga: the h has one bar",
+      "source": "https://www.arild-hauge.com/PDF/Runes-around-north-sea-c9.pdf"
+    },
+    "PreOFris-NL-18": {
+      "letters": {},
+      "why": "No letter with more than one rune",
+      "source": "https://www.runesdb.de/en/find/719"
+    },
+    "PreOFris-NL-6": {
+      "letters": {},
+      "why": "Looijenga: h with two bars, both a are ac",
+      "source": "https://www.arild-hauge.com/PDF/Runes-around-north-sea-c9.pdf"
+    }
+  },
+  "without_runes": {
+    "R-NL-11": {
+      "why": "The shapes behind a and k are disputed (Looijenga; note in RuneS)",
+      "source": "https://www.arild-hauge.com/PDF/Runes-around-north-sea-c9.pdf"
+    },
+    "R-NL-13": {
+      "why": "One a-rune has a form of the younger Danish futhark, and p and s have unusual shapes (Looijenga)",
+      "source": "https://www.arild-hauge.com/PDF/Runes-around-north-sea-c9.pdf"
+    },
+    "R-NL-20": {
+      "why": "The reading itself is disputed: z and ŋ in RuneS, w and f in Looijenga",
+      "source": "https://www.arild-hauge.com/PDF/Runes-around-north-sea-c9.pdf"
+    }
+  }
+}

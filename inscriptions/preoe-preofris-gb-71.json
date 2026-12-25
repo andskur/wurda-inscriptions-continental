@@ -1,0 +1,142 @@
+{
+  "format_version": 2,
+  "id": "preoe-preofris-gb-71",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "PreOE/PreOFris-GB-71",
+  "source_id": "665",
+  "source_url": "https://www.runesdb.de/en/find/665",
+  "other_signa": [
+    "OFRC8"
+  ],
+  "region_label": "Old English or Frisian (PreOE/PreOFris)",
+  "title_en": "Unbekannter Fundort/Unknown Findspot, solidus",
+  "title_de": "Solidus von Unbekannter Fundort/Unknown Findspot",
+  "object": {
+    "type": "coin",
+    "object_type_en": "coin",
+    "object_type_de": "Münze",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "gold",
+    "material_en": "gold",
+    "material_de": "Gold",
+    "find_place": {
+      "place": null,
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": null,
+      "unknown_provenance": true
+    },
+    "current_location": "The British Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "575-610",
+    "period": "early_runic",
+    "year_from": 575,
+    "year_to": 610,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "skAnomodu",
+    "ornamental": false,
+    "certain_rune_count": 9,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "skAnomodu",
+            "cleaned": "skAnomodu",
+            "runes": "ᛋᚳᚪᚾᚩᛗᚩᛞᚢ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Skanomod",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "665",
+        "url": "https://www.runesdb.de/en/find/665",
+        "signum": "PreOE/PreOFris-GB-71"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Skanomod",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "665",
+        "url": "https://www.runesdb.de/en/find/665",
+        "signum": "PreOE/PreOFris-GB-71"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Runenreihe: Die Runenreihe ist das Pre-fuþorc. Die Sprache ist möglicherweise Voraltfriesisch oder Voraltenglisch. Übersetzung: -u ist wahrscheinlich eine Kasusendung.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "665",
+        "url": "https://www.runesdb.de/en/find/665",
+        "signum": "PreOE/PreOFris-GB-71"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Rune row: the rune row is Pre-fuþorc. The language may be Pre-Old Frisian or Pre-Old English. Translation: -u is most likely an oblique case ending.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "665",
+        "url": "https://www.runesdb.de/en/find/665",
+        "signum": "PreOE/PreOFris-GB-71"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "skAnomodu",
+      "span": {
+        "start": 0,
+        "end": 9
+      },
+      "normalised": "skᴀnomodu",
+      "links": [],
+      "unlinked_reason": "non_elder_futhark"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

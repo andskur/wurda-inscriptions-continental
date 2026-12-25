@@ -59,9 +59,9 @@
             "index": 0,
             "text": "](e)da",
             "cleaned": "](e)da",
-            "runes": null,
-            "runes_basis": null,
-            "runes_reason": "frisian_or_non_elder_futhark_runes",
+            "runes": "…(ᛖ)ᛞᚪ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
             "letter_ids": null,
             "direction": null,
             "damage": [

@@ -9,9 +9,9 @@ Source: RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanit
 
 ## Counts
 
-- Total imported finds: **151**
-- Total lines: 258 (174 rendered to Elder Futhark runes; 84 without runes)
-- Total tokens: 298
+- Total imported finds: **155**
+- Total lines: 262 (195 rendered to runes; 67 without runes)
+- Total tokens: 302
 
 ### By scholarly number family
 
@@ -19,7 +19,7 @@ Source: RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanit
 | --- | ---: |
 | `SG` | 110 |
 | `IK` | 13 |
-| `EROFris` | 8 |
+| `EROFris` | 10 |
 | `PreOFris` | 7 |
 | `KJ` | 6 |
 | `R` | 3 |
@@ -27,11 +27,13 @@ Source: RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanit
 | `D` | 1 |
 | `Krause` | 1 |
 | `NOR` | 1 |
+| `OE` | 1 |
+| `PreOE` | 1 |
 
 ## Certainty and unread finds
 
-- Finds with 0 certain runes (all 151): **20** (SG only: **15**)
-- Finds with 1 or 2 certain runes (all 151): **21** (SG only: **15**)
+- Finds with 0 certain runes (all 155): **20** (SG only: **15**)
+- Finds with 1 or 2 certain runes (all 155): **21** (SG only: **15**)
 
 ### Finds with 0 certain runes
 
@@ -62,9 +64,9 @@ SG-3, SG-5, SG-14, SG-22, SG-29, SG-30, SG-31, SG-32, SG-33, SG-39, SG-40, SG-45
 
 ## Provenance and translation anomalies preserved verbatim
 
-- Unknown / art-market provenance cleared to `unknown_provenance: true`: SG-121 (`sg-121`, RuneS #452), SG-122 (`sg-122`, RuneS #440)
+- Unknown / art-market provenance cleared to `unknown_provenance: true`: PreOE/PreOFris-GB-71 (`preoe-preofris-gb-71`, RuneS #665), SG-121 (`sg-121`, RuneS #452), SG-122 (`sg-122`, RuneS #440)
 - English translation fields containing German text: EROFris-NL-7 (`erofris-nl-7`): 'Ich, Umae...'
-- Non-ASCII characters preserved in transcriptions: `ˈ` (U+02C8): 55, `þ` (U+00FE): 34, `æ` (U+00E6): 7, `‖` (U+2016): 7, `ï` (U+00EF): 7, `ŋ` (U+014B): 5, `ᴊ` (U+1D0A): 3, `ᴀ` (U+1D00): 2, `œ` (U+0153): 1
+- Non-ASCII characters preserved in transcriptions: `ˈ` (U+02C8): 55, `þ` (U+00FE): 35, `æ` (U+00E6): 10, `‖` (U+2016): 7, `ï` (U+00EF): 7, `ŋ` (U+014B): 5, `ᴊ` (U+1D0A): 3, `ᴀ` (U+1D00): 2, `œ` (U+0153): 1
 
 ## Unclear or special notation kept verbatim
 
@@ -74,8 +76,8 @@ SG-3, SG-5, SG-14, SG-22, SG-29, SG-30, SG-31, SG-32, SG-33, SG-39, SG-40, SG-45
 - `(1Z)`, `(3O)`, `(3Z)` non-runic marks or ornaments; kept verbatim in `text` and omitted from rendered runes.
 - `(i/n)`, `(r/u)`, `(u/V)`, `(a/æ)` ambiguous alternatives; kept verbatim.
 - `(ue2?)`, `(h 1? ali)`, `(2? nhsig)` mixed uncertain/unreadable groups; kept verbatim.
-- Frisian/Anglo-Frisian transliteration signs (`æ`, `œ`, `ᴀ`, `ᴊ`, `c`) kept verbatim; no Elder Futhark runes rendered for those lines.
+- Frisian/Anglo-Frisian transliteration signs (`æ`, `œ`, `ᴀ`, `ᴊ`, `c`) kept verbatim. Finds with a Frisian number are rendered in the futhorc as `config/futhorc.json` says.
 
 ## Cross-check with `tools/south.tsv`
 
-Zero differences across all 151 records (ID, signum, title, material, dates, and transcription match).
+Zero differences across the 151 records of the first import (ID, signum, title, material, dates, and transcription match).

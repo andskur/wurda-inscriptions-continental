@@ -1,0 +1,147 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-9",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-9",
+  "source_id": "609",
+  "source_url": "https://www.runesdb.de/en/find/609",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Brandon, antler handle",
+  "title_de": "Geweihgriff von Brandon",
+  "object": {
+    "type": "tool/implement",
+    "object_type_en": "tool/implement",
+    "object_type_de": "Werkzeug/Gerät",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "antler",
+    "material_en": "antler",
+    "material_de": "Geweih",
+    "find_place": {
+      "place": "Brandon",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 52.4474,
+        "lon": 0.6241
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "675-825",
+    "period": "anglo_saxon",
+    "year_from": 675,
+    "year_to": 825,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "wohswildumd(e)[.](ra^n)",
+    "ornamental": false,
+    "certain_rune_count": 11,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "wohswildumd(e)[.](ra^n)",
+            "cleaned": "wohswildumd(e)[.](ra^n)",
+            "runes": "ᚹᚩᚻᛋᚹᛁᛚᛞᚢᛗᛞ(ᛖ)…(ᚱᚪᚾ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 11,
+                "end": 14
+              },
+              {
+                "kind": "lacuna",
+                "start": 14,
+                "end": 17
+              },
+              {
+                "kind": "uncertain",
+                "start": 17,
+                "end": 23
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "[I] grew on a wild beast",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "609",
+        "url": "https://www.runesdb.de/en/find/609",
+        "signum": "OE-GB-9"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Übersetzung: Parsons 1991, 9‒10; Page 2014, 260‒3.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "609",
+        "url": "https://www.runesdb.de/en/find/609",
+        "signum": "OE-GB-9"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Translation: Parsons 1991, 9‒10; Page 2014, 260‒3.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "609",
+        "url": "https://www.runesdb.de/en/find/609",
+        "signum": "OE-GB-9"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "wohswildumd(e)[.](ra^n)",
+      "span": {
+        "start": 0,
+        "end": 23
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

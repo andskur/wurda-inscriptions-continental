@@ -41,6 +41,11 @@ as review proposals.
 Every accepted link cites both the RunesDB.de record and the Wiktionary page
 (with dump date and lexicon release).
 
+The Old English finds in `old-english/` are compared with the "Runic spelling
+of" pages of English Wiktionary (dump `2026-10-01`, CC BY-SA 4.0). The pages are
+listed in `old-english/config/wiktionary-rune-spellings.tsv`, each with the
+entry of the Wurda Old English lexicon that it belongs to.
+
 ## Separation from Rundata
 
 Scandinavian inscriptions live in `andskur/wurda-inscriptions` under ODbL 1.0

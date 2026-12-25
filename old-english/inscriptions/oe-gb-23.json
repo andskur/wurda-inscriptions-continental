@@ -1,0 +1,119 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-23",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-23",
+  "source_id": "623",
+  "source_url": "https://www.runesdb.de/en/find/623",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Derby, bone plate",
+  "title_de": "Knochenplatte von Derby",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "bone",
+    "material_en": "bone",
+    "material_de": "Knochen",
+    "find_place": {
+      "place": "Derby",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 52.92008,
+        "lon": -1.478462
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "The British Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "700-900",
+    "period": "anglo_saxon",
+    "year_from": 700,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "godgecaþaræhad^daþiþiswrat",
+    "ornamental": false,
+    "certain_rune_count": 25,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "godgecaþaræhad^daþiþiswrat",
+            "cleaned": "godgecaþaræhad^daþiþiswrat",
+            "runes": "ᚷᚩᛞᚷᛖᚳᚪᚦᚪᚱᚫᚻᚪᛞᛞᚪᚦᛁᚦᛁᛋᚹᚱᚪᛏ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "may God save the Hadda who wrote this",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "623",
+        "url": "https://www.runesdb.de/en/find/623",
+        "signum": "OE-GB-23"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Find year: Bruggink (1987:49): unknown. Flowers (1999:15): ''(1884)'' Find spot: Page (1973:167) knows of no evidence for the find spot. Bruggink (1987:49): Derbyshire? Mitchell (1994:De1): unknown first appeared in the collection of a Derby collector. Flowers (1996:14): unknown. Translation: Bammesberger (1991:133).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "623",
+        "url": "https://www.runesdb.de/en/find/623",
+        "signum": "OE-GB-23"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "godgecaþaræhad^daþiþiswrat",
+      "span": {
+        "start": 0,
+        "end": 30
+      },
+      "normalised": "godgecaþaræhaddaþiþiswrat",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

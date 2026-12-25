@@ -51,3 +51,24 @@ errors and `stripped_proposed` equal to the corpus proposal count.
 6. Attach `ATTRIBUTION.md`, `LICENSE`, `LICENSE-MPL-2.0`, `import-report.md`,
    `links-report.md`, `manifest.json`, `manifest.json.minisig`, `report.json`,
    `report.md`, `SHA256SUMS`, the `.wpk`, and the `.wpk.minisig`.
+
+## The Old English pack
+
+The finds in `old-english/` are built, checked and signed in the same way, into
+a pack of their own:
+
+```sh
+wurda build inscriptions \
+  --corpus /path/to/wurda-inscriptions-continental/old-english \
+  --schema /path/to/wurda-inscriptions-continental/schemas/inscription.schema.json \
+  --lexicon /path/to/wurda-lexicon-ang-YYYY.MM.DD-1.wpk \
+  --out dist-oe-a \
+  --data-version YYYY.MM.DD-1
+```
+
+- `old-english/reports/import.md` shows 93 finds.
+- `old-english/docs/review-2026-12-25.md` lists the proposals. They stay
+  `status: "proposed"` until the maintainer has reviewed them.
+- Tags are shared by both packs, so use a data version that no release has yet.
+- The build needs a `wurda` that reads `script` and `orthography` from
+  `config/source.json`, and a released Old English lexicon pack.

@@ -1,0 +1,140 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-93",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-93",
+  "source_id": "687",
+  "source_url": "https://www.runesdb.de/en/find/687",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Whithorn, stone 1",
+  "title_de": "Stein 1 von Whithorn",
+  "object": {
+    "type": "stone",
+    "object_type_en": "stone",
+    "object_type_de": "Stein",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "sandstone",
+    "material_en": "sandstone",
+    "material_de": "Sandstein",
+    "find_place": {
+      "place": "Whithorn",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 54.734995,
+        "lon": -4.414862
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Whithorn Priory and Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "975-1100",
+    "period": "anglo_saxon",
+    "year_from": 975,
+    "year_to": 1100,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "[...](f)erþ(s)[",
+    "ornamental": false,
+    "certain_rune_count": 3,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[...](f)erþ(s)[",
+            "cleaned": "[...](f)erþ(s)[",
+            "runes": "…(ᚠ)ᛖᚱᚦ(ᛋ)…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 5
+              },
+              {
+                "kind": "uncertain",
+                "start": 5,
+                "end": 8
+              },
+              {
+                "kind": "uncertain",
+                "start": 12,
+                "end": 15
+              },
+              {
+                "kind": "lacuna",
+                "start": 15,
+                "end": 16
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Übersetzung: Möglicherweise zweites Element eines PN.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "687",
+        "url": "https://www.runesdb.de/en/find/687",
+        "signum": "OE-GB-93"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Translation: probably second element of a PN.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "687",
+        "url": "https://www.runesdb.de/en/find/687",
+        "signum": "OE-GB-93"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "[...](f)erþ(s)[",
+      "span": {
+        "start": 0,
+        "end": 16
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

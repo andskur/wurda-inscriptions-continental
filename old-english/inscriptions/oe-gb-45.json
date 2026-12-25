@@ -1,0 +1,252 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-45",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-45",
+  "source_id": "644",
+  "source_url": "https://www.runesdb.de/en/find/644",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Lindisfarne, stone 5",
+  "title_de": "Stein 5 von Lindisfarne",
+  "object": {
+    "type": "stone",
+    "object_type_en": "stone",
+    "object_type_de": "Stein",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "sandstone",
+    "material_en": "sandstone",
+    "material_de": "Sandstein",
+    "find_place": {
+      "place": "Lindisfarne",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 55.681031,
+        "lon": -1.800828
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "700-800",
+    "period": "anglo_saxon",
+    "year_from": 700,
+    "year_to": 800,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "[.]a(d)|wini|]AÐ|WINI",
+    "ornamental": false,
+    "certain_rune_count": 5,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[.]a(d)",
+            "cleaned": "[.]a(d)",
+            "runes": "…ᚪ(ᛞ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "kind": "uncertain",
+                "start": 4,
+                "end": 7
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "wini",
+            "cleaned": "wini",
+            "runes": "ᚹᛁᚾᛁ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 2,
+            "text": "]AÐ",
+            "cleaned": "]AÐ",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "contains_latin_letters",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 1
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "text": "WINI",
+            "cleaned": "WINI",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "contains_latin_letters",
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "-wine",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "644",
+        "url": "https://www.runesdb.de/en/find/644",
+        "signum": "OE-GB-45"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "-wine",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "644",
+        "url": "https://www.runesdb.de/en/find/644",
+        "signum": "OE-GB-45"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Transliteration: Neue Lesung d statt m bei Autopsie März 2024. Übersetzung: Personalname, der auf -wine endet [Page 1973:143; Flowers 1999:27; see also Waxenberger 2003:952].",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "644",
+        "url": "https://www.runesdb.de/en/find/644",
+        "signum": "OE-GB-45"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration: new reading d instead of m at autopsy March 2024. Translation: Personal name ending in -wine [Page 1973:143; Flowers 1999:27; see also Waxenberger 2003:952].",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "644",
+        "url": "https://www.runesdb.de/en/find/644",
+        "signum": "OE-GB-45"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "[.]a(d)",
+      "span": {
+        "start": 0,
+        "end": 7
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "wini",
+      "span": {
+        "start": 8,
+        "end": 12
+      },
+      "normalised": "wini",
+      "links": [
+        {
+          "entry": "ang/wini-1",
+          "kind": "direct",
+          "basis": "reader",
+          "status": "proposed",
+          "matched_form": "wini",
+          "why": "wurda read finds wini, and RuneS translates with \"wine\"; no page lists these runes",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "644",
+              "signum": "OE-GB-45",
+              "url": "https://www.runesdb.de/en/find/644"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda read",
+              "version": "0.7.0"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "]AÐ",
+      "span": {
+        "start": 13,
+        "end": 17
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "WINI",
+      "span": {
+        "start": 18,
+        "end": 22
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

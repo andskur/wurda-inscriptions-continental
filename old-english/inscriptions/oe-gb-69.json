@@ -1,0 +1,3098 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-69",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-69",
+  "source_id": "663",
+  "source_url": "https://www.runesdb.de/en/find/663",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Ruthwell, cross",
+  "title_de": "Kreuz von Ruthwell",
+  "object": {
+    "type": "stone",
+    "object_type_en": "stone",
+    "object_type_de": "Stein",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "sandstone",
+    "material_en": "sandstone",
+    "material_de": "Sandstein",
+    "find_place": {
+      "place": "Ruthwell",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 54.993135,
+        "lon": -3.408927
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "700-800",
+    "period": "anglo_saxon",
+    "year_from": 700,
+    "year_to": 800,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "[…]uœþo[‖[…]dægisgæ(f)[.]|m[.]r[.]am[..]erdominnæ‖[…]gere|dæ|hi|næ|Go|da|lm|eʜtti|g:þ|ah|ew|al|de|on|Ga|lG|ug|ist|iGa|(mod)|igf|[…]|[…]men[…]‖[…]|(icr|iicn)|æᴋy|niŋ|che^a|fun|æsh|(l)af|ard|(h)æl|da(ic)|(n)ido|rstæ|[..]sm|æræ[.]|uuŋ|ᴋet|(m)en|baæt|(G)ad[…]c|[…]|(m)iþb|(l)odæ|(b)ist|(e)mi|[.](b)i|[…]‖[.]kris[.](wæ)son|ro|di|hw|eþ|ræ|þe|rf|us(æ)|fe^ar|ran|kwo|mu(æ)|þþil|ætil|anu|mic|þæta|lbi[.]|s(a)[.]|icw[.]|sm(i)[.]|s(o)[.]|Gu[.]|gi(d)|rœ[..]|dh[.]|a(G)[.]‖[.]i|þs|[.]re|[.]u|mg|iw|un|dad|ale|gdu|nhiæ|(h)inæ|limw|œrig|nægi|sto|ddu|[.](hi)m|[...]|[...]|[.]æs|[...]f|[...](m)|[...]e^a|[.](du)|[.][.]i|[.](þ)e|[...]",
+    "ornamental": false,
+    "certain_rune_count": 262,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[…]uœþo[",
+            "cleaned": "[…]uœþo[",
+            "runes": "…ᚢᛟᚦᚩ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 5
+              },
+              {
+                "kind": "lacuna",
+                "start": 11,
+                "end": 12
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[…]dægisgæ(f)[.]",
+            "cleaned": "[…]dægisgæ(f)[.]",
+            "runes": "…ᛞᚫᚷᛁᛋᚷᚫ(ᚠ)…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 5
+              },
+              {
+                "kind": "uncertain",
+                "start": 14,
+                "end": 17
+              },
+              {
+                "kind": "lacuna",
+                "start": 17,
+                "end": 20
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "m[.]r[.]am[..]erdominnæ",
+            "cleaned": "m[.]r[.]am[..]erdominnæ",
+            "runes": "ᛗ…ᚱ…ᚪᛗ…ᛖᚱᛞᚩᛗᛁᚾᚾᚫ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 1,
+                "end": 4
+              },
+              {
+                "kind": "lacuna",
+                "start": 5,
+                "end": 8
+              },
+              {
+                "kind": "lacuna",
+                "start": 10,
+                "end": 14
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[…]gere",
+            "cleaned": "[…]gere",
+            "runes": "…ᚷᛖᚱᛖ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "dæ",
+            "cleaned": "dæ",
+            "runes": "ᛞᚫ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 2,
+            "text": "hi",
+            "cleaned": "hi",
+            "runes": "ᚻᛁ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 3,
+            "text": "næ",
+            "cleaned": "næ",
+            "runes": "ᚾᚫ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 4,
+            "text": "Go",
+            "cleaned": "Go",
+            "runes": "ᚸᚩ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 5,
+            "text": "da",
+            "cleaned": "da",
+            "runes": "ᛞᚪ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 6,
+            "text": "lm",
+            "cleaned": "lm",
+            "runes": "ᛚᛗ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 7,
+            "text": "eʜtti",
+            "cleaned": "eʜtti",
+            "runes": "ᛖᛇᛏᛏᛁ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 8,
+            "text": "g:þ",
+            "cleaned": "g þ",
+            "runes": "ᚷ ᚦ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 9,
+            "text": "ah",
+            "cleaned": "ah",
+            "runes": "ᚪᚻ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 10,
+            "text": "ew",
+            "cleaned": "ew",
+            "runes": "ᛖᚹ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 11,
+            "text": "al",
+            "cleaned": "al",
+            "runes": "ᚪᛚ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 12,
+            "text": "de",
+            "cleaned": "de",
+            "runes": "ᛞᛖ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 13,
+            "text": "on",
+            "cleaned": "on",
+            "runes": "ᚩᚾ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 14,
+            "text": "Ga",
+            "cleaned": "Ga",
+            "runes": "ᚸᚪ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 15,
+            "text": "lG",
+            "cleaned": "lG",
+            "runes": "ᛚᚸ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 16,
+            "text": "ug",
+            "cleaned": "ug",
+            "runes": "ᚢᚷ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 17,
+            "text": "ist",
+            "cleaned": "ist",
+            "runes": "ᛁᛋᛏ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 18,
+            "text": "iGa",
+            "cleaned": "iGa",
+            "runes": "ᛁᚸᚪ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 19,
+            "text": "(mod)",
+            "cleaned": "(mod)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "index": 20,
+            "text": "igf",
+            "cleaned": "igf",
+            "runes": "ᛁᚷᚠ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 21,
+            "text": "[…]",
+            "cleaned": "[…]",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "index": 22,
+            "text": "[…]men[…]",
+            "cleaned": "[…]men[…]",
+            "runes": "…ᛗᛖᚾ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 5
+              },
+              {
+                "kind": "lacuna",
+                "start": 8,
+                "end": 13
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[…]",
+            "cleaned": "[…]",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "(icr",
+            "cleaned": "(icr",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 4
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "iicn)",
+            "cleaned": "iicn)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "text": "æᴋy",
+            "cleaned": "æᴋy",
+            "runes": "ᚫᛤᚣ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 4,
+            "text": "niŋ",
+            "cleaned": "niŋ",
+            "runes": "ᚾᛁᛝ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 5,
+            "text": "che^a",
+            "cleaned": "che^a",
+            "runes": "ᚳᚻᛠ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 6,
+            "text": "fun",
+            "cleaned": "fun",
+            "runes": "ᚠᚢᚾ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 7,
+            "text": "æsh",
+            "cleaned": "æsh",
+            "runes": "ᚫᛋᚻ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 8,
+            "text": "(l)af",
+            "cleaned": "(l)af",
+            "runes": "(ᛚ)ᚪᚠ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 3
+              }
+            ]
+          },
+          {
+            "index": 9,
+            "text": "ard",
+            "cleaned": "ard",
+            "runes": "ᚪᚱᛞ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 10,
+            "text": "(h)æl",
+            "cleaned": "(h)æl",
+            "runes": "(ᚻ)ᚫᛚ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 3
+              }
+            ]
+          },
+          {
+            "index": 11,
+            "text": "da(ic)",
+            "cleaned": "da(ic)",
+            "runes": "ᛞᚪ(ᛁᚳ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 2,
+                "end": 6
+              }
+            ]
+          },
+          {
+            "index": 12,
+            "text": "(n)ido",
+            "cleaned": "(n)ido",
+            "runes": "(ᚾ)ᛁᛞᚩ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 3
+              }
+            ]
+          },
+          {
+            "index": 13,
+            "text": "rstæ",
+            "cleaned": "rstæ",
+            "runes": "ᚱᛋᛏᚫ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 14,
+            "text": "[..]sm",
+            "cleaned": "[..]sm",
+            "runes": "…ᛋᛗ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 4
+              }
+            ]
+          },
+          {
+            "index": 15,
+            "text": "æræ[.]",
+            "cleaned": "æræ[.]",
+            "runes": "ᚫᚱᚫ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 5,
+                "end": 8
+              }
+            ]
+          },
+          {
+            "index": 16,
+            "text": "uuŋ",
+            "cleaned": "uuŋ",
+            "runes": "ᚢᚢᛝ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 17,
+            "text": "ᴋet",
+            "cleaned": "ᴋet",
+            "runes": "ᛤᛖᛏ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 18,
+            "text": "(m)en",
+            "cleaned": "(m)en",
+            "runes": "(ᛗ)ᛖᚾ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 3
+              }
+            ]
+          },
+          {
+            "index": 19,
+            "text": "baæt",
+            "cleaned": "baæt",
+            "runes": "ᛒᚪᚫᛏ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 20,
+            "text": "(G)ad[…]c",
+            "cleaned": "(G)ad[…]c",
+            "runes": "(ᚸ)ᚪᛞ…ᚳ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "kind": "lacuna",
+                "start": 5,
+                "end": 10
+              }
+            ]
+          },
+          {
+            "index": 21,
+            "text": "[…]",
+            "cleaned": "[…]",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "index": 22,
+            "text": "(m)iþb",
+            "cleaned": "(m)iþb",
+            "runes": "(ᛗ)ᛁᚦᛒ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 3
+              }
+            ]
+          },
+          {
+            "index": 23,
+            "text": "(l)odæ",
+            "cleaned": "(l)odæ",
+            "runes": "(ᛚ)ᚩᛞᚫ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 3
+              }
+            ]
+          },
+          {
+            "index": 24,
+            "text": "(b)ist",
+            "cleaned": "(b)ist",
+            "runes": "(ᛒ)ᛁᛋᛏ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 3
+              }
+            ]
+          },
+          {
+            "index": 25,
+            "text": "(e)mi",
+            "cleaned": "(e)mi",
+            "runes": "(ᛖ)ᛗᛁ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 3
+              }
+            ]
+          },
+          {
+            "index": 26,
+            "text": "[.](b)i",
+            "cleaned": "[.](b)i",
+            "runes": "…(ᛒ)ᛁ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "kind": "uncertain",
+                "start": 3,
+                "end": 6
+              }
+            ]
+          },
+          {
+            "index": 27,
+            "text": "[…]",
+            "cleaned": "[…]",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[.]kris[.](wæ)son",
+            "cleaned": "[.]kris[.](wæ)son",
+            "runes": "…ᛣᚱᛁᛋ…(ᚹᚫ)ᛋᚩᚾ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "kind": "lacuna",
+                "start": 7,
+                "end": 10
+              },
+              {
+                "kind": "uncertain",
+                "start": 10,
+                "end": 15
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "ro",
+            "cleaned": "ro",
+            "runes": "ᚱᚩ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 2,
+            "text": "di",
+            "cleaned": "di",
+            "runes": "ᛞᛁ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 3,
+            "text": "hw",
+            "cleaned": "hw",
+            "runes": "ᚻᚹ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 4,
+            "text": "eþ",
+            "cleaned": "eþ",
+            "runes": "ᛖᚦ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 5,
+            "text": "ræ",
+            "cleaned": "ræ",
+            "runes": "ᚱᚫ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 6,
+            "text": "þe",
+            "cleaned": "þe",
+            "runes": "ᚦᛖ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 7,
+            "text": "rf",
+            "cleaned": "rf",
+            "runes": "ᚱᚠ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 8,
+            "text": "us(æ)",
+            "cleaned": "us(æ)",
+            "runes": "ᚢᛋ(ᚫ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 2,
+                "end": 6
+              }
+            ]
+          },
+          {
+            "index": 9,
+            "text": "fe^ar",
+            "cleaned": "fe^ar",
+            "runes": "ᚠᛠᚱ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 10,
+            "text": "ran",
+            "cleaned": "ran",
+            "runes": "ᚱᚪᚾ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 11,
+            "text": "kwo",
+            "cleaned": "kwo",
+            "runes": "ᛣᚹᚩ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 12,
+            "text": "mu(æ)",
+            "cleaned": "mu(æ)",
+            "runes": "ᛗᚢ(ᚫ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 2,
+                "end": 6
+              }
+            ]
+          },
+          {
+            "index": 13,
+            "text": "þþil",
+            "cleaned": "þþil",
+            "runes": "ᚦᚦᛁᛚ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 14,
+            "text": "ætil",
+            "cleaned": "ætil",
+            "runes": "ᚫᛏᛁᛚ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 15,
+            "text": "anu",
+            "cleaned": "anu",
+            "runes": "ᚪᚾᚢ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 16,
+            "text": "mic",
+            "cleaned": "mic",
+            "runes": "ᛗᛁᚳ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 17,
+            "text": "þæta",
+            "cleaned": "þæta",
+            "runes": "ᚦᚫᛏᚪ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 18,
+            "text": "lbi[.]",
+            "cleaned": "lbi[.]",
+            "runes": "ᛚᛒᛁ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 3,
+                "end": 6
+              }
+            ]
+          },
+          {
+            "index": 19,
+            "text": "s(a)[.]",
+            "cleaned": "s(a)[.]",
+            "runes": "ᛋ(ᚪ)…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 1,
+                "end": 4
+              },
+              {
+                "kind": "lacuna",
+                "start": 4,
+                "end": 7
+              }
+            ]
+          },
+          {
+            "index": 20,
+            "text": "icw[.]",
+            "cleaned": "icw[.]",
+            "runes": "ᛁᚳᚹ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 3,
+                "end": 6
+              }
+            ]
+          },
+          {
+            "index": 21,
+            "text": "sm(i)[.]",
+            "cleaned": "sm(i)[.]",
+            "runes": "ᛋᛗ(ᛁ)…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 2,
+                "end": 5
+              },
+              {
+                "kind": "lacuna",
+                "start": 5,
+                "end": 8
+              }
+            ]
+          },
+          {
+            "index": 22,
+            "text": "s(o)[.]",
+            "cleaned": "s(o)[.]",
+            "runes": "ᛋ(ᚩ)…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 1,
+                "end": 4
+              },
+              {
+                "kind": "lacuna",
+                "start": 4,
+                "end": 7
+              }
+            ]
+          },
+          {
+            "index": 23,
+            "text": "Gu[.]",
+            "cleaned": "Gu[.]",
+            "runes": "ᚸᚢ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 2,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "index": 24,
+            "text": "gi(d)",
+            "cleaned": "gi(d)",
+            "runes": "ᚷᛁ(ᛞ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 2,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "index": 25,
+            "text": "rœ[..]",
+            "cleaned": "rœ[..]",
+            "runes": "ᚱᛟ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 3,
+                "end": 7
+              }
+            ]
+          },
+          {
+            "index": 26,
+            "text": "dh[.]",
+            "cleaned": "dh[.]",
+            "runes": "ᛞᚻ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 2,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "index": 27,
+            "text": "a(G)[.]",
+            "cleaned": "a(G)[.]",
+            "runes": "ᚪ(ᚸ)…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 1,
+                "end": 4
+              },
+              {
+                "kind": "lacuna",
+                "start": 4,
+                "end": 7
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[.]i",
+            "cleaned": "[.]i",
+            "runes": "…ᛁ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 3
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "þs",
+            "cleaned": "þs",
+            "runes": "ᚦᛋ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 2,
+            "text": "[.]re",
+            "cleaned": "[.]re",
+            "runes": "…ᚱᛖ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 3
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "text": "[.]u",
+            "cleaned": "[.]u",
+            "runes": "…ᚢ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 3
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "text": "mg",
+            "cleaned": "mg",
+            "runes": "ᛗᚷ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 5,
+            "text": "iw",
+            "cleaned": "iw",
+            "runes": "ᛁᚹ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 6,
+            "text": "un",
+            "cleaned": "un",
+            "runes": "ᚢᚾ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 7,
+            "text": "dad",
+            "cleaned": "dad",
+            "runes": "ᛞᚪᛞ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 8,
+            "text": "ale",
+            "cleaned": "ale",
+            "runes": "ᚪᛚᛖ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 9,
+            "text": "gdu",
+            "cleaned": "gdu",
+            "runes": "ᚷᛞᚢ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 10,
+            "text": "nhiæ",
+            "cleaned": "nhiæ",
+            "runes": "ᚾᚻᛁᚫ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 11,
+            "text": "(h)inæ",
+            "cleaned": "(h)inæ",
+            "runes": "(ᚻ)ᛁᚾᚫ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 3
+              }
+            ]
+          },
+          {
+            "index": 12,
+            "text": "limw",
+            "cleaned": "limw",
+            "runes": "ᛚᛁᛗᚹ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 13,
+            "text": "œrig",
+            "cleaned": "œrig",
+            "runes": "ᛟᚱᛁᚷ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 14,
+            "text": "nægi",
+            "cleaned": "nægi",
+            "runes": "ᚾᚫᚷᛁ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 15,
+            "text": "sto",
+            "cleaned": "sto",
+            "runes": "ᛋᛏᚩ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 16,
+            "text": "ddu",
+            "cleaned": "ddu",
+            "runes": "ᛞᛞᚢ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 17,
+            "text": "[.](hi)m",
+            "cleaned": "[.](hi)m",
+            "runes": "…(ᚻᛁ)ᛗ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "kind": "uncertain",
+                "start": 3,
+                "end": 7
+              }
+            ]
+          },
+          {
+            "index": 18,
+            "text": "[...]",
+            "cleaned": "[...]",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "index": 19,
+            "text": "[...]",
+            "cleaned": "[...]",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "index": 20,
+            "text": "[.]æs",
+            "cleaned": "[.]æs",
+            "runes": "…ᚫᛋ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 3
+              }
+            ]
+          },
+          {
+            "index": 21,
+            "text": "[...]f",
+            "cleaned": "[...]f",
+            "runes": "…ᚠ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "index": 22,
+            "text": "[...](m)",
+            "cleaned": "[...](m)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 5
+              },
+              {
+                "kind": "uncertain",
+                "start": 5,
+                "end": 8
+              }
+            ]
+          },
+          {
+            "index": 23,
+            "text": "[...]e^a",
+            "cleaned": "[...]e^a",
+            "runes": "…ᛠ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "index": 24,
+            "text": "[.](du)",
+            "cleaned": "[.](du)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "kind": "uncertain",
+                "start": 3,
+                "end": 7
+              }
+            ]
+          },
+          {
+            "index": 25,
+            "text": "[.][.]i",
+            "cleaned": "[.][.]i",
+            "runes": "…ᛁ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "kind": "lacuna",
+                "start": 3,
+                "end": 6
+              }
+            ]
+          },
+          {
+            "index": 26,
+            "text": "[.](þ)e",
+            "cleaned": "[.](þ)e",
+            "runes": "…(ᚦ)ᛖ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "kind": "uncertain",
+                "start": 3,
+                "end": 7
+              }
+            ]
+          },
+          {
+            "index": 27,
+            "text": "[...]",
+            "cleaned": "[...]",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "...creation... '...He disrobed himself Almighty God as he was about to mount the gallows courageous [before] […] men.' 'I […] a mighty king, the Lord of Heaven. I dared not bend down. Men mocked the two of us both together. I [was] stained with blood (…)'. '[.] Christ was on the cross. Yet there came from afar noble ones hastily together. I beheld it all. I was bitterly distressed with sorrows, bowed down… '. 'Wounded with arrows. They laid him down, the one weary of limb. They stood at the body's head. There they beheld…'.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "663",
+        "url": "https://www.runesdb.de/en/find/663",
+        "signum": "OE-GB-69"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Datierung: Nach Page [2006a:93] wurden die Runen ca. 750 geritzt. Transliteration: Die Transliteration folgt Majewski (2022: 173-190).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "663",
+        "url": "https://www.runesdb.de/en/find/663",
+        "signum": "OE-GB-69"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Date: According to Page the runes were cut in ca. 750 [Page 2006a:93]. Transliteration: The transliteration follows Majewski (2022: 173-190). Object type: Due to the two different kinds of sandstone used and the present distribution of the runes, there has been considerable debate about the object type of the RC: \"Was the RC an obelisk? Or has it always been a cross?\" (Majewski 2022.: 25). In earlier descriptions, before the pieces were put together again to the cross as it stands today, it was variously described as \"column, \"pillar\" or \"obeslisk\" (cf. Majewski 2022.:26 with references).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "663",
+        "url": "https://www.runesdb.de/en/find/663",
+        "signum": "OE-GB-69"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "[…]uœþo[",
+      "span": {
+        "start": 0,
+        "end": 12
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 1,
+      "section": "B",
+      "raw": "[…]dægisgæ(f)[.]",
+      "span": {
+        "start": 15,
+        "end": 35
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 2,
+      "section": "B",
+      "raw": "m[.]r[.]am[..]erdominnæ",
+      "span": {
+        "start": 36,
+        "end": 60
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 3,
+      "section": "C",
+      "raw": "[…]gere",
+      "span": {
+        "start": 63,
+        "end": 72
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 4,
+      "section": "C",
+      "raw": "dæ",
+      "span": {
+        "start": 73,
+        "end": 76
+      },
+      "normalised": "dæ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 5,
+      "section": "C",
+      "raw": "hi",
+      "span": {
+        "start": 77,
+        "end": 79
+      },
+      "normalised": "hi",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 6,
+      "section": "C",
+      "raw": "næ",
+      "span": {
+        "start": 80,
+        "end": 83
+      },
+      "normalised": "næ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 7,
+      "section": "C",
+      "raw": "Go",
+      "span": {
+        "start": 84,
+        "end": 86
+      },
+      "normalised": "ḡo",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 8,
+      "section": "C",
+      "raw": "da",
+      "span": {
+        "start": 87,
+        "end": 89
+      },
+      "normalised": "da",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 9,
+      "section": "C",
+      "raw": "lm",
+      "span": {
+        "start": 90,
+        "end": 92
+      },
+      "normalised": "lm",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 10,
+      "section": "C",
+      "raw": "eʜtti",
+      "span": {
+        "start": 93,
+        "end": 99
+      },
+      "normalised": "eïtti",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 11,
+      "section": "C",
+      "raw": "g",
+      "span": {
+        "start": 100,
+        "end": 101
+      },
+      "normalised": "g",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 12,
+      "section": "C",
+      "raw": "þ",
+      "span": {
+        "start": 102,
+        "end": 104
+      },
+      "normalised": "þ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 13,
+      "section": "C",
+      "raw": "ah",
+      "span": {
+        "start": 105,
+        "end": 107
+      },
+      "normalised": "ah",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 14,
+      "section": "C",
+      "raw": "ew",
+      "span": {
+        "start": 108,
+        "end": 110
+      },
+      "normalised": "ew",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 15,
+      "section": "C",
+      "raw": "al",
+      "span": {
+        "start": 111,
+        "end": 113
+      },
+      "normalised": "al",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 16,
+      "section": "C",
+      "raw": "de",
+      "span": {
+        "start": 114,
+        "end": 116
+      },
+      "normalised": "de",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 17,
+      "section": "C",
+      "raw": "on",
+      "span": {
+        "start": 117,
+        "end": 119
+      },
+      "normalised": "on",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 18,
+      "section": "C",
+      "raw": "Ga",
+      "span": {
+        "start": 120,
+        "end": 122
+      },
+      "normalised": "ḡa",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 19,
+      "section": "C",
+      "raw": "lG",
+      "span": {
+        "start": 123,
+        "end": 125
+      },
+      "normalised": "lḡ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 20,
+      "section": "C",
+      "raw": "ug",
+      "span": {
+        "start": 126,
+        "end": 128
+      },
+      "normalised": "ug",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 21,
+      "section": "C",
+      "raw": "ist",
+      "span": {
+        "start": 129,
+        "end": 132
+      },
+      "normalised": "ist",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 22,
+      "section": "C",
+      "raw": "iGa",
+      "span": {
+        "start": 133,
+        "end": 136
+      },
+      "normalised": "iḡa",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 23,
+      "section": "C",
+      "raw": "(mod)",
+      "span": {
+        "start": 137,
+        "end": 142
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 24,
+      "section": "C",
+      "raw": "igf",
+      "span": {
+        "start": 143,
+        "end": 146
+      },
+      "normalised": "igf",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 25,
+      "section": "C",
+      "raw": "[…]",
+      "span": {
+        "start": 147,
+        "end": 152
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 26,
+      "section": "C",
+      "raw": "[…]men[…]",
+      "span": {
+        "start": 153,
+        "end": 166
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 27,
+      "section": "D",
+      "raw": "[…]",
+      "span": {
+        "start": 169,
+        "end": 174
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 28,
+      "section": "D",
+      "raw": "(icr",
+      "span": {
+        "start": 175,
+        "end": 179
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 29,
+      "section": "D",
+      "raw": "iicn)",
+      "span": {
+        "start": 180,
+        "end": 185
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 30,
+      "section": "D",
+      "raw": "æᴋy",
+      "span": {
+        "start": 186,
+        "end": 192
+      },
+      "normalised": "æᴋy",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 31,
+      "section": "D",
+      "raw": "niŋ",
+      "span": {
+        "start": 193,
+        "end": 197
+      },
+      "normalised": "niŋ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 32,
+      "section": "D",
+      "raw": "che^a",
+      "span": {
+        "start": 198,
+        "end": 203
+      },
+      "normalised": "chêa",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 33,
+      "section": "D",
+      "raw": "fun",
+      "span": {
+        "start": 204,
+        "end": 207
+      },
+      "normalised": "fun",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 34,
+      "section": "D",
+      "raw": "æsh",
+      "span": {
+        "start": 208,
+        "end": 212
+      },
+      "normalised": "æsh",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 35,
+      "section": "D",
+      "raw": "(l)af",
+      "span": {
+        "start": 213,
+        "end": 218
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 36,
+      "section": "D",
+      "raw": "ard",
+      "span": {
+        "start": 219,
+        "end": 222
+      },
+      "normalised": "ard",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 37,
+      "section": "D",
+      "raw": "(h)æl",
+      "span": {
+        "start": 223,
+        "end": 229
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 38,
+      "section": "D",
+      "raw": "da(ic)",
+      "span": {
+        "start": 230,
+        "end": 236
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 39,
+      "section": "D",
+      "raw": "(n)ido",
+      "span": {
+        "start": 237,
+        "end": 243
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 40,
+      "section": "D",
+      "raw": "rstæ",
+      "span": {
+        "start": 244,
+        "end": 249
+      },
+      "normalised": "rstæ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 41,
+      "section": "D",
+      "raw": "[..]sm",
+      "span": {
+        "start": 250,
+        "end": 256
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 42,
+      "section": "D",
+      "raw": "æræ[.]",
+      "span": {
+        "start": 257,
+        "end": 265
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 43,
+      "section": "D",
+      "raw": "uuŋ",
+      "span": {
+        "start": 266,
+        "end": 270
+      },
+      "normalised": "uuŋ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 44,
+      "section": "D",
+      "raw": "ᴋet",
+      "span": {
+        "start": 271,
+        "end": 276
+      },
+      "normalised": "ᴋet",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 45,
+      "section": "D",
+      "raw": "(m)en",
+      "span": {
+        "start": 277,
+        "end": 282
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 46,
+      "section": "D",
+      "raw": "baæt",
+      "span": {
+        "start": 283,
+        "end": 288
+      },
+      "normalised": "baæt",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 47,
+      "section": "D",
+      "raw": "(G)ad[…]c",
+      "span": {
+        "start": 289,
+        "end": 300
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 48,
+      "section": "D",
+      "raw": "[…]",
+      "span": {
+        "start": 301,
+        "end": 306
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 49,
+      "section": "D",
+      "raw": "(m)iþb",
+      "span": {
+        "start": 307,
+        "end": 314
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 50,
+      "section": "D",
+      "raw": "(l)odæ",
+      "span": {
+        "start": 315,
+        "end": 322
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 51,
+      "section": "D",
+      "raw": "(b)ist",
+      "span": {
+        "start": 323,
+        "end": 329
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 52,
+      "section": "D",
+      "raw": "(e)mi",
+      "span": {
+        "start": 330,
+        "end": 335
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 53,
+      "section": "D",
+      "raw": "[.](b)i",
+      "span": {
+        "start": 336,
+        "end": 343
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 54,
+      "section": "D",
+      "raw": "[…]",
+      "span": {
+        "start": 344,
+        "end": 349
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 55,
+      "section": "E",
+      "raw": "[.]kris[.](wæ)son",
+      "span": {
+        "start": 352,
+        "end": 370
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 56,
+      "section": "E",
+      "raw": "ro",
+      "span": {
+        "start": 371,
+        "end": 373
+      },
+      "normalised": "ro",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 57,
+      "section": "E",
+      "raw": "di",
+      "span": {
+        "start": 374,
+        "end": 376
+      },
+      "normalised": "di",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 58,
+      "section": "E",
+      "raw": "hw",
+      "span": {
+        "start": 377,
+        "end": 379
+      },
+      "normalised": "hw",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 59,
+      "section": "E",
+      "raw": "eþ",
+      "span": {
+        "start": 380,
+        "end": 383
+      },
+      "normalised": "eþ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 60,
+      "section": "E",
+      "raw": "ræ",
+      "span": {
+        "start": 384,
+        "end": 387
+      },
+      "normalised": "ræ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 61,
+      "section": "E",
+      "raw": "þe",
+      "span": {
+        "start": 388,
+        "end": 391
+      },
+      "normalised": "þe",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 62,
+      "section": "E",
+      "raw": "rf",
+      "span": {
+        "start": 392,
+        "end": 394
+      },
+      "normalised": "rf",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 63,
+      "section": "E",
+      "raw": "us(æ)",
+      "span": {
+        "start": 395,
+        "end": 401
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 64,
+      "section": "E",
+      "raw": "fe^ar",
+      "span": {
+        "start": 402,
+        "end": 407
+      },
+      "normalised": "fêar",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 65,
+      "section": "E",
+      "raw": "ran",
+      "span": {
+        "start": 408,
+        "end": 411
+      },
+      "normalised": "ran",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 66,
+      "section": "E",
+      "raw": "kwo",
+      "span": {
+        "start": 412,
+        "end": 415
+      },
+      "normalised": "kwo",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 67,
+      "section": "E",
+      "raw": "mu(æ)",
+      "span": {
+        "start": 416,
+        "end": 422
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 68,
+      "section": "E",
+      "raw": "þþil",
+      "span": {
+        "start": 423,
+        "end": 429
+      },
+      "normalised": "þþil",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 69,
+      "section": "E",
+      "raw": "ætil",
+      "span": {
+        "start": 430,
+        "end": 435
+      },
+      "normalised": "ætil",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 70,
+      "section": "E",
+      "raw": "anu",
+      "span": {
+        "start": 436,
+        "end": 439
+      },
+      "normalised": "anu",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 71,
+      "section": "E",
+      "raw": "mic",
+      "span": {
+        "start": 440,
+        "end": 443
+      },
+      "normalised": "mic",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 72,
+      "section": "E",
+      "raw": "þæta",
+      "span": {
+        "start": 444,
+        "end": 450
+      },
+      "normalised": "þæta",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 73,
+      "section": "E",
+      "raw": "lbi[.]",
+      "span": {
+        "start": 451,
+        "end": 457
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 74,
+      "section": "E",
+      "raw": "s(a)[.]",
+      "span": {
+        "start": 458,
+        "end": 465
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 75,
+      "section": "E",
+      "raw": "icw[.]",
+      "span": {
+        "start": 466,
+        "end": 472
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 76,
+      "section": "E",
+      "raw": "sm(i)[.]",
+      "span": {
+        "start": 473,
+        "end": 481
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 77,
+      "section": "E",
+      "raw": "s(o)[.]",
+      "span": {
+        "start": 482,
+        "end": 489
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 78,
+      "section": "E",
+      "raw": "Gu[.]",
+      "span": {
+        "start": 490,
+        "end": 495
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 79,
+      "section": "E",
+      "raw": "gi(d)",
+      "span": {
+        "start": 496,
+        "end": 501
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 80,
+      "section": "E",
+      "raw": "rœ[..]",
+      "span": {
+        "start": 502,
+        "end": 509
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 81,
+      "section": "E",
+      "raw": "dh[.]",
+      "span": {
+        "start": 510,
+        "end": 515
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 82,
+      "section": "E",
+      "raw": "a(G)[.]",
+      "span": {
+        "start": 516,
+        "end": 523
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 83,
+      "section": "F",
+      "raw": "[.]i",
+      "span": {
+        "start": 526,
+        "end": 530
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 84,
+      "section": "F",
+      "raw": "þs",
+      "span": {
+        "start": 531,
+        "end": 534
+      },
+      "normalised": "þs",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 85,
+      "section": "F",
+      "raw": "[.]re",
+      "span": {
+        "start": 535,
+        "end": 540
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 86,
+      "section": "F",
+      "raw": "[.]u",
+      "span": {
+        "start": 541,
+        "end": 545
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 87,
+      "section": "F",
+      "raw": "mg",
+      "span": {
+        "start": 546,
+        "end": 548
+      },
+      "normalised": "mg",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 88,
+      "section": "F",
+      "raw": "iw",
+      "span": {
+        "start": 549,
+        "end": 551
+      },
+      "normalised": "iw",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 89,
+      "section": "F",
+      "raw": "un",
+      "span": {
+        "start": 552,
+        "end": 554
+      },
+      "normalised": "un",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 90,
+      "section": "F",
+      "raw": "dad",
+      "span": {
+        "start": 555,
+        "end": 558
+      },
+      "normalised": "dad",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 91,
+      "section": "F",
+      "raw": "ale",
+      "span": {
+        "start": 559,
+        "end": 562
+      },
+      "normalised": "ale",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 92,
+      "section": "F",
+      "raw": "gdu",
+      "span": {
+        "start": 563,
+        "end": 566
+      },
+      "normalised": "gdu",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 93,
+      "section": "F",
+      "raw": "nhiæ",
+      "span": {
+        "start": 567,
+        "end": 572
+      },
+      "normalised": "nhiæ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 94,
+      "section": "F",
+      "raw": "(h)inæ",
+      "span": {
+        "start": 573,
+        "end": 580
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 95,
+      "section": "F",
+      "raw": "limw",
+      "span": {
+        "start": 581,
+        "end": 585
+      },
+      "normalised": "limw",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 96,
+      "section": "F",
+      "raw": "œrig",
+      "span": {
+        "start": 586,
+        "end": 591
+      },
+      "normalised": "œrig",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 97,
+      "section": "F",
+      "raw": "nægi",
+      "span": {
+        "start": 592,
+        "end": 597
+      },
+      "normalised": "nægi",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 98,
+      "section": "F",
+      "raw": "sto",
+      "span": {
+        "start": 598,
+        "end": 601
+      },
+      "normalised": "sto",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 99,
+      "section": "F",
+      "raw": "ddu",
+      "span": {
+        "start": 602,
+        "end": 605
+      },
+      "normalised": "ddu",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 100,
+      "section": "F",
+      "raw": "[.](hi)m",
+      "span": {
+        "start": 606,
+        "end": 614
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 101,
+      "section": "F",
+      "raw": "[...]",
+      "span": {
+        "start": 615,
+        "end": 620
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 102,
+      "section": "F",
+      "raw": "[...]",
+      "span": {
+        "start": 621,
+        "end": 626
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 103,
+      "section": "F",
+      "raw": "[.]æs",
+      "span": {
+        "start": 627,
+        "end": 633
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 104,
+      "section": "F",
+      "raw": "[...]f",
+      "span": {
+        "start": 634,
+        "end": 640
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 105,
+      "section": "F",
+      "raw": "[...](m)",
+      "span": {
+        "start": 641,
+        "end": 649
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 106,
+      "section": "F",
+      "raw": "[...]e^a",
+      "span": {
+        "start": 650,
+        "end": 658
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 107,
+      "section": "F",
+      "raw": "[.](du)",
+      "span": {
+        "start": 659,
+        "end": 666
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 108,
+      "section": "F",
+      "raw": "[.][.]i",
+      "span": {
+        "start": 667,
+        "end": 674
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 109,
+      "section": "F",
+      "raw": "[.](þ)e",
+      "span": {
+        "start": 675,
+        "end": 683
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 110,
+      "section": "F",
+      "raw": "[...]",
+      "span": {
+        "start": 684,
+        "end": 689
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

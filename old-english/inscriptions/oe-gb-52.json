@@ -1,0 +1,175 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-52",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-52",
+  "source_id": "651",
+  "source_url": "https://www.runesdb.de/en/find/651",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "London , Thames, sax",
+  "title_de": "Sax von London , Thames",
+  "object": {
+    "type": "weapon/weapon accessories",
+    "object_type_en": "weapon/weapon accessories",
+    "object_type_de": "Waffe/Waffenzubehör",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "iron",
+    "material_en": "iron",
+    "material_de": "Eisen",
+    "find_place": {
+      "place": "London",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 51.46377,
+        "lon": -0.16771
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "The British Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "800-1000",
+    "period": "anglo_saxon",
+    "year_from": 800,
+    "year_to": 1000,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "fuþorcgwhniᴊïpx(s)tbeŋdlmœaæye^a|be^agnoþ",
+    "ornamental": false,
+    "certain_rune_count": 33,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "fuþorcgwhniᴊïpx(s)tbeŋdlmœaæye^a",
+            "cleaned": "fuþorcgwhniᴊïpx(s)tbeŋdlmœaæye^a",
+            "runes": "ᚠᚢᚦᚩᚱᚳᚷᚹᚻᚾᛁᛡᛇᛈᛉ(ᛋ)ᛏᛒᛖᛝᛞᛚᛗᛟᚪᚫᚣᛠ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 19,
+                "end": 22
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "be^agnoþ",
+            "cleaned": "be^agnoþ",
+            "runes": "ᛒᛠᚷᚾᚩᚦ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Beagnoþ",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "651",
+        "url": "https://www.runesdb.de/en/find/651",
+        "signum": "OE-GB-52"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Beagnoþ",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "651",
+        "url": "https://www.runesdb.de/en/find/651",
+        "signum": "OE-GB-52"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "fuþorcgwhniᴊïpx(s)tbeŋdlmœaæye^a",
+      "span": {
+        "start": 0,
+        "end": 39
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "be^agnoþ",
+      "span": {
+        "start": 40,
+        "end": 49
+      },
+      "normalised": "bêagnoþ",
+      "links": [
+        {
+          "entry": "ang/beagnoth-1",
+          "kind": "direct",
+          "basis": "sources_agree",
+          "status": "accepted",
+          "matched_form": "bêagnoþ",
+          "why": "Wiktionary lists these runes for Bēagnōþ, and RuneS translates with \"beagnoþ\"",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "651",
+              "signum": "OE-GB-52",
+              "url": "https://www.runesdb.de/en/find/651"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ᛒᛠᚷᚾᚩᚦ",
+              "url": "https://en.wiktionary.org/wiki/ᛒᛠᚷᚾᚩᚦ",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-1",
+              "term": "ᛒᛠᚷᚾᚩᚦ",
+              "lang": "ang"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

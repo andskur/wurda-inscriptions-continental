@@ -1,0 +1,5 @@
+# Reviewer registry for Old English runic inscription links.
+# Entries are added only by the maintainer or with explicit consent.
+reviewers:
+  maintainer:
+    role: "Maintainer of Wurda"

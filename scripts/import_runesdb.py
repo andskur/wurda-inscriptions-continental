@@ -19,6 +19,7 @@ import sys
 import xml.etree.ElementTree as ET
 from typing import Any
 
+import futhorc
 import normalise as norm
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -39,7 +40,12 @@ EXPECTED_NON_SG_IDS = {
 # Known art-market or unknown find-place records verified directly in merged_lido.xml.
 UNKNOWN_PROVENANCE_RUNES_IDS = {"440", "452"}  # SG-122 ("Berlin", art market), SG-121 (unknown)
 
+# The Old English finds have a scholarly number of their own, for example OE-F-3 (Franks Casket).
+OLD_ENGLISH = "old-english"
+EXPECTED_OLD_ENGLISH_COUNT = 93
+
 REGION_LABELS = {
+    "OE": "Old English finds (OE)",
     "SG": "South Germanic (SG)",
     "KJ": "Continental early runic (KJ)",
     "IK": "Continental bracteate (IK)",
@@ -121,6 +127,10 @@ def parse_lido_records(xml_path: pathlib.Path, source_cfg: dict[str, Any]) -> li
         "licence": source_cfg["licence"],
     }
 
+    old_english = source_cfg["corpus_id"] == OLD_ENGLISH
+    notation = futhorc if old_english else norm
+    period = "anglo_saxon" if old_english else "early_runic"
+
     selected: list[dict[str, Any]] = []
     for _, r in ET.iterparse(str(xml_path)):
         if r.tag != L + "lido":
@@ -166,6 +176,8 @@ def parse_lido_records(xml_path: pathlib.Path, source_cfg: dict[str, Any]) -> li
             and date_vals[0] <= 750
             and not re.search(r"\bfol\b|\d[rv]\b", primary)
         )
+        if old_english:
+            take = primary.startswith("OE-")
         if not (take and not any(re.match(r"DR ?\S|DRBr", s) for s in sigla)):
             r.clear()
             continue
@@ -308,47 +320,49 @@ def parse_lido_records(xml_path: pathlib.Path, source_cfg: dict[str, Any]) -> li
                     )
 
         dating_text, year_from, year_to = format_dating(date_vals[0], date_vals[1])
-        certain_count = norm.count_certain_runes(translit)
-        certainty_note = norm.certainty_note_for_count(certain_count)
+        certain_count = notation.count_certain_runes(translit)
+        certainty_note = (
+            futhorc.note_for(translit) if old_english else norm.certainty_note_for_count(certain_count)
+        )
 
         force_non_elder = family in {"EROFris", "PreOFris", "R"}
         parsed_sections: list[dict[str, Any]] = []
-        for sec_label, raw_lines in norm.split_sections_and_lines(translit):
+        for sec_label, raw_lines in notation.split_sections_and_lines(translit):
             lines_out: list[dict[str, Any]] = []
             for l_idx, ln in enumerate(raw_lines):
-                runes, runes_basis, runes_reason = norm.render_line_runes(
+                runes, runes_basis, runes_reason = notation.render_line_runes(
                     ln, force_non_elder=force_non_elder
                 )
                 lines_out.append(
                     {
                         "index": l_idx,
                         "text": ln,
-                        "cleaned": norm.clean_line(ln),
+                        "cleaned": notation.clean_line(ln),
                         "runes": runes,
                         "runes_basis": runes_basis,
                         "runes_reason": runes_reason,
                         "letter_ids": None,
                         "direction": None,
-                        "damage": norm.extract_damage_spans(ln),
+                        "damage": notation.extract_damage_spans(ln),
                     }
                 )
             parsed_sections.append(
                 {
                     "label": sec_label,
                     "variant_group": None,
-                    "period": "early_runic",
+                    "period": period,
                     "lines": lines_out,
                 }
             )
 
         other_signa = list(dict.fromkeys(s for s in sigla[1:] if s != primary))
-        tokens = norm.segment_tokens(translit)
+        tokens = notation.segment_tokens(translit)
 
         selected.append(
             {
                 "format_version": 2,
                 "id": "",  # filled by assign_stable_ids
-                "corpus": "continental",
+                "corpus": source_cfg["corpus_id"],
                 "corpus_label": source_cfg["corpus_label"],
                 "signum": primary,
                 "source_id": runes_id,
@@ -372,7 +386,7 @@ def parse_lido_records(xml_path: pathlib.Path, source_cfg: dict[str, Any]) -> li
                 },
                 "dating": {
                     "text": dating_text,
-                    "period": "early_runic",
+                    "period": period,
                     "year_from": year_from,
                     "year_to": year_to,
                     "basis": None,
@@ -572,15 +586,53 @@ def write_import_report(
     out_path.write_text("\n".join(out), encoding="utf-8")
 
 
+def write_old_english_report(records: list[dict[str, Any]], source_cfg: dict[str, Any], out_path: pathlib.Path) -> None:
+    lines = [ln for r in records for s in r["inscription"]["sections"] for ln in s["lines"]]
+    reasons = collections.Counter(ln["runes_reason"] for ln in lines if ln["runes"] is None)
+    unread = [r for r in records if r["inscription"]["certain_rune_count"] == 0]
+    out = [
+        "# Old English finds: import report",
+        "",
+        f"Source: {source_cfg['database']} ({source_cfg['version']}), <{source_cfg['official_url']}>, `{source_cfg['licence']}`.",
+        f"File `{source_cfg['archive']}`, SHA-256 `{source_cfg['sha256']}`.",
+        "",
+        "The corpus has every find whose first scholarly number starts with `OE-`.",
+        "",
+        f"- Finds: **{len(records)}**",
+        f"- Lines: {len(lines)}, of which {sum(ln['runes'] is not None for ln in lines)} are shown in Anglo-Saxon runes",
+        *(f"- Lines without runes, `{reason}`: {n}" for reason, n in sorted(reasons.items())),
+        f"- Tokens: {sum(len(r['tokens']) for r in records)}",
+        f"- Finds with a place on the map: {sum(r['object']['find_place']['coordinates'] is not None for r in records)}",
+        f"- Finds without any certain rune ({len(unread)}): "
+        + (", ".join(f"{r['signum']} (`{r['id']}`)" for r in unread) or "none"),
+        "",
+        "## Finds",
+        "",
+        "| Number | ID | Find | Dating | Certain runes |",
+        "| --- | --- | --- | --- | ---: |",
+    ]
+    for r in records:
+        out.append(
+            f"| [{r['signum']}]({r['source_url']}) | `{r['id']}` | {r['title_en'] or r['title_de']} "
+            f"| {r['dating']['text']} | {r['inscription']['certain_rune_count']} |"
+        )
+    out_path.write_text("\n".join([*out, ""]), encoding="utf-8")
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--xml", type=pathlib.Path, required=True)
-    parser.add_argument("--out", type=pathlib.Path, default=ROOT / "inscriptions")
-    parser.add_argument("--report", type=pathlib.Path, default=ROOT / "reports" / "import.md")
-    parser.add_argument("--config", type=pathlib.Path, default=ROOT / "config" / "source.json")
+    parser.add_argument("--old-english", action="store_true", help="import the Old English finds")
+    parser.add_argument("--out", type=pathlib.Path)
+    parser.add_argument("--report", type=pathlib.Path)
+    parser.add_argument("--config", type=pathlib.Path)
     parser.add_argument("--south-tsv", type=pathlib.Path, default=None)
     parser.add_argument("--wurda-bin", type=pathlib.Path, default=None)
     args = parser.parse_args(argv)
+    corpus_root = ROOT / OLD_ENGLISH if args.old_english else ROOT
+    args.out = args.out or corpus_root / "inscriptions"
+    args.report = args.report or corpus_root / "reports" / "import.md"
+    args.config = args.config or corpus_root / "config" / "source.json"
 
     source_cfg = json.loads(args.config.read_text(encoding="utf-8"))
     actual_sha = sha256_file(args.xml)
@@ -592,12 +644,13 @@ def main(argv: list[str] | None = None) -> int:
         return 1
 
     records = parse_lido_records(args.xml, source_cfg)
-    if len(records) != EXPECTED_COUNT:
-        print(f"ERROR: expected {EXPECTED_COUNT} records, got {len(records)}", file=sys.stderr)
+    expected = EXPECTED_OLD_ENGLISH_COUNT if args.old_english else EXPECTED_COUNT
+    if len(records) != expected:
+        print(f"ERROR: expected {expected} records, got {len(records)}", file=sys.stderr)
         return 1
 
     non_sg_ids = {int(r["source_id"]) for r in records if not r["signum"].startswith("SG-")}
-    if non_sg_ids != EXPECTED_NON_SG_IDS:
+    if not args.old_english and non_sg_ids != EXPECTED_NON_SG_IDS:
         print(f"ERROR: non-SG RuneS IDs differ: {non_sg_ids ^ EXPECTED_NON_SG_IDS}", file=sys.stderr)
         return 1
 
@@ -609,7 +662,8 @@ def main(argv: list[str] | None = None) -> int:
                     if ln["runes"]:
                         for run in re.findall(r"[fuþarkgwhnijïpzstbemlŋod]+", ln["text"]):
                             ef_runs.add(run)
-        norm.verify_runes_with_wurda(args.wurda_bin, ef_runs)
+        if not args.old_english:
+            norm.verify_runes_with_wurda(args.wurda_bin, ef_runs)
 
     args.out.mkdir(parents=True, exist_ok=True)
     # Remove stale files in out directory.
@@ -625,9 +679,12 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.report is not None:
         args.report.parent.mkdir(parents=True, exist_ok=True)
-        write_import_report(records, source_cfg, tsv_diffs, args.report)
+        if args.old_english:
+            write_old_english_report(records, source_cfg, args.report)
+        else:
+            write_import_report(records, source_cfg, tsv_diffs, args.report)
 
-    print(f"Imported {len(records)} continental inscription records into {args.out}")
+    print(f"Imported {len(records)} inscription records into {args.out}")
     if tsv_diffs:
         print(f"south.tsv diffs ({len(tsv_diffs)}):")
         for d in tsv_diffs[:10]:

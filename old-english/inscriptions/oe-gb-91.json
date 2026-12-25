@@ -1,0 +1,206 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-91",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-91",
+  "source_id": "685",
+  "source_url": "https://www.runesdb.de/en/find/685",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Whitby, comb",
+  "title_de": "Kamm von Whitby",
+  "object": {
+    "type": "tool/implement",
+    "object_type_en": "tool/implement",
+    "object_type_de": "Werkzeug/Gerät",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "bone",
+    "material_en": "bone",
+    "material_de": "Knochen",
+    "find_place": {
+      "place": "Whitby",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 54.486495,
+        "lon": -0.613316
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "650-900",
+    "period": "anglo_saxon",
+    "year_from": 650,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "d^[æ](u)sm^æus|godaluwalu |d^ah^e^lipæcy[",
+    "ornamental": false,
+    "certain_rune_count": 26,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "d^[æ](u)sm^æus",
+            "cleaned": "d^[æ](u)sm^æus",
+            "runes": "ᛞ…(ᚢ)ᛋᛗᚫᚢᛋ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 2,
+                "end": 6
+              },
+              {
+                "kind": "uncertain",
+                "start": 6,
+                "end": 9
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "godaluwalu",
+            "cleaned": "godaluwalu",
+            "runes": "ᚷᚩᛞᚪᛚᚢᚹᚪᛚᚢ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 2,
+            "text": "d^ah^e^lipæcy[",
+            "cleaned": "d^ah^e^lipæcy[",
+            "runes": "ᛞᚪᚻᛖᛚᛁᛈᚫᚳᚣ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 14,
+                "end": 15
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "My God, God almighty may help Cy(n)-",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "685",
+        "url": "https://www.runesdb.de/en/find/685",
+        "signum": "OE-GB-91"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "My God, God almighty may help Cy(n)-",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "685",
+        "url": "https://www.runesdb.de/en/find/685",
+        "signum": "OE-GB-91"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Übersetzung: (Bammesberger 1991:134).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "685",
+        "url": "https://www.runesdb.de/en/find/685",
+        "signum": "OE-GB-91"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Translation: (Bammesberger 1991:134).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "685",
+        "url": "https://www.runesdb.de/en/find/685",
+        "signum": "OE-GB-91"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "d^[æ](u)sm^æus",
+      "span": {
+        "start": 0,
+        "end": 16
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "godaluwalu",
+      "span": {
+        "start": 17,
+        "end": 27
+      },
+      "normalised": "godaluwalu",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "d^ah^e^lipæcy[",
+      "span": {
+        "start": 29,
+        "end": 44
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

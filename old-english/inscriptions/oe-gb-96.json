@@ -1,0 +1,94 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-96",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-96",
+  "source_id": "690",
+  "source_url": "https://www.runesdb.de/en/find/690",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "York, spoon",
+  "title_de": "Löffel von York",
+  "object": {
+    "type": "tool/implement",
+    "object_type_en": "tool/implement",
+    "object_type_de": "Werkzeug/Gerät",
+    "material_type": null,
+    "material_type_en": null,
+    "material": null,
+    "material_en": null,
+    "material_de": null,
+    "find_place": {
+      "place": "York",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.96029,
+        "lon": -1.087237
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Yorkshire Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "975-1100",
+    "period": "anglo_saxon",
+    "year_from": 975,
+    "year_to": 1100,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "cx",
+    "ornamental": false,
+    "certain_rune_count": 2,
+    "certainty_note": "Only 2 runes are read with certainty in the source.",
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "cx",
+            "cleaned": "cx",
+            "runes": "ᚳᛉ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "cx",
+      "span": {
+        "start": 0,
+        "end": 2
+      },
+      "normalised": "cx",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

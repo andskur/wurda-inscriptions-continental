@@ -1,0 +1,214 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-14",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-14",
+  "source_id": "614",
+  "source_url": "https://www.runesdb.de/en/find/614",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Caistor-by-Norwich, brooch",
+  "title_de": "Fibel von Caistor-by-Norwich",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "None",
+    "material_en": "None",
+    "material_de": "None",
+    "find_place": {
+      "place": "Caistor-by-Norwich",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 52.586063,
+        "lon": 1.298576
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Norwich Castle Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "610-650",
+    "period": "anglo_saxon",
+    "year_from": 610,
+    "year_to": 650,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "luda:gibœtæsigilæ‖æ[...]æ",
+    "ornamental": false,
+    "certain_rune_count": 18,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "luda:gibœtæsigilæ",
+            "cleaned": "luda gibœtæsigilæ",
+            "runes": "ᛚᚢᛞᚪ ᚷᛁᛒᛟᛏᚫᛋᛁᚷᛁᛚᚫ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "æ[...]æ",
+            "cleaned": "æ[...]æ",
+            "runes": "ᚫ…ᚫ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 2,
+                "end": 7
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "May Luda make compensation by means of the brooch",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "614",
+        "url": "https://www.runesdb.de/en/find/614",
+        "signum": "OE-GB-14"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "May Luda make compensation by means of the brooch",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "614",
+        "url": "https://www.runesdb.de/en/find/614",
+        "signum": "OE-GB-14"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Übersetzung: [Bammesberger 2003:135]; andere Übersetzungsmöglichkeit: 'Luda repaired the brooch' [Hines 1991:7]",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "614",
+        "url": "https://www.runesdb.de/en/find/614",
+        "signum": "OE-GB-14"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Translation: [Bammesberger 2003:135]; another possible translation: 'Luda repaired the brooch' [Hines 1991:7]",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "614",
+        "url": "https://www.runesdb.de/en/find/614",
+        "signum": "OE-GB-14"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "luda",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": "luda",
+      "links": [
+        {
+          "entry": "ang/luda-1",
+          "kind": "direct",
+          "basis": "reader",
+          "status": "proposed",
+          "matched_form": "luda",
+          "why": "wurda read finds Luda, and RuneS translates with \"luda\"; no page lists these runes",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "614",
+              "signum": "OE-GB-14",
+              "url": "https://www.runesdb.de/en/find/614"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda read",
+              "version": "0.7.0"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "gibœtæsigilæ",
+      "span": {
+        "start": 5,
+        "end": 20
+      },
+      "normalised": "gibœtæsigilæ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "B",
+      "raw": "æ[...]æ",
+      "span": {
+        "start": 23,
+        "end": 32
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

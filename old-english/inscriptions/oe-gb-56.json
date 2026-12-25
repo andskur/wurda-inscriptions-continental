@@ -1,0 +1,139 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-56",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-56",
+  "source_id": "655",
+  "source_url": "https://www.runesdb.de/en/find/655",
+  "other_signa": [
+    "IM M42"
+  ],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Maughold, stone 1",
+  "title_de": "Stein 1 von Maughold",
+  "object": {
+    "type": "stone",
+    "object_type_en": "stone",
+    "object_type_de": "Stein",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "slate/schist",
+    "material_en": "slate/schist",
+    "material_de": "Schiefer",
+    "find_place": {
+      "place": "Maughold",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 54.300034,
+        "lon": -4.321572
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "700-900",
+    "period": "anglo_saxon",
+    "year_from": 700,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "blagc[.]mon",
+    "ornamental": false,
+    "certain_rune_count": 8,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "blagc[.]mon",
+            "cleaned": "blagc[.]mon",
+            "runes": "ᛒᛚᚪᚷᚳ…ᛗᚩᚾ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 5,
+                "end": 8
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Blacmon",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "655",
+        "url": "https://www.runesdb.de/en/find/655",
+        "signum": "OE-GB-56"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Blacmon",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "655",
+        "url": "https://www.runesdb.de/en/find/655",
+        "signum": "OE-GB-56"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Translation: Page (1973:142) holds the view that blagcmon is an \"unusual spelling of the common Blacmon, perhaps with a palatalized final consonant to its first element.\" It should be noted that the adjective shows \"sense confusion\" of 'pale' and 'shining' and DOEEF (2003: s.v. blāc) list the following attested spellings (ca. 35) for the adjective blāc 1. 'bright, shining (mainly in poetry)'; 2. 'pale': \"blac | blæc || blacne | blæcne || blacum || blace || blacum. Wk.: blaca || blacan\" and comment: \"The orthographical forms of blāc and blæc adj. cannot be easily distinguished and the context does not always make it clear which word is involved. Cf. the sense confusion between the two in the later history of the words. Some of the citations under blæc adj., particularly in the charters, may belong here.\" Name occurs in a single name memorial text [see Page 1973:142]. contact person: The Reverend Canon John Coldwell, Douglas, Isle of Man",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "655",
+        "url": "https://www.runesdb.de/en/find/655",
+        "signum": "OE-GB-56"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "blagc[.]mon",
+      "span": {
+        "start": 0,
+        "end": 11
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

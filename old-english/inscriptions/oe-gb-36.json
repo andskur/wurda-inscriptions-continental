@@ -1,0 +1,178 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-36",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-36",
+  "source_id": "635",
+  "source_url": "https://www.runesdb.de/en/find/635",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Kirkheaton, stone",
+  "title_de": "Stein von Kirkheaton",
+  "object": {
+    "type": "stone",
+    "object_type_en": "stone",
+    "object_type_de": "Stein",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "sandstone",
+    "material_en": "sandstone",
+    "material_de": "Sandstein",
+    "find_place": {
+      "place": "Kirkheaton",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.660265,
+        "lon": -1.726203
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Tolson Memorial Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "875-925",
+    "period": "anglo_saxon",
+    "year_from": 875,
+    "year_to": 925,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "eoh:woro|htæ",
+    "ornamental": false,
+    "certain_rune_count": 10,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "eoh:woro",
+            "cleaned": "eoh woro",
+            "runes": "ᛖᚩᚻ ᚹᚩᚱᚩ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "htæ",
+            "cleaned": "htæ",
+            "runes": "ᚻᛏᚫ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Eoh machte (dies).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "635",
+        "url": "https://www.runesdb.de/en/find/635",
+        "signum": "OE-GB-36"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Eoh made (this).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "635",
+        "url": "https://www.runesdb.de/en/find/635",
+        "signum": "OE-GB-36"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Aufbewahrung: Leihgabe der Kirkheaton Church an das Tolson Museum, Huddersfield. Datierung: Der Begleittext zum Objekt im Tolson Museum sagt: \"about AD 875-925\".",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "635",
+        "url": "https://www.runesdb.de/en/find/635",
+        "signum": "OE-GB-36"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Present Location: Loaned by Kirkheaton Church to Tolson Museum, Huddersfield. Dating: The explanatory text accompanying the object in the Tolson Museum, Huddersfield has \"about AD 875-925\". Translation: Page 1973:152; 1999:148.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "635",
+        "url": "https://www.runesdb.de/en/find/635",
+        "signum": "OE-GB-36"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "eoh",
+      "span": {
+        "start": 0,
+        "end": 3
+      },
+      "normalised": "eoh",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "woro",
+      "span": {
+        "start": 4,
+        "end": 8
+      },
+      "normalised": "woro",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "htæ",
+      "span": {
+        "start": 9,
+        "end": 13
+      },
+      "normalised": "htæ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

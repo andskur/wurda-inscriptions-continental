@@ -62,6 +62,7 @@ wurda build inscriptions \
   --corpus /path/to/wurda-inscriptions-continental/old-english \
   --schema /path/to/wurda-inscriptions-continental/schemas/inscription.schema.json \
   --lexicon /path/to/wurda-lexicon-ang-YYYY.MM.DD-1.wpk \
+  --compress \
   --out dist-oe-a \
   --data-version YYYY.MM.DD-1
 ```

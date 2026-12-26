@@ -194,7 +194,7 @@
             {
               "kind": "tool",
               "tool": "wurda read",
-              "version": "0.7.0"
+              "version": "0.11.0"
             }
           ],
           "by": "maintainer",

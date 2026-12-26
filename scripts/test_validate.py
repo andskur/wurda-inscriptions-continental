@@ -4,7 +4,9 @@
 
 import json
 import pathlib
+import shutil
 import sys
+import tempfile
 import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -42,6 +44,18 @@ class ValidateTests(unittest.TestCase):
                         for src in link["sources"]:
                             if src["kind"] == "wiktionary":
                                 self.assertNotEqual(src.get("lang"), "gmq-pro")
+
+    def test_record_of_another_corpus_is_an_error(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp) / "old-english"
+            shutil.copytree(ROOT / "old-english", root)
+            path = root / "inscriptions" / "oe-f-3.json"
+            rec = json.loads(path.read_text(encoding="utf-8"))
+            rec["corpus"] = "continental"
+            path.write_text(json.dumps(rec, ensure_ascii=False), encoding="utf-8")
+            errors = val.validate_repo(root, ROOT / "schemas")
+        self.assertEqual(len(errors), 1)
+        self.assertIn("corpus 'continental'", errors[0])
 
 
 if __name__ == "__main__":

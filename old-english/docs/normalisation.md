@@ -37,3 +37,11 @@ Other signs:
 
 Only a word that is read without any doubt gets a `normalised` form. In that
 form `e^a` is `êa`, `G` is `ḡ` and `ᴊ` is `j`, as `wurda translit` writes them.
+
+## One signum for two finds
+
+RuneS uses the signum OE-GB-105 twice: for the whalebone mount from Ipswich
+([find 697](https://www.runesdb.de/en/find/697)) and for the bone from the
+Guildhall in London ([find 700](https://www.runesdb.de/en/find/700)). Here they
+are two records, `oe-gb-105-a` and `oe-gb-105-b`, with the signum as RuneS
+writes it.

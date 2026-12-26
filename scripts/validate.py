@@ -81,6 +81,10 @@ def validate_repo(root: pathlib.Path = ROOT, schemas: pathlib.Path | None = None
             errors.append(f"{path}: duplicate id '{rec_id}' (also in {seen_ids[rec_id]})")
         seen_ids[rec_id] = path
 
+        for field, key in (("corpus", "corpus_id"), ("corpus_label", "corpus_label")):
+            if data[field] != source_meta.get(key):
+                errors.append(f"{path}: {field} '{data[field]}' != config/source.json '{source_meta.get(key)}'")
+
         src_id = data["source_id"]
         if src_id in seen_source_ids:
             errors.append(f"{path}: duplicate source_id '{src_id}' (also in {seen_source_ids[src_id]})")

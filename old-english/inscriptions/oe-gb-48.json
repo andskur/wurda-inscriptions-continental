@@ -1,0 +1,186 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-48",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-48",
+  "source_id": "647",
+  "source_url": "https://www.runesdb.de/en/find/647",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "London, National Portrait Gallery, bone",
+  "title_de": "Knochen von London, National Portrait Gallery",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "bone",
+    "material_en": "bone",
+    "material_de": "Knochen",
+    "find_place": {
+      "place": "London",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 51.508333,
+        "lon": -0.129444
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Museum of London",
+    "lost": false
+  },
+  "dating": {
+    "text": "700-900",
+    "period": "anglo_saxon",
+    "year_from": 700,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "tatberht‖dric",
+    "ornamental": false,
+    "certain_rune_count": 12,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "tatberht",
+            "cleaned": "tatberht",
+            "runes": "ᛏᚪᛏᛒᛖᚱᚻᛏ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "dric",
+            "cleaned": "dric",
+            "runes": "ᛞᚱᛁᚳ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Tatberht",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "647",
+        "url": "https://www.runesdb.de/en/find/647",
+        "signum": "OE-GB-48"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Tatberht",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "647",
+        "url": "https://www.runesdb.de/en/find/647",
+        "signum": "OE-GB-48"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Dating: Page (1999a:10) points out that excavation \"revealed evidence of a semi-rural community with a group of quarry and waste pits, one of which contained domestic materials and artefacts datable to the eighth/ninth century.\" Translation: Tātberht (Tātbeorht; Tātberct) OE masc. personal name [Waxenberger 2003:939]. The sequence appears on the thoracic vertebra of the sheep. There is one inscription on each of the flat sides of the bone. Page (1999a:10) suggests that the two inscriptions could \"form a couple of men's signatures\" and he sees in inscription 1 \"a recorded Old English personal name, though not a particularly common one.\" He takes inscription 2 as a personal name with the first rune representing the rune-name dæg. According to Page the name is \"apparently rare\" in OE but has Continental parallels. Barnes [quoted by Page 1999a:9f.] reads dric and takes it as the imperative form drinc of the verb 'to drink'. The omission of -n- is problematic, although Page emphasizes that there are occasional examples of it but \"the lists in the Old English Concordance (MfC) suggest it is very rare\" [see also DOEEF 2016: s.v. drincan; link under construction].",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "647",
+        "url": "https://www.runesdb.de/en/find/647",
+        "signum": "OE-GB-48"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "tatberht",
+      "span": {
+        "start": 0,
+        "end": 8
+      },
+      "normalised": "tatberht",
+      "links": [
+        {
+          "entry": "ang/tatberht-1",
+          "kind": "direct",
+          "basis": "reviewed",
+          "status": "accepted",
+          "matched_form": "tatberht",
+          "why": "wurda read finds Tātberht, and RuneS translates with \"tatberht\"; no page lists these runes; accepted by the maintainer",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "647",
+              "signum": "OE-GB-48",
+              "url": "https://www.runesdb.de/en/find/647"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda read",
+              "version": "0.7.0"
+            }
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "B",
+      "raw": "dric",
+      "span": {
+        "start": 11,
+        "end": 15
+      },
+      "normalised": "dric",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

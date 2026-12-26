@@ -1,0 +1,135 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-101",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-101",
+  "source_id": "836",
+  "source_url": "https://www.runesdb.de/en/find/836",
+  "other_signa": [
+    "ESS-5FBE35"
+  ],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Kelvedon, fragment",
+  "title_de": "Fragment von Kelvedon",
+  "object": {
+    "type": null,
+    "object_type_en": null,
+    "object_type_de": null,
+    "material_type": null,
+    "material_type_en": null,
+    "material": "gold alloy",
+    "material_en": "gold alloy",
+    "material_de": "Goldlegierung",
+    "find_place": {
+      "place": "Kelvedon",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": null,
+      "unknown_provenance": false
+    },
+    "current_location": "Braintree Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "800-900",
+    "period": "anglo_saxon",
+    "year_from": 800,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(...)gde‖tæa(...)",
+    "ornamental": false,
+    "certain_rune_count": 6,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(...)gde",
+            "cleaned": "(...)gde",
+            "runes": "…ᚷᛞᛖ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "tæa(...)",
+            "cleaned": "tæa(...)",
+            "runes": "ᛏᚫᚪ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 4,
+                "end": 9
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(...)gde",
+      "span": {
+        "start": 0,
+        "end": 8
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "B",
+      "raw": "tæa(...)",
+      "span": {
+        "start": 11,
+        "end": 20
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

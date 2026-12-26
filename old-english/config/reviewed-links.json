@@ -1,0 +1,61 @@
+{
+  "reviewer": "maintainer",
+  "date": "2026-12-25",
+  "accepted": [
+    {
+      "find": "oe-f-3",
+      "entry": "ang/her-1",
+      "why": "ᚻᛖᚱ (hēr) stands inside a longer run of runes, and RuneS translates with \"here\"; accepted by the maintainer"
+    },
+    {
+      "find": "oe-f-3",
+      "entry": "ang/dom-2",
+      "why": "Wiktionary lists these runes for dōm, but the RuneS translation does not show the meaning; accepted by the maintainer"
+    },
+    {
+      "find": "oe-f-3",
+      "entry": "ang/bita-1",
+      "why": "Wiktionary lists these runes for bita, but the RuneS translation does not show the meaning; accepted by the maintainer"
+    },
+    {
+      "find": "oe-f-3",
+      "entry": "ang/wudu-1",
+      "why": "Wiktionary lists these runes for wudu, but the RuneS translation does not show the meaning; accepted by the maintainer"
+    },
+    {
+      "find": "oe-gb-109",
+      "entry": "ang/dead-1",
+      "why": "ᛞᛠᛞ (dēad) stands inside a longer run of runes, and RuneS translates with \"dead\"; accepted by the maintainer"
+    },
+    {
+      "find": "oe-gb-14",
+      "entry": "ang/luda-1",
+      "why": "wurda read finds Luda, and RuneS translates with \"luda\"; no page lists these runes; accepted by the maintainer"
+    },
+    {
+      "find": "oe-gb-32",
+      "entry": "ang/hild-1",
+      "why": "wurda read finds Hild, and RuneS translates with \"hild\"; no page lists these runes; accepted by the maintainer"
+    },
+    {
+      "find": "oe-gb-45",
+      "entry": "ang/wini-1",
+      "why": "wurda read finds wini, and RuneS translates with \"wine\"; no page lists these runes; accepted by the maintainer"
+    },
+    {
+      "find": "oe-gb-48",
+      "entry": "ang/tatberht-1",
+      "why": "wurda read finds Tātberht, and RuneS translates with \"tatberht\"; no page lists these runes; accepted by the maintainer"
+    },
+    {
+      "find": "oe-gb-82",
+      "entry": "ang/araeran-1",
+      "why": "wurda read finds ārǣran, and RuneS translates with \"raise\"; no page lists these runes; accepted by the maintainer"
+    },
+    {
+      "find": "oe-i-66",
+      "entry": "ang/eadbald-1",
+      "why": "wurda read finds Ēadbald, and RuneS translates with \"eadbald\"; no page lists these runes; accepted by the maintainer"
+    }
+  ]
+}

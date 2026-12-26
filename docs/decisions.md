@@ -63,3 +63,24 @@ Their reason says so.
 - **Not a language label.** The finds are centuries older than the Old Frisian
   manuscripts, so they are not used to call an Old Frisian dictionary word attested
   in runes.
+## Old English finds as a second corpus
+
+The 93 finds with an `OE-` number come from the same RuneS file and under the
+same licence, so they live in this repository, in `old-english/`. They are a
+corpus of their own, with their own `config/source.json`, reports and pack
+(`wurda-inscriptions-old-english`), because they have other runes, link to
+another lexicon and can be released on their own.
+
+A link is accepted without review only when all of this is true:
+
+- RuneS reads the word without doubt, and it stands between carved dividers or
+  alone on its side. A line end is not enough: `al` on the Ruthwell cross is a
+  part of `w|al|de`, and Wiktionary also lists ᚪᛚ as a spelling of `eall`.
+- The runes are the title of a "Runic spelling of" page of Wiktionary.
+- The English translation of RuneS has the same meaning or name.
+
+Three words pass: ᚠᛁᛋᚳ and ᚠᛚᚩᛞᚢ on the Franks Casket (OE-F-3) and ᛒᛠᚷᚾᚩᚦ on the
+Thames sax (OE-GB-52). All other links are proposals, in
+`old-english/docs/review-2026-12-25.md`. On 2026-12-25 the maintainer accepted
+all 11 of them. They are listed with a reason in
+`old-english/config/reviewed-links.json` and marked `basis: "reviewed"`.

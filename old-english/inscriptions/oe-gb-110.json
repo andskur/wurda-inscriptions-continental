@@ -1,0 +1,244 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-110",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-110",
+  "source_id": "832",
+  "source_url": "https://www.runesdb.de/en/find/832",
+  "other_signa": [
+    "DUR-79B856"
+  ],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Bardney, pin",
+  "title_de": "Anstecknadel von Bardney",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "copper alloy",
+    "material_en": "copper alloy",
+    "material_de": "Kupferlegierung",
+    "find_place": {
+      "place": "Bardney",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": null,
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "700-900",
+    "period": "anglo_saxon",
+    "year_from": 700,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "s t b e  m l ŋ d œ a ?",
+    "ornamental": false,
+    "certain_rune_count": 10,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "s t b e  m l ŋ d œ a ?",
+            "cleaned": "s t b e m l ŋ d œ a ?",
+            "runes": "ᛋ ᛏ ᛒ ᛖ ᛗ ᛚ ᛝ ᛞ ᛟ ᚪ …",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 23,
+                "end": 24
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "unvollständiges fuþorc",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "832",
+        "url": "https://www.runesdb.de/en/find/832",
+        "signum": "OE-GB-110"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "incomplete fuþorc",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "832",
+        "url": "https://www.runesdb.de/en/find/832",
+        "signum": "OE-GB-110"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "s",
+      "span": {
+        "start": 0,
+        "end": 1
+      },
+      "normalised": "s",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "t",
+      "span": {
+        "start": 2,
+        "end": 3
+      },
+      "normalised": "t",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "b",
+      "span": {
+        "start": 4,
+        "end": 5
+      },
+      "normalised": "b",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "e",
+      "span": {
+        "start": 6,
+        "end": 7
+      },
+      "normalised": "e",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "m",
+      "span": {
+        "start": 9,
+        "end": 10
+      },
+      "normalised": "m",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "l",
+      "span": {
+        "start": 11,
+        "end": 12
+      },
+      "normalised": "l",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "ŋ",
+      "span": {
+        "start": 13,
+        "end": 15
+      },
+      "normalised": "ŋ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "d",
+      "span": {
+        "start": 16,
+        "end": 17
+      },
+      "normalised": "d",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "œ",
+      "span": {
+        "start": 18,
+        "end": 20
+      },
+      "normalised": "œ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "a",
+      "span": {
+        "start": 21,
+        "end": 22
+      },
+      "normalised": "a",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "?",
+      "span": {
+        "start": 23,
+        "end": 24
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

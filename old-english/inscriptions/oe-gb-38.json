@@ -1,0 +1,183 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-38",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-38",
+  "source_id": "637",
+  "source_url": "https://www.runesdb.de/en/find/637",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Lancaster, cross",
+  "title_de": "Kreuz von Lancaster",
+  "object": {
+    "type": "stone",
+    "object_type_en": "stone",
+    "object_type_de": "Stein",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "sandstone",
+    "material_en": "sandstone",
+    "material_de": "Sandstein",
+    "find_place": {
+      "place": "Lancaster",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 54.047188,
+        "lon": -2.800801
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "The British Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "750-900",
+    "period": "anglo_saxon",
+    "year_from": 750,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "gibidæþfo|ræcynibal|þcuþbere(c)",
+    "ornamental": false,
+    "certain_rune_count": 26,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "gibidæþfo",
+            "cleaned": "gibidæþfo",
+            "runes": "ᚷᛁᛒᛁᛞᚫᚦᚠᚩ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "ræcynibal",
+            "cleaned": "ræcynibal",
+            "runes": "ᚱᚫᚳᚣᚾᛁᛒᚪᛚ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 2,
+            "text": "þcuþbere(c)",
+            "cleaned": "þcuþbere(c)",
+            "runes": "ᚦᚳᚢᚦᛒᛖᚱᛖ(ᚳ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 10,
+                "end": 13
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Bete für Cynibalth, Cuthberhts Sohn.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "637",
+        "url": "https://www.runesdb.de/en/find/637",
+        "signum": "OE-GB-38"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Pray for Cynibalth, Cuthberht's son.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "637",
+        "url": "https://www.runesdb.de/en/find/637",
+        "signum": "OE-GB-38"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Translation: Page 1973: 146; 1999.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "637",
+        "url": "https://www.runesdb.de/en/find/637",
+        "signum": "OE-GB-38"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "gibidæþfo",
+      "span": {
+        "start": 0,
+        "end": 11
+      },
+      "normalised": "gibidæþfo",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "ræcynibal",
+      "span": {
+        "start": 12,
+        "end": 22
+      },
+      "normalised": "ræcynibal",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "þcuþbere(c)",
+      "span": {
+        "start": 23,
+        "end": 36
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

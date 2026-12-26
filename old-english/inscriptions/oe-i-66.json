@@ -1,0 +1,216 @@
+{
+  "format_version": 2,
+  "id": "oe-i-66",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-I-66",
+  "source_id": "726",
+  "source_url": "https://www.runesdb.de/en/find/726",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Roma, Basilica Santi Marcellino e Pietro Catacombe ad Duas Lauros, graffiti",
+  "title_de": "Graffiti von Roma, Basilica Santi Marcellino e Pietro Catacombe ad Duas Lauros",
+  "object": {
+    "type": "edifice",
+    "object_type_en": "edifice",
+    "object_type_de": "Bauwerk",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "lime",
+    "material_en": "lime",
+    "material_de": "Kalk",
+    "find_place": {
+      "place": "Roma",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 41.87886,
+        "lon": 12.548804
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "650-825",
+    "period": "anglo_saxon",
+    "year_from": 650,
+    "year_to": 825,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "faᴊhild‖æþelferþ‖e^adbald",
+    "ornamental": false,
+    "certain_rune_count": 21,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "faᴊhild",
+            "cleaned": "faᴊhild",
+            "runes": "ᚠᚪᛡᚻᛁᛚᛞ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "æþelferþ",
+            "cleaned": "æþelferþ",
+            "runes": "ᚫᚦᛖᛚᚠᛖᚱᚦ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "e^adbald",
+            "cleaned": "e^adbald",
+            "runes": "ᛠᛞᛒᚪᛚᛞ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "PNN Faghild Æþelferþ Eadbald",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "726",
+        "url": "https://www.runesdb.de/en/find/726",
+        "signum": "OE-I-66"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "PNN Faghild Æþelferþ Eadbald",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "726",
+        "url": "https://www.runesdb.de/en/find/726",
+        "signum": "OE-I-66"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Carrier: The runes were cut into the catacomb's walls.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "726",
+        "url": "https://www.runesdb.de/en/find/726",
+        "signum": "OE-I-66"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "faᴊhild",
+      "span": {
+        "start": 0,
+        "end": 9
+      },
+      "normalised": "fajhild",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "B",
+      "raw": "æþelferþ",
+      "span": {
+        "start": 12,
+        "end": 23
+      },
+      "normalised": "æþelferþ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "C",
+      "raw": "e^adbald",
+      "span": {
+        "start": 26,
+        "end": 34
+      },
+      "normalised": "êadbald",
+      "links": [
+        {
+          "entry": "ang/eadbald-1",
+          "kind": "direct",
+          "basis": "reviewed",
+          "status": "accepted",
+          "matched_form": "êadbald",
+          "why": "wurda read finds Ēadbald, and RuneS translates with \"eadbald\"; no page lists these runes; accepted by the maintainer",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "726",
+              "signum": "OE-I-66",
+              "url": "https://www.runesdb.de/en/find/726"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda read",
+              "version": "0.7.0"
+            }
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

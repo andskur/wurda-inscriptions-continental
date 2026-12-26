@@ -1,0 +1,334 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-100",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-100",
+  "source_id": "694",
+  "source_url": "https://www.runesdb.de/en/find/694",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "March, lead plaque",
+  "title_de": "Bleiplatte von March",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "lead",
+    "material_en": "lead",
+    "material_de": "Blei",
+    "find_place": {
+      "place": "March",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 52.550833,
+        "lon": 0.088611
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Norwich Castle Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "unknown",
+    "period": "anglo_saxon",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "scsm^aþþe^us|scsmar(c)(u)sscslucu[|scsgiohonnis(lib)e(r)[|me^am^alo‖(o)sinigrminum[...](c)|rum(s)uworumma|mino(bo)uram(m)[",
+    "ornamental": false,
+    "certain_rune_count": 73,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "scsm^aþþe^us",
+            "cleaned": "scsm^aþþe^us",
+            "runes": "ᛋᚳᛋᛗᚪᚦᚦᛖᚢᛋ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "scsmar(c)(u)sscslucu[",
+            "cleaned": "scsmar(c)(u)sscslucu[",
+            "runes": "ᛋᚳᛋᛗᚪᚱ(ᚳ)(ᚢ)ᛋᛋᚳᛋᛚᚢᚳᚢ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 6,
+                "end": 9
+              },
+              {
+                "kind": "uncertain",
+                "start": 9,
+                "end": 12
+              },
+              {
+                "kind": "lacuna",
+                "start": 20,
+                "end": 21
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "scsgiohonnis(lib)e(r)[",
+            "cleaned": "scsgiohonnis(lib)e(r)[",
+            "runes": "ᛋᚳᛋᚷᛁᚩᚻᚩᚾᚾᛁᛋ(ᛚᛁᛒ)ᛖ(ᚱ)…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 12,
+                "end": 17
+              },
+              {
+                "kind": "uncertain",
+                "start": 18,
+                "end": 21
+              },
+              {
+                "kind": "lacuna",
+                "start": 21,
+                "end": 22
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "text": "me^am^alo",
+            "cleaned": "me^am^alo",
+            "runes": "ᛗᛠᛗᚪᛚᚩ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(o)sinigrminum[...](c)",
+            "cleaned": "(o)sinigrminum[...](c)",
+            "runes": "(ᚩ)ᛋᛁᚾᛁᚷᚱᛗᛁᚾᚢᛗ…(ᚳ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "kind": "lacuna",
+                "start": 14,
+                "end": 19
+              },
+              {
+                "kind": "uncertain",
+                "start": 19,
+                "end": 22
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "rum(s)uworumma",
+            "cleaned": "rum(s)uworumma",
+            "runes": "ᚱᚢᛗ(ᛋ)ᚢᚹᚩᚱᚢᛗᛗᚪ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 3,
+                "end": 6
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "mino(bo)uram(m)[",
+            "cleaned": "mino(bo)uram(m)[",
+            "runes": "ᛗᛁᚾᚩ(ᛒᚩ)ᚢᚱᚪᛗ(ᛗ)…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 4,
+                "end": 8
+              },
+              {
+                "kind": "uncertain",
+                "start": 12,
+                "end": 15
+              },
+              {
+                "kind": "lacuna",
+                "start": 15,
+                "end": 16
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Datierung: Das Objekt wurde bisher noch nicht datiert. Transliteration: Hines, 2010.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "694",
+        "url": "https://www.runesdb.de/en/find/694",
+        "signum": "OE-GB-100"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Dating: the object has not been dated yet. Transliteration: Hines, 2010.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "694",
+        "url": "https://www.runesdb.de/en/find/694",
+        "signum": "OE-GB-100"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "scsm^aþþe^us",
+      "span": {
+        "start": 0,
+        "end": 14
+      },
+      "normalised": "scsmaþþeus",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "scsmar(c)(u)sscslucu[",
+      "span": {
+        "start": 15,
+        "end": 36
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "scsgiohonnis(lib)e(r)[",
+      "span": {
+        "start": 37,
+        "end": 59
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "me^am^alo",
+      "span": {
+        "start": 60,
+        "end": 69
+      },
+      "normalised": "mêamalo",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 4,
+      "section": "B",
+      "raw": "(o)sinigrminum[...](c)",
+      "span": {
+        "start": 72,
+        "end": 94
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 5,
+      "section": "B",
+      "raw": "rum(s)uworumma",
+      "span": {
+        "start": 95,
+        "end": 109
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 6,
+      "section": "B",
+      "raw": "mino(bo)uram(m)[",
+      "span": {
+        "start": 110,
+        "end": 126
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

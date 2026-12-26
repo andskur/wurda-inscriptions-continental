@@ -1,0 +1,214 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-32",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-32",
+  "source_id": "631",
+  "source_url": "https://www.runesdb.de/en/find/631",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Hartlepool, stone 2",
+  "title_de": "Stein 2 von Hartlepool",
+  "object": {
+    "type": "stone",
+    "object_type_en": "stone",
+    "object_type_de": "Stein",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "dolomite",
+    "material_en": "dolomite",
+    "material_de": "Dolomit",
+    "find_place": {
+      "place": "Hartlepool",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 54.6928,
+        "lon": -1.213049
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Great North Museum: Hancock",
+    "lost": false
+  },
+  "dating": {
+    "text": "700-900",
+    "period": "anglo_saxon",
+    "year_from": 700,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "g|hild|diyþ",
+    "ornamental": false,
+    "certain_rune_count": 9,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "g",
+            "cleaned": "g",
+            "runes": "ᚷ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "hild",
+            "cleaned": "hild",
+            "runes": "ᚻᛁᛚᛞ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 2,
+            "text": "diyþ",
+            "cleaned": "diyþ",
+            "runes": "ᛞᛁᚣᚦ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Hildegund",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "631",
+        "url": "https://www.runesdb.de/en/find/631",
+        "signum": "OE-GB-32"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Hildigyþ",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "631",
+        "url": "https://www.runesdb.de/en/find/631",
+        "signum": "OE-GB-32"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Transliteration: Die g-Rune befindet sich oberhalb der i- und der y-Rune.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "631",
+        "url": "https://www.runesdb.de/en/find/631",
+        "signum": "OE-GB-32"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration: The g-rune is above the i-rune and the y-rune.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "631",
+        "url": "https://www.runesdb.de/en/find/631",
+        "signum": "OE-GB-32"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "g",
+      "span": {
+        "start": 0,
+        "end": 1
+      },
+      "normalised": "g",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "hild",
+      "span": {
+        "start": 2,
+        "end": 6
+      },
+      "normalised": "hild",
+      "links": [
+        {
+          "entry": "ang/hild-1",
+          "kind": "compound",
+          "basis": "reviewed",
+          "status": "accepted",
+          "matched_form": "hild",
+          "why": "wurda read finds Hild, and RuneS translates with \"hild\"; no page lists these runes; accepted by the maintainer",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "631",
+              "signum": "OE-GB-32",
+              "url": "https://www.runesdb.de/en/find/631"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda read",
+              "version": "0.7.0"
+            }
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "diyþ",
+      "span": {
+        "start": 7,
+        "end": 12
+      },
+      "normalised": "diyþ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

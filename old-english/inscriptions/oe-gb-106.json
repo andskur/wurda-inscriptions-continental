@@ -1,0 +1,176 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-106",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-106",
+  "source_id": "696",
+  "source_url": "https://www.runesdb.de/en/find/696",
+  "other_signa": [
+    "WAW-4CA072"
+  ],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Billesley, copper alloy fragment",
+  "title_de": "Fragment einer Kupferlegierung von Billesley",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "copper alloy",
+    "material_en": "copper alloy",
+    "material_de": "Kupferlegierung",
+    "find_place": {
+      "place": "Billesley",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 52.208026,
+        "lon": -1.789885
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "850-1066",
+    "period": "anglo_saxon",
+    "year_from": 850,
+    "year_to": 1066,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "[...]ad^m^(o)[...]‖[...]r(l/e^)d[...][",
+    "ornamental": false,
+    "certain_rune_count": 5,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[...]ad^m^(o)[...]",
+            "cleaned": "[...]ad^m^(o)[...]",
+            "runes": "…ᚪᛞᛗ(ᚩ)…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 5
+              },
+              {
+                "kind": "uncertain",
+                "start": 10,
+                "end": 13
+              },
+              {
+                "kind": "lacuna",
+                "start": 13,
+                "end": 18
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[...]r(l/e^)d[...][",
+            "cleaned": "[...]r(l/e^)d[...][",
+            "runes": "…ᚱ(ᛚ/ᛖ)ᛞ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 5
+              },
+              {
+                "kind": "uncertain",
+                "start": 6,
+                "end": 12
+              },
+              {
+                "kind": "lacuna",
+                "start": 13,
+                "end": 18
+              },
+              {
+                "kind": "lacuna",
+                "start": 18,
+                "end": 19
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration: Portable Antiquities Scheme, Waxenberger.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "696",
+        "url": "https://www.runesdb.de/en/find/696",
+        "signum": "OE-GB-106"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "[...]ad^m^(o)[...]",
+      "span": {
+        "start": 0,
+        "end": 18
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 1,
+      "section": "B",
+      "raw": "[...]r(l/e^)d[...][",
+      "span": {
+        "start": 21,
+        "end": 40
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

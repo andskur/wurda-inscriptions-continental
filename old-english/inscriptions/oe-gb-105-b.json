@@ -1,0 +1,107 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-105-b",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-105",
+  "source_id": "700",
+  "source_url": "https://www.runesdb.de/en/find/700",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "London, Guildhall House, bone",
+  "title_de": "Knochen von London, Guildhall House",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "bone",
+    "material_en": "bone",
+    "material_de": "Knochen",
+    "find_place": {
+      "place": "London",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 51.50964,
+        "lon": -0.127513
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Museum of London",
+    "lost": false
+  },
+  "dating": {
+    "text": "1000-1100",
+    "period": "anglo_saxon",
+    "year_from": 1000,
+    "year_to": 1100,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "AELV{B/b}{R/r}HIIAELVBRH",
+    "ornamental": false,
+    "certain_rune_count": 0,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "AELV{B/b}{R/r}HIIAELVBRH",
+            "cleaned": "AELV{B/b}{R/r}HIIAELVBRH",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "contains_latin_letters",
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration: There are no diagnostic runes at all. B and R may be runic but they also could be in the Latin script. If they are runes, this inscription would be in scripta mixta.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "700",
+        "url": "https://www.runesdb.de/en/find/700",
+        "signum": "OE-GB-105"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "AELV{B/b}{R/r}HIIAELVBRH",
+      "span": {
+        "start": 0,
+        "end": 24
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

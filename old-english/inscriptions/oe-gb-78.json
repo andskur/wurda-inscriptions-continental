@@ -1,0 +1,246 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-78",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-78",
+  "source_id": "672",
+  "source_url": "https://www.runesdb.de/en/find/672",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Durham, St. Cuthbert's coffin",
+  "title_de": "St. Cuthberts Sarg von Durham",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "oak",
+    "material_en": "oak",
+    "material_de": "Eiche",
+    "find_place": {
+      "place": "Durham",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 54.77617,
+        "lon": -1.58522
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "698",
+    "period": "anglo_saxon",
+    "year_from": 698,
+    "year_to": 698,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "[..]xps|LUCAS|[.]ohann[.]s|m^ath[..]s|m^arcus",
+    "ornamental": false,
+    "certain_rune_count": 20,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[..]xps",
+            "cleaned": "[..]xps",
+            "runes": "…ᛉᛈᛋ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 4
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "LUCAS",
+            "cleaned": "LUCAS",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "contains_latin_letters",
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 2,
+            "text": "[.]ohann[.]s",
+            "cleaned": "[.]ohann[.]s",
+            "runes": "…ᚩᚻᚪᚾᚾ…ᛋ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "kind": "lacuna",
+                "start": 8,
+                "end": 11
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "text": "m^ath[..]s",
+            "cleaned": "m^ath[..]s",
+            "runes": "ᛗᚪᛏᚻ…ᛋ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 5,
+                "end": 9
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "text": "m^arcus",
+            "cleaned": "m^arcus",
+            "runes": "ᛗᚪᚱᚳᚢᛋ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Christus Johannes Matthäus Markus",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "672",
+        "url": "https://www.runesdb.de/en/find/672",
+        "signum": "OE-GB-78"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Christ John Matthew Marc",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "672",
+        "url": "https://www.runesdb.de/en/find/672",
+        "signum": "OE-GB-78"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Translation:Derolez (1981:21) observes that the nomen sacrum XPS is a partial Latinization of Greek \"XPS for XPICTOC\" and is rendered by the runes xps (∙P¯). According to Derolez the original Greek P (rho) was interpreted as a Latin P, and transcribed accordingly by a p-rune. Similarily, the Greek X was interpreted as a Latin X and transcribed by the 15th rune ∙ (no. 15) \"eolhs (eolhsecg?) or ilix\". Derolez points out that the reason \"why this rune came to be used for Latin x (or, for that matter, for a Greek χ remains as mysterious as is its name; but we have now at least good evidence for the equation X being more than a century older than our oldest manuscript evidence.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "672",
+        "url": "https://www.runesdb.de/en/find/672",
+        "signum": "OE-GB-78"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "[..]xps",
+      "span": {
+        "start": 0,
+        "end": 7
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "LUCAS",
+      "span": {
+        "start": 8,
+        "end": 13
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "[.]ohann[.]s",
+      "span": {
+        "start": 14,
+        "end": 26
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "m^ath[..]s",
+      "span": {
+        "start": 27,
+        "end": 37
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "m^arcus",
+      "span": {
+        "start": 38,
+        "end": 45
+      },
+      "normalised": "marcus",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

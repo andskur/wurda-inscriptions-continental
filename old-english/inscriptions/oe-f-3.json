@@ -1,0 +1,917 @@
+{
+  "format_version": 2,
+  "id": "oe-f-3",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-F-3",
+  "source_id": "603",
+  "source_url": "https://www.runesdb.de/en/find/603",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Auzon, casket",
+  "title_de": "Kästchen von Auzon",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "bone",
+    "material_en": "bone",
+    "material_de": "Knochen",
+    "find_place": {
+      "place": "Auzon",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 45.391667,
+        "lon": 3.373611
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "The British Museum+Museo Nazionale del Bargello",
+    "lost": false
+  },
+  "dating": {
+    "text": "700-750",
+    "period": "anglo_saxon",
+    "year_from": 700,
+    "year_to": 750,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "ægili‖fisc:flodu:ahofonferg|enberig|warþga:sricgrornþærheongreutgiswom|hronæsban‖mægi‖romwalusandreumwalustwœgen|gibroþær|afœddæhiæwyli[f]inromæcæstri:|oþlæunneg‖herfegtaþ|titusendgiuþeasu|HICFUGIANTHIERU(S/s)ALIM|afitatores‖dom‖gisl‖risci|bita|wudu‖herhossitaþonharmbergaægl[æc^a]|drigiþswa|hiriertæegisgræfsardensorga|ændsef^atorna",
+    "ornamental": false,
+    "certain_rune_count": 273,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ægili",
+            "cleaned": "ægili",
+            "runes": "ᚫᚷᛁᛚᛁ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "fisc:flodu:ahofonferg",
+            "cleaned": "fisc flodu ahofonferg",
+            "runes": "ᚠᛁᛋᚳ ᚠᛚᚩᛞᚢ ᚪᚻᚩᚠᚩᚾᚠᛖᚱᚷ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "enberig",
+            "cleaned": "enberig",
+            "runes": "ᛖᚾᛒᛖᚱᛁᚷ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 2,
+            "text": "warþga:sricgrornþærheongreutgiswom",
+            "cleaned": "warþga sricgrornþærheongreutgiswom",
+            "runes": "ᚹᚪᚱᚦᚷᚪ ᛋᚱᛁᚳᚷᚱᚩᚱᚾᚦᚫᚱᚻᛖᚩᚾᚷᚱᛖᚢᛏᚷᛁᛋᚹᚩᛗ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 3,
+            "text": "hronæsban",
+            "cleaned": "hronæsban",
+            "runes": "ᚻᚱᚩᚾᚫᛋᛒᚪᚾ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "mægi",
+            "cleaned": "mægi",
+            "runes": "ᛗᚫᚷᛁ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "romwalusandreumwalustwœgen",
+            "cleaned": "romwalusandreumwalustwœgen",
+            "runes": "ᚱᚩᛗᚹᚪᛚᚢᛋᚪᚾᛞᚱᛖᚢᛗᚹᚪᛚᚢᛋᛏᚹᛟᚷᛖᚾ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "gibroþær",
+            "cleaned": "gibroþær",
+            "runes": "ᚷᛁᛒᚱᚩᚦᚫᚱ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 2,
+            "text": "afœddæhiæwyli[f]inromæcæstri:",
+            "cleaned": "afœddæhiæwyli[f]inromæcæstri",
+            "runes": "ᚪᚠᛟᛞᛞᚫᚻᛁᚫᚹᚣᛚᛁ…ᛁᚾᚱᚩᛗᚫᚳᚫᛋᛏᚱᛁ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 16,
+                "end": 19
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "text": "oþlæunneg",
+            "cleaned": "oþlæunneg",
+            "runes": "ᚩᚦᛚᚫᚢᚾᚾᛖᚷ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "herfegtaþ",
+            "cleaned": "herfegtaþ",
+            "runes": "ᚻᛖᚱᚠᛖᚷᛏᚪᚦ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "titusendgiuþeasu",
+            "cleaned": "titusendgiuþeasu",
+            "runes": "ᛏᛁᛏᚢᛋᛖᚾᛞᚷᛁᚢᚦᛖᚪᛋᚢ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 2,
+            "text": "HICFUGIANTHIERU(S/s)ALIM",
+            "cleaned": "HICFUGIANTHIERU(S/s)ALIM",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "contains_latin_letters",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 15,
+                "end": 20
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "text": "afitatores",
+            "cleaned": "afitatores",
+            "runes": "ᚪᚠᛁᛏᚪᛏᚩᚱᛖᛋ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "dom",
+            "cleaned": "dom",
+            "runes": "ᛞᚩᛗ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      },
+      {
+        "label": "G",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "gisl",
+            "cleaned": "gisl",
+            "runes": "ᚷᛁᛋᛚ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      },
+      {
+        "label": "H",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "risci",
+            "cleaned": "risci",
+            "runes": "ᚱᛁᛋᚳᛁ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "bita",
+            "cleaned": "bita",
+            "runes": "ᛒᛁᛏᚪ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 2,
+            "text": "wudu",
+            "cleaned": "wudu",
+            "runes": "ᚹᚢᛞᚢ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      },
+      {
+        "label": "I",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "herhossitaþonharmbergaægl[æc^a]",
+            "cleaned": "herhossitaþonharmbergaægl[æc^a]",
+            "runes": "ᚻᛖᚱᚻᚩᛋᛋᛁᛏᚪᚦᚩᚾᚻᚪᚱᛗᛒᛖᚱᚷᚪᚫᚷᛚ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 27,
+                "end": 34
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "drigiþswa",
+            "cleaned": "drigiþswa",
+            "runes": "ᛞᚱᛁᚷᛁᚦᛋᚹᚪ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 2,
+            "text": "hiriertæegisgræfsardensorga",
+            "cleaned": "hiriertæegisgræfsardensorga",
+            "runes": "ᚻᛁᚱᛁᛖᚱᛏᚫᛖᚷᛁᛋᚷᚱᚫᚠᛋᚪᚱᛞᛖᚾᛋᚩᚱᚷᚪ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 3,
+            "text": "ændsef^atorna",
+            "cleaned": "ændsef^atorna",
+            "runes": "ᚫᚾᛞᛋᛖᚠᚪᛏᚩᚱᚾᚪ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Ægili ‖ The fish arose by means of the floods/high tide onto the cliff-bank/earth, Gās(t)rīc was sad, as (= when) he swam on to the sand (= aground). Whale's bone/s (bones = skeleton)‖magi‖ Romulus and Remus (were) two (twin) brothers - a she-wolf raised them - in the city of Rome far from the native land‖Here Titus and a Jew (= someone of the Jews) fight / here Titus and some Jews fight Here the/its inhabitants flee from Jerusalem‖Here/listen, the company preside/s over the harmful burial place/mound (always). The awesome opponent/ferocious fighter always performs/acts/endures. Anger has left. Ertæ assigned/decreed by means of the horse: distress, the grave of sorrows, and the sad mood.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "603",
+        "url": "https://www.runesdb.de/en/find/603",
+        "signum": "OE-F-3"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Fundort: Drei Seiten und der Deckel lassen sich zu einer Familie in Auzon, Haute Loire, Frankreich zurückverfolgen und von Sir Augustus Wollaston Franks an das Britische Museum gegeben. Die rechte Seite wurde in Florenz, Italien gefunden. Diese zwei Fundorte werden durch ein / differenziert. Aufbewahrung: Die rechte Seite wird im Museo Nazionale del Bargello aufbewahrt.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "603",
+        "url": "https://www.runesdb.de/en/find/603",
+        "signum": "OE-F-3"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Findspot: Three panels and the lid can be traced back to a family in Auzon, Haute Loire, France and were given to the British Museum by Sir Augustus Wollaston Franks (Page 1973:28). The right panel was found Florence, Italy. These two find spots are differentiated by a /. Place of storage: The right panel is stored in the Museo Nazionale del Bargello.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "603",
+        "url": "https://www.runesdb.de/en/find/603",
+        "signum": "OE-F-3"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "ægili",
+      "span": {
+        "start": 0,
+        "end": 6
+      },
+      "normalised": "ægili",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "B",
+      "raw": "fisc",
+      "span": {
+        "start": 9,
+        "end": 13
+      },
+      "normalised": "fisc",
+      "links": [
+        {
+          "entry": "ang/fisc-1",
+          "kind": "direct",
+          "basis": "sources_agree",
+          "status": "accepted",
+          "matched_form": "fisc",
+          "why": "Wiktionary lists these runes for fisċ, and RuneS translates with \"fish\"",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "603",
+              "signum": "OE-F-3",
+              "url": "https://www.runesdb.de/en/find/603"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ᚠᛁᛋᚳ",
+              "url": "https://en.wiktionary.org/wiki/ᚠᛁᛋᚳ",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-1",
+              "term": "ᚠᛁᛋᚳ",
+              "lang": "ang"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "B",
+      "raw": "flodu",
+      "span": {
+        "start": 14,
+        "end": 19
+      },
+      "normalised": "flodu",
+      "links": [
+        {
+          "entry": "ang/flod-1",
+          "kind": "direct",
+          "basis": "sources_agree",
+          "status": "accepted",
+          "matched_form": "flodu",
+          "why": "Wiktionary lists these runes for flōd, and RuneS translates with \"tide\"",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "603",
+              "signum": "OE-F-3",
+              "url": "https://www.runesdb.de/en/find/603"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ᚠᛚᚩᛞᚢ",
+              "url": "https://en.wiktionary.org/wiki/ᚠᛚᚩᛞᚢ",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-1",
+              "term": "ᚠᛚᚩᛞᚢ",
+              "lang": "ang"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "B",
+      "raw": "ahofonferg",
+      "span": {
+        "start": 20,
+        "end": 30
+      },
+      "normalised": "ahofonferg",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 4,
+      "section": "B",
+      "raw": "enberig",
+      "span": {
+        "start": 31,
+        "end": 38
+      },
+      "normalised": "enberig",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 5,
+      "section": "B",
+      "raw": "warþga",
+      "span": {
+        "start": 39,
+        "end": 46
+      },
+      "normalised": "warþga",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 6,
+      "section": "B",
+      "raw": "sricgrornþærheongreutgiswom",
+      "span": {
+        "start": 47,
+        "end": 76
+      },
+      "normalised": "sricgrornþærheongreutgiswom",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 7,
+      "section": "B",
+      "raw": "hronæsban",
+      "span": {
+        "start": 77,
+        "end": 87
+      },
+      "normalised": "hronæsban",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 8,
+      "section": "C",
+      "raw": "mægi",
+      "span": {
+        "start": 90,
+        "end": 95
+      },
+      "normalised": "mægi",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 9,
+      "section": "D",
+      "raw": "romwalusandreumwalustwœgen",
+      "span": {
+        "start": 98,
+        "end": 125
+      },
+      "normalised": "romwalusandreumwalustwœgen",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 10,
+      "section": "D",
+      "raw": "gibroþær",
+      "span": {
+        "start": 126,
+        "end": 136
+      },
+      "normalised": "gibroþær",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 11,
+      "section": "D",
+      "raw": "afœddæhiæwyli[f]inromæcæstri",
+      "span": {
+        "start": 137,
+        "end": 170
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 12,
+      "section": "D",
+      "raw": "oþlæunneg",
+      "span": {
+        "start": 172,
+        "end": 183
+      },
+      "normalised": "oþlæunneg",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 13,
+      "section": "E",
+      "raw": "herfegtaþ",
+      "span": {
+        "start": 186,
+        "end": 196
+      },
+      "normalised": "herfegtaþ",
+      "links": [
+        {
+          "entry": "ang/her-1",
+          "kind": "compound",
+          "basis": "reviewed",
+          "status": "accepted",
+          "matched_form": "herfegtaþ",
+          "why": "ᚻᛖᚱ (hēr) stands inside a longer run of runes, and RuneS translates with \"here\"; accepted by the maintainer",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "603",
+              "signum": "OE-F-3",
+              "url": "https://www.runesdb.de/en/find/603"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ᚻᛖᚱ",
+              "url": "https://en.wiktionary.org/wiki/ᚻᛖᚱ",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-1",
+              "term": "ᚻᛖᚱ",
+              "lang": "ang"
+            }
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 14,
+      "section": "E",
+      "raw": "titusendgiuþeasu",
+      "span": {
+        "start": 197,
+        "end": 214
+      },
+      "normalised": "titusendgiuþeasu",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 15,
+      "section": "E",
+      "raw": "HICFUGIANTHIERU(S/s)ALIM",
+      "span": {
+        "start": 215,
+        "end": 239
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    },
+    {
+      "index": 16,
+      "section": "E",
+      "raw": "afitatores",
+      "span": {
+        "start": 240,
+        "end": 250
+      },
+      "normalised": "afitatores",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 17,
+      "section": "F",
+      "raw": "dom",
+      "span": {
+        "start": 253,
+        "end": 256
+      },
+      "normalised": "dom",
+      "links": [
+        {
+          "entry": "ang/dom-2",
+          "kind": "direct",
+          "basis": "reviewed",
+          "status": "accepted",
+          "matched_form": "dom",
+          "why": "Wiktionary lists these runes for dōm, but the RuneS translation does not show the meaning; accepted by the maintainer",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "603",
+              "signum": "OE-F-3",
+              "url": "https://www.runesdb.de/en/find/603"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ᛞᚩᛗ",
+              "url": "https://en.wiktionary.org/wiki/ᛞᚩᛗ",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-1",
+              "term": "ᛞᚩᛗ",
+              "lang": "ang"
+            }
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 18,
+      "section": "G",
+      "raw": "gisl",
+      "span": {
+        "start": 259,
+        "end": 263
+      },
+      "normalised": "gisl",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 19,
+      "section": "H",
+      "raw": "risci",
+      "span": {
+        "start": 266,
+        "end": 271
+      },
+      "normalised": "risci",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 20,
+      "section": "H",
+      "raw": "bita",
+      "span": {
+        "start": 272,
+        "end": 276
+      },
+      "normalised": "bita",
+      "links": [
+        {
+          "entry": "ang/bita-1",
+          "kind": "direct",
+          "basis": "reviewed",
+          "status": "accepted",
+          "matched_form": "bita",
+          "why": "Wiktionary lists these runes for bita, but the RuneS translation does not show the meaning; accepted by the maintainer",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "603",
+              "signum": "OE-F-3",
+              "url": "https://www.runesdb.de/en/find/603"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ᛒᛁᛏᚪ",
+              "url": "https://en.wiktionary.org/wiki/ᛒᛁᛏᚪ",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-1",
+              "term": "ᛒᛁᛏᚪ",
+              "lang": "ang"
+            }
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 21,
+      "section": "H",
+      "raw": "wudu",
+      "span": {
+        "start": 277,
+        "end": 281
+      },
+      "normalised": "wudu",
+      "links": [
+        {
+          "entry": "ang/wudu-1",
+          "kind": "direct",
+          "basis": "reviewed",
+          "status": "accepted",
+          "matched_form": "wudu",
+          "why": "Wiktionary lists these runes for wudu, but the RuneS translation does not show the meaning; accepted by the maintainer",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "603",
+              "signum": "OE-F-3",
+              "url": "https://www.runesdb.de/en/find/603"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ᚹᚢᛞᚢ",
+              "url": "https://en.wiktionary.org/wiki/ᚹᚢᛞᚢ",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-1",
+              "term": "ᚹᚢᛞᚢ",
+              "lang": "ang"
+            }
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 22,
+      "section": "I",
+      "raw": "herhossitaþonharmbergaægl[æc^a]",
+      "span": {
+        "start": 284,
+        "end": 318
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 23,
+      "section": "I",
+      "raw": "drigiþswa",
+      "span": {
+        "start": 319,
+        "end": 329
+      },
+      "normalised": "drigiþswa",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 24,
+      "section": "I",
+      "raw": "hiriertæegisgræfsardensorga",
+      "span": {
+        "start": 330,
+        "end": 359
+      },
+      "normalised": "hiriertæegisgræfsardensorga",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 25,
+      "section": "I",
+      "raw": "ændsef^atorna",
+      "span": {
+        "start": 360,
+        "end": 374
+      },
+      "normalised": "ændsefatorna",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

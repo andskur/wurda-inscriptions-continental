@@ -1,0 +1,142 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-99",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-99",
+  "source_id": "691",
+  "source_url": "https://www.runesdb.de/en/find/691",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Baconsthorpe, clip",
+  "title_de": "Halter von Baconsthorpe",
+  "object": {
+    "type": "tool/implement",
+    "object_type_en": "tool/implement",
+    "object_type_de": "Werkzeug/Gerät",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "copper alloy",
+    "material_en": "copper alloy",
+    "material_de": "Kupferlegierung",
+    "find_place": {
+      "place": "Baconsthorpe",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 52.891117,
+        "lon": 1.153331
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Norwich Castle Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "700-800",
+    "period": "anglo_saxon",
+    "year_from": 700,
+    "year_to": 800,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "redᴇseþecuinnebᴇ(æ/þ/æ^þ)uþasrunᴇawr[.]t",
+    "ornamental": false,
+    "certain_rune_count": 25,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "redᴇseþecuinnebᴇ(æ/þ/æ^þ)uþasrunᴇawr[.]t",
+            "cleaned": "redᴇseþecuinnebᴇ(æ/þ/æ^þ)uþasrunᴇawr[.]t",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "letter_without_rune",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 21,
+                "end": 34
+              },
+              {
+                "kind": "lacuna",
+                "start": 48,
+                "end": 51
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Lies wer vermag - Bēaw ritzte diese Runen",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "691",
+        "url": "https://www.runesdb.de/en/find/691",
+        "signum": "OE-GB-99"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Read whoso may – Bēaw inscribed these runes",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "691",
+        "url": "https://www.runesdb.de/en/find/691",
+        "signum": "OE-GB-99"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration: The new rune E could be “[ǝ] or a phoneme converging on [ǝ]” (Hines 2011, 289–290). Mercian Second Fronting may have produced such a vowel: the change from æ > e must have brought about an intermediary stage /ε/, which was clearly different from the inherited e. (Waxenberger 2012, 192) Different parsings and interpretations are given by Waxenberger (2012, 181): 1. Rēdę se þe cuinne Bę{æ/æ^þ}u þās rūnę āwrāt Bęæw Bęæ^þu ‘Read (subj.), whoever may be able to’ – ‘Bęæw (Class. OE Bēaw; masc. personal name) inscribed these runes’ or ‘Read, whoever may be able to’ – ‘Bęæ^þu (Class. OE Beadu; fem. personal name) inscribed these runes’ 2. Rēd se þe cuinne B_{æ/æ^þ}u þās rūna wrāt 'Read (imp.), whoever may be able to Bæw/Bæþu inscribed these rune(s).' 3. Rēd se þeċ uinne (= winne) – Bæw/Bæ^þu þās rūna wrāt Read, whoever may obtain you – Bęæw/Bę^æþu engraved these runes’ 4. Rēdę, se þeċ uinne (= ynne) – Bęæw/Bęæ^þu þās rūnę āwrāt ‘Read, whoever may grant you – Bæw/Bæ^þu engraved these runes’ For a further possibility of parsing see Bammesberger 2012, 3 with a translation. Translation: Translated by Hines (2011, 289-290).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "691",
+        "url": "https://www.runesdb.de/en/find/691",
+        "signum": "OE-GB-99"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "redᴇseþecuinnebᴇ(æ/þ/æ^þ)uþasrunᴇawr[.]t",
+      "span": {
+        "start": 0,
+        "end": 52
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

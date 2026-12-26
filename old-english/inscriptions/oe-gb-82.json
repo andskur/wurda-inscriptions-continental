@@ -1,0 +1,277 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-82",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-82",
+  "source_id": "676",
+  "source_url": "https://www.runesdb.de/en/find/676",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Thornhill, stone 3",
+  "title_de": "Stein 3 von Thornhill",
+  "object": {
+    "type": "stone",
+    "object_type_en": "stone",
+    "object_type_de": "Stein",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "sandstone",
+    "material_en": "sandstone",
+    "material_de": "Sandstein",
+    "find_place": {
+      "place": "Thornhill",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.665615,
+        "lon": -1.617719
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "750-900",
+    "period": "anglo_saxon",
+    "year_from": 750,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "?ᴊilsuiþ:arærde:æft[.]|berhtsuiþe:bekun|onbergigebid^da(þ)|(þær:saule)[",
+    "ornamental": false,
+    "certain_rune_count": 45,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "?ᴊilsuiþ:arærde:æft[.]",
+            "cleaned": "?ᴊilsuiþ arærde æft[.]",
+            "runes": "…ᛡᛁᛚᛋᚢᛁᚦ ᚪᚱᚫᚱᛞᛖ ᚫᚠᛏ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 1
+              },
+              {
+                "kind": "lacuna",
+                "start": 24,
+                "end": 27
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "berhtsuiþe:bekun",
+            "cleaned": "berhtsuiþe bekun",
+            "runes": "ᛒᛖᚱᚻᛏᛋᚢᛁᚦᛖ ᛒᛖᛣᚢᚾ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 2,
+            "text": "onbergigebid^da(þ)",
+            "cleaned": "onbergigebid^da(þ)",
+            "runes": "ᚩᚾᛒᛖᚱᚷᛁᚷᛖᛒᛁᛞᛞᚪ(ᚦ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 15,
+                "end": 19
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "text": "(þær:saule)[",
+            "cleaned": "(þær saule)[",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 13
+              },
+              {
+                "kind": "lacuna",
+                "start": 13,
+                "end": 14
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Gilswith raised for Berhtswith – a monument/memorial on a mound/hill; pray for the soul.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "676",
+        "url": "https://www.runesdb.de/en/find/676",
+        "signum": "OE-GB-82"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Present location: The stones shown in whole or in part may be seen in the Savile Chapel of St Michael and All Angels Church, Thornhill, Dewsbury, West Yorkshire, UK. The Churchwardens would be very prepared to facilitate personal viewings and may be contacted via https://www.thornhillparishchurch.org.uk/ContactUs.htm",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "676",
+        "url": "https://www.runesdb.de/en/find/676",
+        "signum": "OE-GB-82"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "?ᴊilsuiþ",
+      "span": {
+        "start": 0,
+        "end": 11
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "arærde",
+      "span": {
+        "start": 12,
+        "end": 19
+      },
+      "normalised": "arærde",
+      "links": [
+        {
+          "entry": "ang/araeran-1",
+          "kind": "direct",
+          "basis": "reviewed",
+          "status": "accepted",
+          "matched_form": "arærde",
+          "why": "wurda read finds ārǣran, and RuneS translates with \"raise\"; no page lists these runes; accepted by the maintainer",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "676",
+              "signum": "OE-GB-82",
+              "url": "https://www.runesdb.de/en/find/676"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda read",
+              "version": "0.7.0"
+            }
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "æft[.]",
+      "span": {
+        "start": 20,
+        "end": 27
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "berhtsuiþe",
+      "span": {
+        "start": 28,
+        "end": 39
+      },
+      "normalised": "berhtsuiþe",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "bekun",
+      "span": {
+        "start": 40,
+        "end": 45
+      },
+      "normalised": "bekun",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "onbergigebid^da(þ)",
+      "span": {
+        "start": 46,
+        "end": 65
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "(þær:saule)[",
+      "span": {
+        "start": 66,
+        "end": 80
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

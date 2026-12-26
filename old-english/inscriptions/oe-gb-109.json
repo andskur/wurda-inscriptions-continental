@@ -1,0 +1,185 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-109",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-109",
+  "source_id": "734",
+  "source_url": "https://www.runesdb.de/en/find/734",
+  "other_signa": [
+    "NMS-63179C"
+  ],
+  "region_label": "Old English finds (OE)",
+  "title_en": "near Fakenham, lead plaque",
+  "title_de": "Bleiplatte von near Fakenham",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "lead",
+    "material_en": "lead",
+    "material_de": "Blei",
+    "find_place": {
+      "place": "near Fakenham",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 52.835136,
+        "lon": 0.848974
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "750-1100",
+    "period": "anglo_saxon",
+    "year_from": 750,
+    "year_to": 1100,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "de^adisdw|erg",
+    "ornamental": false,
+    "certain_rune_count": 10,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "de^adisdw",
+            "cleaned": "de^adisdw",
+            "runes": "ᛞᛠᛞᛁᛋᛞᚹ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "erg",
+            "cleaned": "erg",
+            "runes": "ᛖᚱᚷ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Dead is the dwarf",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "734",
+        "url": "https://www.runesdb.de/en/find/734",
+        "signum": "OE-GB-109"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Nach der Autopsie an den Finder zurückgegeben.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "734",
+        "url": "https://www.runesdb.de/en/find/734",
+        "signum": "OE-GB-109"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration: According to John Hines and Gaby Waxenberger (https://finds.org.uk/database/artefacts/record/id/751600). Returned to finder after autopsy.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "734",
+        "url": "https://www.runesdb.de/en/find/734",
+        "signum": "OE-GB-109"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "de^adisdw",
+      "span": {
+        "start": 0,
+        "end": 9
+      },
+      "normalised": "dêadisdw",
+      "links": [
+        {
+          "entry": "ang/dead-1",
+          "kind": "compound",
+          "basis": "reviewed",
+          "status": "accepted",
+          "matched_form": "dêadisdw",
+          "why": "ᛞᛠᛞ (dēad) stands inside a longer run of runes, and RuneS translates with \"dead\"; accepted by the maintainer",
+          "sources": [
+            {
+              "kind": "runesdb",
+              "database": "RunesDB.de find data",
+              "runes_id": "734",
+              "signum": "OE-GB-109",
+              "url": "https://www.runesdb.de/en/find/734"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ᛞᛠᛞ",
+              "url": "https://en.wiktionary.org/wiki/ᛞᛠᛞ",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-1",
+              "term": "ᛞᛠᛞ",
+              "lang": "ang"
+            }
+          ],
+          "by": "maintainer",
+          "date": "2026-12-25"
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "erg",
+      "span": {
+        "start": 10,
+        "end": 13
+      },
+      "normalised": "erg",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

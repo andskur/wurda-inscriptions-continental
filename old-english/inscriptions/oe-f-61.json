@@ -1,0 +1,188 @@
+{
+  "format_version": 2,
+  "id": "oe-f-61",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-F-61",
+  "source_id": "724",
+  "source_url": "https://www.runesdb.de/en/find/724",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Mortain, casket",
+  "title_de": "Kästchen von Mortain",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "copper",
+    "material_en": "copper",
+    "material_de": "Kupfer",
+    "find_place": {
+      "place": "Mortain",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 48.648541,
+        "lon": -0.941746
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "700-900",
+    "period": "anglo_saxon",
+    "year_from": 700,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "?goodhelpe:æadan|þiiosneciismeelgewar|ahtæ‖SCSMIHISCSGAB",
+    "ornamental": false,
+    "certain_rune_count": 38,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "?goodhelpe:æadan",
+            "cleaned": "?goodhelpe æadan",
+            "runes": "…ᚷᚩᚩᛞᚻᛖᛚᛈᛖ ᚫᚪᛞᚪᚾ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 1
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "þiiosneciismeelgewar",
+            "cleaned": "þiiosneciismeelgewar",
+            "runes": "ᚦᛁᛁᚩᛋᚾᛖᚳᛁᛁᛋᛗᛖᛖᛚᚷᛖᚹᚪᚱ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 2,
+            "text": "ahtæ",
+            "cleaned": "ahtæ",
+            "runes": "ᚪᚻᛏᚫ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "SCSMIHISCSGAB",
+            "cleaned": "SCSMIHISCSGAB",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "contains_latin_letters",
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "?goodhelpe",
+      "span": {
+        "start": 0,
+        "end": 10
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "æadan",
+      "span": {
+        "start": 11,
+        "end": 17
+      },
+      "normalised": "æadan",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "þiiosneciismeelgewar",
+      "span": {
+        "start": 18,
+        "end": 39
+      },
+      "normalised": "þiiosneciismeelgewar",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "ahtæ",
+      "span": {
+        "start": 40,
+        "end": 45
+      },
+      "normalised": "ahtæ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 4,
+      "section": "B",
+      "raw": "SCSMIHISCSGAB",
+      "span": {
+        "start": 48,
+        "end": 61
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

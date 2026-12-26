@@ -1,0 +1,119 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-28",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-28",
+  "source_id": "627",
+  "source_url": "https://www.runesdb.de/en/find/627",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Gayton Thorpe, whorl",
+  "title_de": "Wirtel von Gayton Thorpe",
+  "object": {
+    "type": "tool/implement",
+    "object_type_en": "tool/implement",
+    "object_type_de": "Werkzeug/Gerät",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "lead",
+    "material_en": "lead",
+    "material_de": "Blei",
+    "find_place": {
+      "place": "Gayton Thorpe",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 52.735924,
+        "lon": 0.58236
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "unknown",
+    "period": "anglo_saxon",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "sud",
+    "ornamental": false,
+    "certain_rune_count": 3,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "sud",
+            "cleaned": "sud",
+            "runes": "ᛋᚢᛞ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Datierung: Das Objekt wurde bisher noch nicht datiert.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "627",
+        "url": "https://www.runesdb.de/en/find/627",
+        "signum": "OE-GB-28"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Dating: The object has not been dated yet.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "627",
+        "url": "https://www.runesdb.de/en/find/627",
+        "signum": "OE-GB-28"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "sud",
+      "span": {
+        "start": 0,
+        "end": 3
+      },
+      "normalised": "sud",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

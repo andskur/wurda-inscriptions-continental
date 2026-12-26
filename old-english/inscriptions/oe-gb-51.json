@@ -1,0 +1,130 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-51",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-51",
+  "source_id": "650",
+  "source_url": "https://www.runesdb.de/en/find/650",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "London, Thames, ring",
+  "title_de": "Ring von London, Thames",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "brass",
+    "material_en": "brass",
+    "material_de": "Messing",
+    "find_place": {
+      "place": "London",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 51.510656,
+        "lon": -0.092844
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Museum of London",
+    "lost": false
+  },
+  "dating": {
+    "text": "unknown",
+    "period": "anglo_saxon",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "[..]fuþniine[…]",
+    "ornamental": false,
+    "certain_rune_count": 8,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[..]fuþniine[…]",
+            "cleaned": "[..]fuþniine[…]",
+            "runes": "…ᚠᚢᚦᚾᛁᛁᚾᛖ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 4
+              },
+              {
+                "kind": "lacuna",
+                "start": 13,
+                "end": 18
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Inschriftcharakter: fuþ- wird auch als Anfang einer fuþorc-Reihe aufgefasst.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "650",
+        "url": "https://www.runesdb.de/en/find/650",
+        "signum": "OE-GB-51"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Dating: Gosling (1991:191) calls it \"impossible to date this ring closely'', because \"the spoil being machined out at the time was very mixed and included deposits from much earlier foreshores.'' Page (1999:36) comments: \"It has yet to be dated.\" Character of inscription: fuþ- has been seen as a possible part of a fuþorc inscription.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "650",
+        "url": "https://www.runesdb.de/en/find/650",
+        "signum": "OE-GB-51"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "[..]fuþniine[…]",
+      "span": {
+        "start": 0,
+        "end": 18
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

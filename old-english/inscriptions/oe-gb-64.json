@@ -1,0 +1,236 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-64",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-64",
+  "source_id": "661",
+  "source_url": "https://www.runesdb.de/en/find/661",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Orpington, sundial",
+  "title_de": "Sonnenuhr von Orpington",
+  "object": {
+    "type": "tool/implement",
+    "object_type_en": "tool/implement",
+    "object_type_de": "Werkzeug/Gerät",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "limestone",
+    "material_en": "limestone",
+    "material_de": "Kalkstein",
+    "find_place": {
+      "place": "Orpington",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 51.376145,
+        "lon": 0.094091
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "950-1100",
+    "period": "anglo_saxon",
+    "year_from": 950,
+    "year_to": 1100,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "æ|œ|o|ECTE?AN?HEALDAN?IECÐD?AND?ESECANCANHV?|OR[......]VM",
+    "ornamental": false,
+    "certain_rune_count": 3,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "æ",
+            "cleaned": "æ",
+            "runes": "ᚫ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "œ",
+            "cleaned": "œ",
+            "runes": "ᛟ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 2,
+            "text": "o",
+            "cleaned": "o",
+            "runes": "ᚩ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 3,
+            "text": "ECTE?AN?HEALDAN?IECÐD?AND?ESECANCANHV?",
+            "cleaned": "ECTE?AN?HEALDAN?IECÐD?AND?ESECANCANHV?",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "contains_latin_letters",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 4,
+                "end": 5
+              },
+              {
+                "kind": "unreadable",
+                "start": 7,
+                "end": 8
+              },
+              {
+                "kind": "unreadable",
+                "start": 15,
+                "end": 16
+              },
+              {
+                "kind": "unreadable",
+                "start": 22,
+                "end": 23
+              },
+              {
+                "kind": "unreadable",
+                "start": 26,
+                "end": 27
+              },
+              {
+                "kind": "unreadable",
+                "start": 38,
+                "end": 39
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "text": "OR[......]VM",
+            "cleaned": "OR[......]VM",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "contains_latin_letters",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 2,
+                "end": 10
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Dating: Page (1973:140) points out that the Orpington stone had spent little time out of doors, but could hardly do its job as a sundial under cover; so we can deduce that the dial was taken down not long after its erection. This would put it late in the Anglo-Saxon period (as, tentatively, the nature of its Roman text also does), at a time when both language and architecture were about to change profoundly.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "661",
+        "url": "https://www.runesdb.de/en/find/661",
+        "signum": "OE-GB-64"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "æ",
+      "span": {
+        "start": 0,
+        "end": 2
+      },
+      "normalised": "æ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "œ",
+      "span": {
+        "start": 3,
+        "end": 5
+      },
+      "normalised": "œ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "o",
+      "span": {
+        "start": 6,
+        "end": 7
+      },
+      "normalised": "o",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "ECTE?AN?HEALDAN?IECÐD?AND?ESECANCANHV?",
+      "span": {
+        "start": 8,
+        "end": 47
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "OR[......]VM",
+      "span": {
+        "start": 48,
+        "end": 60
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

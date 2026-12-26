@@ -32,11 +32,12 @@ def check_schema(
         errors.append(f"{path}: {loc}: {err.message}")
 
 
-def validate_repo(root: pathlib.Path = ROOT) -> list[str]:
+def validate_repo(root: pathlib.Path = ROOT, schemas: pathlib.Path | None = None) -> list[str]:
+    """Validate one corpus; `schemas` is the schema folder when the corpus has none of its own."""
     errors: list[str] = []
 
-    reviewers_schema = load_validator(root / "schemas" / "reviewers.schema.json")
-    inscription_schema = load_validator(root / "schemas" / "inscription.schema.json")
+    reviewers_schema = load_validator((schemas or root / "schemas") / "reviewers.schema.json")
+    inscription_schema = load_validator((schemas or root / "schemas") / "inscription.schema.json")
 
     reviewers_path = root / "reviewers.yaml"
     reviewers_data = yaml.safe_load(reviewers_path.read_text(encoding="utf-8"))
@@ -183,13 +184,17 @@ def validate_repo(root: pathlib.Path = ROOT) -> list[str]:
 
 
 def main() -> int:
-    errors = validate_repo(ROOT)
+    corpora = [ROOT, ROOT / "old-english"]
+    errors = [err for corpus in corpora for err in validate_repo(corpus, ROOT / "schemas")]
     if errors:
         for err in errors:
             print(f"ERROR: {err}", file=sys.stderr)
         return 1
-    count = len(list((ROOT / "inscriptions").glob("*.json")))
-    print(f"Validated reviewers.yaml, config/source.json, and {count} inscription file(s).")
+    counts = [len(list((corpus / "inscriptions").glob("*.json"))) for corpus in corpora]
+    print(
+        f"Validated reviewers.yaml, config/source.json, and {counts[0]} inscription file(s), "
+        f"and the same for {counts[1]} Old English find(s)."
+    )
     return 0
 
 

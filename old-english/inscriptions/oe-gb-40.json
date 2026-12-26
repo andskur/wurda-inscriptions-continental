@@ -1,0 +1,162 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-40",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-40",
+  "source_id": "639",
+  "source_url": "https://www.runesdb.de/en/find/639",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Leek, stone",
+  "title_de": "Stein von Leek",
+  "object": {
+    "type": "stone",
+    "object_type_en": "stone",
+    "object_type_de": "Stein",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "sandstone",
+    "material_en": "sandstone",
+    "material_de": "Sandstein",
+    "find_place": {
+      "place": "Leek",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.109852,
+        "lon": -2.023454
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "800-900",
+    "period": "anglo_saxon",
+    "year_from": 800,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "][.]isa|][.](s/w)[…]",
+    "ornamental": false,
+    "certain_rune_count": 3,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "][.]isa",
+            "cleaned": "][.]isa",
+            "runes": "…ᛁᛋᚪ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 1
+              },
+              {
+                "kind": "lacuna",
+                "start": 1,
+                "end": 4
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "][.](s/w)[…]",
+            "cleaned": "][.](s/w)[…]",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 1
+              },
+              {
+                "kind": "lacuna",
+                "start": 1,
+                "end": 4
+              },
+              {
+                "kind": "uncertain",
+                "start": 4,
+                "end": 9
+              },
+              {
+                "kind": "lacuna",
+                "start": 9,
+                "end": 14
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Find year: Mitchell (1994:LEEK1): Salvaged from the churchyard 1855 Flowers (1999:25): 1959 Measurements: ca. 195 cm; height of runic panel: ca. 23.7 cm; width of runic panel: ca. 16.5 cm [Waxenberger: autopsy 1996]. Object type: \"The three pieces of the Leek cross-shaft, now stuck together again, stand to the south of the church, in the yard where they lay until they were rescued in 1885.\" (Page 1999: 130).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "639",
+        "url": "https://www.runesdb.de/en/find/639",
+        "signum": "OE-GB-40"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "][.]isa",
+      "span": {
+        "start": 0,
+        "end": 7
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "][.](s/w)[…]",
+      "span": {
+        "start": 8,
+        "end": 22
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

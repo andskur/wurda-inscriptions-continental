@@ -1,0 +1,140 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-70",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-70",
+  "source_id": "664",
+  "source_url": "https://www.runesdb.de/en/find/664",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Sandwich, stone",
+  "title_de": "Stein von Sandwich",
+  "object": {
+    "type": "stone",
+    "object_type_en": "stone",
+    "object_type_de": "Stein",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "sandstone",
+    "material_en": "sandstone",
+    "material_de": "Sandstein",
+    "find_place": {
+      "place": "Sandwich",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 51.27467,
+        "lon": 1.337366
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Canterbury Museums and Galleries",
+    "lost": false
+  },
+  "dating": {
+    "text": "unknown",
+    "period": "anglo_saxon",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "[.]æ[.]æ(b/r)u[.]",
+    "ornamental": false,
+    "certain_rune_count": 3,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[.]æ[.]æ(b/r)u[.]",
+            "cleaned": "[.]æ[.]æ(b/r)u[.]",
+            "runes": "…ᚫ…ᚫ(ᛒ/ᚱ)ᚢ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "kind": "lacuna",
+                "start": 5,
+                "end": 8
+              },
+              {
+                "kind": "uncertain",
+                "start": 10,
+                "end": 15
+              },
+              {
+                "kind": "lacuna",
+                "start": 16,
+                "end": 19
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Runenreihe: Die Runen gehören möglicherweise bereits zur altenglischen Runenreihe.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "664",
+        "url": "https://www.runesdb.de/en/find/664",
+        "signum": "OE-GB-70"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Rune row: The runes may already belong to the OE rune row. Translation: rāhæbul 'roebuck' or 'roe bull' masc. PN [Odenstedt 1991a:57; 1992:247]. Dating: The dates given are uncertain and include \"probably as old as the sixth century'' [Odenstedt 1990:12], ca. 650 [Odenstedt 1990:60; Flowers 1999:36], \"650?\" [Odenstedt 1991a:55 following Page 1973:28,146], and up to the \"early 7th century?\" [Mitchell 1994:s.v. San1]. Since the intervocalic -h- is preserved, Dickins (1938:85) is of the opinion that the inscription \"can scarcely be later than about 680\", moreover, he does not exclude the possibility that it could be earlier. Hines (1998:191) rightly argues against a linguistic dating on the grounds of intervocalic -h- since the text is first and foremost \"far from certain\" and secondly it cannot be excluded that the sequence records a Continental name in which -h- could have survived much longer than in OE. For the occurrence of a single-barred h \"a date no later than the seventh century\" could be accepted according to Hines. Object type: \"Stephens thought it heathen on quite inadquate grounds, for the inscirption remains uninterpreted and almost unread, and the sotne'sshape is unparalleled and so undated.\" (Page 1999: 28) \"...a mysterious stone, now practically illegible, which labourers dug up in a field...\" (Page 1999: 131)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "664",
+        "url": "https://www.runesdb.de/en/find/664",
+        "signum": "OE-GB-70"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "[.]æ[.]æ(b/r)u[.]",
+      "span": {
+        "start": 0,
+        "end": 19
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

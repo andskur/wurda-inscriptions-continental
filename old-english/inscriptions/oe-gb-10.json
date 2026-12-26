@@ -1,0 +1,160 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-10",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-10",
+  "source_id": "610",
+  "source_url": "https://www.runesdb.de/en/find/610",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Brandon, pin",
+  "title_de": "Anstecknadel von Brandon",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "Brandon",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 52.4474,
+        "lon": 0.6241
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "775-825",
+    "period": "anglo_saxon",
+    "year_from": 775,
+    "year_to": 825,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "fuþorcᴊwhnij|ïpxs[...]",
+    "ornamental": false,
+    "certain_rune_count": 16,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "fuþorcᴊwhnij",
+            "cleaned": "fuþorcᴊwhnij",
+            "runes": "ᚠᚢᚦᚩᚱᚳᛡᚹᚻᚾᛁᛄ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "ïpxs[...]",
+            "cleaned": "ïpxs[...]",
+            "runes": "ᛇᛈᛉᛋ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 5,
+                "end": 10
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "fuþorcjwhnij|ïpxs[...]",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "610",
+        "url": "https://www.runesdb.de/en/find/610",
+        "signum": "OE-GB-10"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "fuþorcjwhn ...",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "610",
+        "url": "https://www.runesdb.de/en/find/610",
+        "signum": "OE-GB-10"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Carrier: The head is pierced with a small hole at one edge, indicating that the pin must have come from a linked pair or even a triple set [Parsons 1991:8; Webster 1991:82] Character of inscription: The inscription consists of the first 16 letters of the fuþorc with the exception that in position no. 7 the star-rune is used instead of regular rune giefu. Parsons (1991:9) notes that the i (no. 11) has \"an arm to its right, presumably a slip and perhaps a partial dittograph of the n.\"",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "610",
+        "url": "https://www.runesdb.de/en/find/610",
+        "signum": "OE-GB-10"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "fuþorcᴊwhnij",
+      "span": {
+        "start": 0,
+        "end": 15
+      },
+      "normalised": "fuþorcjwhnij",
+      "links": [],
+      "unlinked_reason": "futhark_row"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "ïpxs[...]",
+      "span": {
+        "start": 16,
+        "end": 26
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-15",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-15",
+  "source_id": "615",
+  "source_url": "https://www.runesdb.de/en/find/615",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Carisbrooke, mount",
+  "title_de": "Beschlag von Carisbrooke",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "copper alloy",
+    "material_en": "copper alloy",
+    "material_de": "Kupferlegierung",
+    "find_place": {
+      "place": "Carisbrooke",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 50.691599,
+        "lon": -1.311731
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "The British Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "775-825",
+    "period": "anglo_saxon",
+    "year_from": 775,
+    "year_to": 825,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "]næt[..]gæ(r/u)æw(lu)ot(æ)[.]di",
+    "ornamental": false,
+    "certain_rune_count": 11,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "]næt[..]gæ(r/u)æw(lu)ot(æ)[.]di",
+            "cleaned": "]næt[..]gæ(r/u)æw(lu)ot(æ)[.]di",
+            "runes": "…ᚾᚫᛏ…ᚷᚫ(ᚱ/ᚢ)ᚫᚹ(ᛚᚢ)ᚩᛏ(ᚫ)…ᛞᛁ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 1
+              },
+              {
+                "kind": "lacuna",
+                "start": 5,
+                "end": 9
+              },
+              {
+                "kind": "uncertain",
+                "start": 12,
+                "end": 17
+              },
+              {
+                "kind": "uncertain",
+                "start": 20,
+                "end": 24
+              },
+              {
+                "kind": "uncertain",
+                "start": 26,
+                "end": 30
+              },
+              {
+                "kind": "lacuna",
+                "start": 30,
+                "end": 33
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "]næt[..]gæ(r/u)æw(lu)ot(æ)[.]di",
+      "span": {
+        "start": 0,
+        "end": 35
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-115",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-115",
+  "source_id": "828",
+  "source_url": "https://www.runesdb.de/en/find/828",
+  "other_signa": [
+    "DUR-B62S57"
+  ],
+  "region_label": "Old English finds (OE)",
+  "title_en": "East Ord, cross",
+  "title_de": "Kreuz von East Ord",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "gold alloy",
+    "material_en": "gold alloy",
+    "material_de": "Goldlegierung",
+    "find_place": {
+      "place": "East Ord",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": null,
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "700-900",
+    "period": "anglo_saxon",
+    "year_from": 700,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "??ead^ruf?",
+    "ornamental": false,
+    "certain_rune_count": 6,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "??ead^ruf?",
+            "cleaned": "??ead^ruf?",
+            "runes": "…ᛖᚪᛞᚱᚢᚠ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 1
+              },
+              {
+                "kind": "unreadable",
+                "start": 1,
+                "end": 2
+              },
+              {
+                "kind": "unreadable",
+                "start": 9,
+                "end": 10
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "?PN",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "828",
+        "url": "https://www.runesdb.de/en/find/828",
+        "signum": "OE-GB-115"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Übersetzung: s. Interpretation von J. Hines in PAS (finds.org.uk)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "828",
+        "url": "https://www.runesdb.de/en/find/828",
+        "signum": "OE-GB-115"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Translation: see interpretation by J. Hines on PAS (finds.org.uk)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "828",
+        "url": "https://www.runesdb.de/en/find/828",
+        "signum": "OE-GB-115"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "??ead^ruf?",
+      "span": {
+        "start": 0,
+        "end": 10
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

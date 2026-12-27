@@ -1,0 +1,109 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-116",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-116",
+  "source_id": "827",
+  "source_url": "https://www.runesdb.de/en/find/827",
+  "other_signa": [
+    "BUC-337D72"
+  ],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Wolverton, box",
+  "title_de": "Schachtel von Wolverton",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "copper alloy",
+    "material_en": "copper alloy",
+    "material_de": "Kupferlegierung",
+    "find_place": {
+      "place": "Wolverton",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": null,
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "675-725",
+    "period": "anglo_saxon",
+    "year_from": 675,
+    "year_to": 725,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "?mbug[??]t[???]",
+    "ornamental": false,
+    "certain_rune_count": 5,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "?mbug[??]t[???]",
+            "cleaned": "?mbug[??]t[???]",
+            "runes": "…ᛗᛒᚢᚷ…ᛏ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 1
+              },
+              {
+                "kind": "lacuna",
+                "start": 5,
+                "end": 9
+              },
+              {
+                "kind": "lacuna",
+                "start": 10,
+                "end": 15
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "?mbug[??]t[???]",
+      "span": {
+        "start": 0,
+        "end": 15
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

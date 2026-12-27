@@ -1,0 +1,299 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-72",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-72",
+  "source_id": "666",
+  "source_url": "https://www.runesdb.de/en/find/666",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Scotterthorpe, lead fragment",
+  "title_de": "Bleifragment von Scotterthorpe",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "lead",
+    "material_en": "lead",
+    "material_de": "Blei",
+    "find_place": {
+      "place": "Scotterthorpe",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.507226,
+        "lon": -0.680657
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "unknown",
+    "period": "anglo_saxon",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "]a(l/i)uitet[|][.]a(u/c)it[…][‖][..]ar[.]l?(u/c)?s(a)|][..](t)d(n)sle[",
+    "ornamental": false,
+    "certain_rune_count": 17,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "]a(l/i)uitet[",
+            "cleaned": "]a(l/i)uitet[",
+            "runes": "…ᚪ(ᛚ/ᛁ)ᚢᛁᛏᛖᛏ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 1
+              },
+              {
+                "kind": "uncertain",
+                "start": 2,
+                "end": 7
+              },
+              {
+                "kind": "lacuna",
+                "start": 12,
+                "end": 13
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "][.]a(u/c)it[…][",
+            "cleaned": "][.]a(u/c)it[…][",
+            "runes": "…ᚪ(ᚢ/ᚳ)ᛁᛏ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 1
+              },
+              {
+                "kind": "lacuna",
+                "start": 1,
+                "end": 4
+              },
+              {
+                "kind": "uncertain",
+                "start": 5,
+                "end": 10
+              },
+              {
+                "kind": "lacuna",
+                "start": 12,
+                "end": 17
+              },
+              {
+                "kind": "lacuna",
+                "start": 17,
+                "end": 18
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "][..]ar[.]l?(u/c)?s(a)",
+            "cleaned": "][..]ar[.]l?(u/c)?s(a)",
+            "runes": "…ᚪᚱ…ᛚ…(ᚢ/ᚳ)…ᛋ(ᚪ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 1
+              },
+              {
+                "kind": "lacuna",
+                "start": 1,
+                "end": 5
+              },
+              {
+                "kind": "lacuna",
+                "start": 7,
+                "end": 10
+              },
+              {
+                "kind": "unreadable",
+                "start": 11,
+                "end": 12
+              },
+              {
+                "kind": "uncertain",
+                "start": 12,
+                "end": 17
+              },
+              {
+                "kind": "unreadable",
+                "start": 17,
+                "end": 18
+              },
+              {
+                "kind": "uncertain",
+                "start": 19,
+                "end": 22
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "][..](t)d(n)sle[",
+            "cleaned": "][..](t)d(n)sle[",
+            "runes": "…(ᛏ)ᛞ(ᚾ)ᛋᛚᛖ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 1
+              },
+              {
+                "kind": "lacuna",
+                "start": 1,
+                "end": 5
+              },
+              {
+                "kind": "uncertain",
+                "start": 5,
+                "end": 8
+              },
+              {
+                "kind": "uncertain",
+                "start": 9,
+                "end": 12
+              },
+              {
+                "kind": "lacuna",
+                "start": 15,
+                "end": 16
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Datierung: Das Objekt wurde bisher noch nicht datiert.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "666",
+        "url": "https://www.runesdb.de/en/find/666",
+        "signum": "OE-GB-72"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Dating: the object has not been dated yet.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "666",
+        "url": "https://www.runesdb.de/en/find/666",
+        "signum": "OE-GB-72"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "]a(l/i)uitet[",
+      "span": {
+        "start": 0,
+        "end": 13
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "][.]a(u/c)it[…][",
+      "span": {
+        "start": 14,
+        "end": 32
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 2,
+      "section": "B",
+      "raw": "][..]ar[.]l?(u/c)?s(a)",
+      "span": {
+        "start": 35,
+        "end": 57
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 3,
+      "section": "B",
+      "raw": "][..](t)d(n)sle[",
+      "span": {
+        "start": 58,
+        "end": 74
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

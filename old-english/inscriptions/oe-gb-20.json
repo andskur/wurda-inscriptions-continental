@@ -1,0 +1,152 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-20",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-20",
+  "source_id": "620",
+  "source_url": "https://www.runesdb.de/en/find/620",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Collingham, stone",
+  "title_de": "Stein von Collingham",
+  "object": {
+    "type": "stone",
+    "object_type_en": "stone",
+    "object_type_de": "Stein",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "sandstone",
+    "material_en": "sandstone",
+    "material_de": "Sandstein",
+    "find_place": {
+      "place": "Collingham",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.908431,
+        "lon": -1.409964
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "650-900",
+    "period": "anglo_saxon",
+    "year_from": 650,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "[...]|[..](swiþi)[…]",
+    "ornamental": false,
+    "certain_rune_count": 0,
+    "certainty_note": "No runes are read with certainty in the source.",
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[...]",
+            "cleaned": "[...]",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "[..](swiþi)[…]",
+            "cleaned": "[..](swiþi)[…]",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 4
+              },
+              {
+                "kind": "uncertain",
+                "start": 4,
+                "end": 12
+              },
+              {
+                "kind": "lacuna",
+                "start": 12,
+                "end": 17
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Translation: The extremely uncertain text, both in the past and today cannot justify a category Expanded single-name memorial formula consisting of æfter + name. Waxenberger (forthcoming). Object type: \"...the Collingham stone is in two pieces now rejoined...The lower one, which bears the runes, was found in 1841 beneath the ground and near the foundation of the church. At any early date it was complemented by the addition of bits of another cross, or perhaps even of two other crosses, and made into the curious composite structure that appears in early drawings and photographs...We do not know when the correct top piece replaced the errant ones, but certrainly by 1912 the two bits had been reunited\" (Page 1999: 131) Material: Email from Jennifer Tempest, Collingham, 19 02 2017 regarding Collingham Stone: Millstone grit is the name given to any of a number of coarse - grained sandstones of the Carboniferous age which occur in northern England. Its name comes from earlier times as a source of mill stones used in watermills. So it is more than likely it has been imported from another area in Yorkshire.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "620",
+        "url": "https://www.runesdb.de/en/find/620",
+        "signum": "OE-GB-20"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "[...]",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "[..](swiþi)[…]",
+      "span": {
+        "start": 6,
+        "end": 23
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-5",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-5",
+  "source_id": "605",
+  "source_url": "https://www.runesdb.de/en/find/605",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Bewcastle, cross",
+  "title_de": "Kreuz von Bewcastle",
+  "object": {
+    "type": "stone",
+    "object_type_en": "stone",
+    "object_type_de": "Stein",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "sandstone",
+    "material_en": "sandstone",
+    "material_de": "Sandstein",
+    "find_place": {
+      "place": "Bewcastle",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 55.06306,
+        "lon": -2.68261
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "700-800",
+    "period": "anglo_saxon",
+    "year_from": 700,
+    "year_to": 800,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "kynibur(u)G",
+    "ornamental": false,
+    "certain_rune_count": 8,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "kynibur(u)G",
+            "cleaned": "kynibur(u)G",
+            "runes": "ᛣᚣᚾᛁᛒᚢᚱ(ᚢ)ᚸ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 7,
+                "end": 10
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Cyneburg",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "605",
+        "url": "https://www.runesdb.de/en/find/605",
+        "signum": "OE-GB-5"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Objekttyp: \"The cross-head is lost...The shaft, which survives more or less intact, is a single block of stone...\" (Page 1999: 144).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "605",
+        "url": "https://www.runesdb.de/en/find/605",
+        "signum": "OE-GB-5"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Object type: \"The cross-head is lost...The shaft, which survives more or less intact, is a single block of stone...\" (Page 1999: 144). Translation: OE fem. personal name.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "605",
+        "url": "https://www.runesdb.de/en/find/605",
+        "signum": "OE-GB-5"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "kynibur(u)G",
+      "span": {
+        "start": 0,
+        "end": 11
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

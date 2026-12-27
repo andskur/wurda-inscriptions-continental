@@ -1,0 +1,113 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-92",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-92",
+  "source_id": "686",
+  "source_url": "https://www.runesdb.de/en/find/686",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Whitby, disc",
+  "title_de": "Scheibe von Whitby",
+  "object": {
+    "type": "tool/implement",
+    "object_type_en": "tool/implement",
+    "object_type_de": "Werkzeug/Gerät",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "jet",
+    "material_en": "jet",
+    "material_de": "Gagat",
+    "find_place": {
+      "place": "Whitby",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 54.486495,
+        "lon": -0.613316
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "The British Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "700-900",
+    "period": "anglo_saxon",
+    "year_from": 700,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "ue(u/l)",
+    "ornamental": false,
+    "certain_rune_count": 2,
+    "certainty_note": "Only 2 runes are read with certainty in the source.",
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ue(u/l)",
+            "cleaned": "ue(u/l)",
+            "runes": "ᚢᛖ(ᚢ/ᛚ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 2,
+                "end": 7
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Dating: The dates provided are uncertain: it could be the 8th cent. [Mitchell 1994:s.v. WhiDi1] or the 9th cent. [Flowers 1999:45]. The accompanying text in the British Museum has 7th-8th cent. Looijenga (1997:170; 2003:291) comments: \"no date\". Translation: According to Page (1973:171f., 1999:170) the sequence may represent an OE name element: uer Wær- or leu for Leo[f]; for Page the \"most likely\" interpretation of the sequence is an \"owner's mark or name\".",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "686",
+        "url": "https://www.runesdb.de/en/find/686",
+        "signum": "OE-GB-92"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "ue(u/l)",
+      "span": {
+        "start": 0,
+        "end": 7
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

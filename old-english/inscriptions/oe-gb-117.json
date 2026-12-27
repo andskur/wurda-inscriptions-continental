@@ -1,0 +1,154 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-117",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-117",
+  "source_id": "845",
+  "source_url": "https://www.runesdb.de/en/find/845",
+  "other_signa": [
+    "SF-DC39C5",
+    "EKE 019"
+  ],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Eyke, pendant",
+  "title_de": "Anhänger von Eyke",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "copper alloy",
+    "material_en": "copper alloy",
+    "material_de": "Kupferlegierung",
+    "find_place": {
+      "place": "Eyke",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": null,
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "750-850",
+    "period": "anglo_saxon",
+    "year_from": 750,
+    "year_to": 850,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "budhe͜^ardsebilh|e͜^ardiŋþisᴊæwarhtt",
+    "ornamental": false,
+    "certain_rune_count": 29,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "budhe͜^ardsebilh",
+            "cleaned": "budhe͜^ardsebilh",
+            "runes": "ᛒᚢᛞᚻᛠᚱᛞᛋᛖᛒᛁᛚᚻ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 1,
+            "text": "e͜^ardiŋþisᴊæwarhtt",
+            "cleaned": "e͜^ardiŋþisᴊæwarhtt",
+            "runes": "ᛠᚱᛞᛁᛝᚦᛁᛋᛡᚫᚹᚪᚱᚻᛏᛏ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Budheard the Bilhearding made this.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "845",
+        "url": "https://www.runesdb.de/en/find/845",
+        "signum": "OE-GB-117"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Alle Informationen von der Website des Portable Antiquities Scheme (Finds.org).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "845",
+        "url": "https://www.runesdb.de/en/find/845",
+        "signum": "OE-GB-117"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Information from the Website of Portable Antiquities Scheme (Finds.org.uk).and Hines (2024). Transliteration: Modified from Hines (2024).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "845",
+        "url": "https://www.runesdb.de/en/find/845",
+        "signum": "OE-GB-117"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "budhe͜^ardsebilh",
+      "span": {
+        "start": 0,
+        "end": 17
+      },
+      "normalised": "budhêardsebilh",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "e͜^ardiŋþisᴊæwarhtt",
+      "span": {
+        "start": 18,
+        "end": 43
+      },
+      "normalised": "êardiŋþisjæwarhtt",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-8",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-8",
+  "source_id": "608",
+  "source_url": "https://www.runesdb.de/en/find/608",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Bramham Moor, ring",
+  "title_de": "Ring von Bramham Moor",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "gold",
+    "material_en": "gold",
+    "material_de": "Gold",
+    "find_place": {
+      "place": "Bramham Moor",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.816063,
+        "lon": -1.253985
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Nationalmuseet",
+    "lost": false
+  },
+  "dating": {
+    "text": "800-900",
+    "period": "anglo_saxon",
+    "year_from": 800,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "ærkriuflt?kriuriþon?glæstæpon^tol?",
+    "ornamental": false,
+    "certain_rune_count": 30,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ærkriuflt?kriuriþon?glæstæpon^tol?",
+            "cleaned": "ærkriuflt?kriuriþon?glæstæpon^tol?",
+            "runes": "ᚫᚱᛣᚱᛁᚢᚠᛚᛏ…ᛣᚱᛁᚢᚱᛁᚦᚩᚾ…ᚷᛚᚫᛋᛏᚫᛈᚩᚾᛏᚩᛚ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 10,
+                "end": 11
+              },
+              {
+                "kind": "unreadable",
+                "start": 21,
+                "end": 22
+              },
+              {
+                "kind": "unreadable",
+                "start": 37,
+                "end": 38
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "ærkriuflt?kriuriþon?glæstæpon^tol?",
+      "span": {
+        "start": 0,
+        "end": 38
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

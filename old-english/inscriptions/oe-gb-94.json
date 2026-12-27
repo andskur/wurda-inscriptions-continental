@@ -1,0 +1,158 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-94",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-94",
+  "source_id": "688",
+  "source_url": "https://www.runesdb.de/en/find/688",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Whithorn, stone 2",
+  "title_de": "Stein 2 von Whithorn",
+  "object": {
+    "type": "stone",
+    "object_type_en": "stone",
+    "object_type_de": "Stein",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "sandstone",
+    "material_en": "sandstone",
+    "material_de": "Sandstein",
+    "find_place": {
+      "place": "Whithorn",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 54.734995,
+        "lon": -4.414862
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Whithorn Priory and Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "600-1100",
+    "period": "anglo_saxon",
+    "year_from": 600,
+    "year_to": 1100,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(l/b)Þ|r(i)hwi|tu[…]",
+    "ornamental": false,
+    "certain_rune_count": 6,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(l/b)Þ",
+            "cleaned": "(l/b)Þ",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "contains_latin_letters",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "r(i)hwi",
+            "cleaned": "r(i)hwi",
+            "runes": "ᚱ(ᛁ)ᚻᚹᛁ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 1,
+                "end": 4
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "tu[…]",
+            "cleaned": "tu[…]",
+            "runes": "ᛏᚢ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 2,
+                "end": 7
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(l/b)Þ",
+      "span": {
+        "start": 0,
+        "end": 7
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "r(i)hwi",
+      "span": {
+        "start": 8,
+        "end": 15
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "tu[…]",
+      "span": {
+        "start": 16,
+        "end": 23
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

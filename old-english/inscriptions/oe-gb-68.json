@@ -1,0 +1,145 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-68",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-68",
+  "source_id": "729",
+  "source_url": "https://www.runesdb.de/en/find/729",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Roma, bronze fragment",
+  "title_de": "Bronzefragment von Roma",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "bronze",
+    "material_en": "bronze",
+    "material_de": "Bronze",
+    "find_place": {
+      "place": "Roma",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 41.883333,
+        "lon": 12.483333
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "David and Alfred Smart Museum of Art",
+    "lost": false
+  },
+  "dating": {
+    "text": "unknown",
+    "period": "anglo_saxon",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "ab(s/c)d(æ/E/F)æ:ædæ(s/c)lmnœp(s/c)rZtu(x)",
+    "ornamental": false,
+    "certain_rune_count": 0,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ab(s/c)d(æ/E/F)æ:ædæ(s/c)lmnœp(s/c)rZtu(x)",
+            "cleaned": "ab(s/c)d(æ/E/F)æ ædæ(s/c)lmnœp(s/c)rZtu(x)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "contains_latin_letters",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 2,
+                "end": 7
+              },
+              {
+                "kind": "uncertain",
+                "start": 8,
+                "end": 16
+              },
+              {
+                "kind": "uncertain",
+                "start": 24,
+                "end": 29
+              },
+              {
+                "kind": "uncertain",
+                "start": 35,
+                "end": 40
+              },
+              {
+                "kind": "uncertain",
+                "start": 44,
+                "end": 47
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Find spot: According to Buck (1919:219) the piece was bought in Rome \"some years'' prior to 1919 by his friend the American classic Clifford H. Moore who turned it over to Buck for \"examination and publication of the inscription.'' - no clear provenance. Inscription: Rune nr. 20 is the old Besenrune, which can have the sound value [ks] for Latin {x}.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "729",
+        "url": "https://www.runesdb.de/en/find/729",
+        "signum": "OE-GB-68"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "ab(s/c)d(æ/E/F)æ",
+      "span": {
+        "start": 0,
+        "end": 18
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "ædæ(s/c)lmnœp(s/c)rZtu(x)",
+      "span": {
+        "start": 19,
+        "end": 47
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

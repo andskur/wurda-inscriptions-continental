@@ -1,0 +1,119 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-58",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-58",
+  "source_id": "657",
+  "source_url": "https://www.runesdb.de/en/find/657",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Monkwearmouth, stone 1",
+  "title_de": "Stein 1 von Monkwearmouth",
+  "object": {
+    "type": "stone",
+    "object_type_en": "stone",
+    "object_type_de": "Stein",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "sandstone",
+    "material_en": "sandstone",
+    "material_de": "Sandstein",
+    "find_place": {
+      "place": "Monkwearmouth",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 54.916262,
+        "lon": -1.386522
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "The British Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "900-1100",
+    "period": "anglo_saxon",
+    "year_from": 900,
+    "year_to": 1100,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "tidfirþ",
+    "ornamental": false,
+    "certain_rune_count": 7,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "tidfirþ",
+            "cleaned": "tidfirþ",
+            "runes": "ᛏᛁᛞᚠᛁᚱᚦ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Tidfirþ",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "657",
+        "url": "https://www.runesdb.de/en/find/657",
+        "signum": "OE-GB-58"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Tidfirþ",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "657",
+        "url": "https://www.runesdb.de/en/find/657",
+        "signum": "OE-GB-58"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "tidfirþ",
+      "span": {
+        "start": 0,
+        "end": 8
+      },
+      "normalised": "tidfirþ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

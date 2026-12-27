@@ -1,0 +1,349 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-26",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-26",
+  "source_id": "626",
+  "source_url": "https://www.runesdb.de/en/find/626",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Falstone, stone",
+  "title_de": "Stein von Falstone",
+  "object": {
+    "type": "stone",
+    "object_type_en": "stone",
+    "object_type_de": "Stein",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "sandstone",
+    "material_en": "sandstone",
+    "material_de": "Sandstein",
+    "find_place": {
+      "place": "Falstone",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 55.180765,
+        "lon": -2.434622
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Great North Museum: Hancock",
+    "lost": false
+  },
+  "dating": {
+    "text": "700-900",
+    "period": "anglo_saxon",
+    "year_from": 700,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "[.]æftæ[…]|[..]becun[.]f[…]|gebidædþe[.]saule‖[….]{ITA[…]AEFT[.]R|HROETHBERHT[.]|BECUNAEF[…]|EOMAEƷEBIDAEDDERSAULE}",
+    "ornamental": false,
+    "certain_rune_count": 24,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[.]æftæ[…]",
+            "cleaned": "[.]æftæ[…]",
+            "runes": "…ᚫᚠᛏᚫ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "kind": "lacuna",
+                "start": 9,
+                "end": 14
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "[..]becun[.]f[…]",
+            "cleaned": "[..]becun[.]f[…]",
+            "runes": "…ᛒᛖᚳᚢᚾ…ᚠ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 4
+              },
+              {
+                "kind": "lacuna",
+                "start": 9,
+                "end": 12
+              },
+              {
+                "kind": "lacuna",
+                "start": 13,
+                "end": 18
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "gebidædþe[.]saule",
+            "cleaned": "gebidædþe[.]saule",
+            "runes": "ᚷᛖᛒᛁᛞᚫᛞᚦᛖ…ᛋᚪᚢᛚᛖ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 11,
+                "end": 14
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[….]{ITA[…]AEFT[.]R",
+            "cleaned": "[….]{ITA[…]AEFT[.]R",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "contains_latin_letters",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 6
+              },
+              {
+                "kind": "lacuna",
+                "start": 10,
+                "end": 15
+              },
+              {
+                "kind": "lacuna",
+                "start": 19,
+                "end": 22
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "HROETHBERHT[.]",
+            "cleaned": "HROETHBERHT[.]",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "contains_latin_letters",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 11,
+                "end": 14
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "BECUNAEF[…]",
+            "cleaned": "BECUNAEF[…]",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "contains_latin_letters",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 8,
+                "end": 13
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "text": "EOMAEƷEBIDAEDDERSAULE}",
+            "cleaned": "EOMAEƷEBIDAEDDERSAULE}",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "contains_latin_letters",
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "[N.N. errichtete] ein Monument nach Hroethberht, nach seinem Onkel. Bete für seine Seele.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "626",
+        "url": "https://www.runesdb.de/en/find/626",
+        "signum": "OE-GB-26"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "[NN set up] a monument after Hroethberht after his uncle. Pray for his soul.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "626",
+        "url": "https://www.runesdb.de/en/find/626",
+        "signum": "OE-GB-26"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Übersetzung: Düwel 2008:73.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "626",
+        "url": "https://www.runesdb.de/en/find/626",
+        "signum": "OE-GB-26"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Translation: Page 1999:142.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "626",
+        "url": "https://www.runesdb.de/en/find/626",
+        "signum": "OE-GB-26"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "[.]æftæ[…]",
+      "span": {
+        "start": 0,
+        "end": 14
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "[..]becun[.]f[…]",
+      "span": {
+        "start": 15,
+        "end": 33
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "gebidædþe[.]saule",
+      "span": {
+        "start": 34,
+        "end": 53
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 3,
+      "section": "B",
+      "raw": "[….]{ITA[…]AEFT[.]R",
+      "span": {
+        "start": 56,
+        "end": 79
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    },
+    {
+      "index": 4,
+      "section": "B",
+      "raw": "HROETHBERHT[.]",
+      "span": {
+        "start": 80,
+        "end": 94
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    },
+    {
+      "index": 5,
+      "section": "B",
+      "raw": "BECUNAEF[…]",
+      "span": {
+        "start": 95,
+        "end": 108
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    },
+    {
+      "index": 6,
+      "section": "B",
+      "raw": "EOMAEƷEBIDAEDDERSAULE}",
+      "span": {
+        "start": 109,
+        "end": 132
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

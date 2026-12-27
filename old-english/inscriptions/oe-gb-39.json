@@ -1,0 +1,139 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-39",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-39",
+  "source_id": "638",
+  "source_url": "https://www.runesdb.de/en/find/638",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Leeds, stone",
+  "title_de": "Stein von Leeds",
+  "object": {
+    "type": "stone",
+    "object_type_en": "stone",
+    "object_type_de": "Stein",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "sandstone",
+    "material_en": "sandstone",
+    "material_de": "Sandstein",
+    "find_place": {
+      "place": "Leeds",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.801842,
+        "lon": -1.548955
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "650-900",
+    "period": "anglo_saxon",
+    "year_from": 650,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "cun[.][|onla(f)[",
+    "ornamental": false,
+    "certain_rune_count": 7,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "cun[.][",
+            "cleaned": "cun[.][",
+            "runes": "ᚳᚢᚾ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 3,
+                "end": 6
+              },
+              {
+                "kind": "lacuna",
+                "start": 6,
+                "end": 7
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "onla(f)[",
+            "cleaned": "onla(f)[",
+            "runes": "ᚩᚾᛚᚪ(ᚠ)…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 4,
+                "end": 7
+              },
+              {
+                "kind": "lacuna",
+                "start": 7,
+                "end": 8
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "cun[.][",
+      "span": {
+        "start": 0,
+        "end": 7
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "onla(f)[",
+      "span": {
+        "start": 8,
+        "end": 16
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

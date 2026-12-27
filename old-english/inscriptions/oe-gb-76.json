@@ -1,0 +1,145 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-76",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-76",
+  "source_id": "670",
+  "source_url": "https://www.runesdb.de/en/find/670",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Southampton, bone 2",
+  "title_de": "Knochen 2 von Southampton",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "bone",
+    "material_en": "bone",
+    "material_de": "Knochen",
+    "find_place": {
+      "place": "Southampton",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 50.910203,
+        "lon": -1.404535
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "800-900",
+    "period": "anglo_saxon",
+    "year_from": 800,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "d^(p)(l)(l^n)?[",
+    "ornamental": false,
+    "certain_rune_count": 1,
+    "certainty_note": "Only 1 rune is read with certainty in the source.",
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "d^(p)(l)(l^n)?[",
+            "cleaned": "d^(p)(l)(l^n)?[",
+            "runes": "ᛞ(ᛈ)(ᛚ)(ᛚᚾ)…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 2,
+                "end": 5
+              },
+              {
+                "kind": "uncertain",
+                "start": 5,
+                "end": 8
+              },
+              {
+                "kind": "uncertain",
+                "start": 8,
+                "end": 13
+              },
+              {
+                "kind": "unreadable",
+                "start": 13,
+                "end": 14
+              },
+              {
+                "kind": "lacuna",
+                "start": 14,
+                "end": 15
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Transliteration: Page (1999:160)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "670",
+        "url": "https://www.runesdb.de/en/find/670",
+        "signum": "OE-GB-76"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration: Page (1999:160)",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "670",
+        "url": "https://www.runesdb.de/en/find/670",
+        "signum": "OE-GB-76"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "d^(p)(l)(l^n)?[",
+      "span": {
+        "start": 0,
+        "end": 15
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

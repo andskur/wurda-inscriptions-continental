@@ -8,9 +8,16 @@ Humanities in Lower Saxony, CC BY-SA 4.0:
 This repository is separate from `andskur/wurda-inscriptions` (Rundata 3.1,
 ODbL 1.0 / DbCL 1.0). Nothing is copied between the two corpora.
 
+The folder `old-english/` holds a second corpus from the same source: 93 finds
+with Old English runic inscriptions, among them the Franks Casket, the Ruthwell
+cross and the Thames sax. It has its own pack. See
+[old-english/reports/import.md](old-english/reports/import.md),
+[old-english/reports/links.md](old-english/reports/links.md) and
+[old-english/docs/normalisation.md](old-english/docs/normalisation.md).
+
 ## Licences
 
-- Data (`inscriptions/`, `reports/`, `docs/`): CC BY-SA 4.0 (`LICENSE`).
+- Data (`inscriptions/`, `old-english/`, `reports/`, `docs/`): CC BY-SA 4.0 (`LICENSE`).
 - Scripts (`scripts/`): MPL-2.0 (`LICENSE-MPL-2.0`).
 
 See [ATTRIBUTION.md](ATTRIBUTION.md), [reports/import.md](reports/import.md),

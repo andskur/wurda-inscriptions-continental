@@ -1,0 +1,193 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-4",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-4",
+  "source_id": "604",
+  "source_url": "https://www.runesdb.de/en/find/604",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Bakewell, stone",
+  "title_de": "Stein von Bakewell",
+  "object": {
+    "type": "stone",
+    "object_type_en": "stone",
+    "object_type_de": "Stein",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "sandstone",
+    "material_en": "sandstone",
+    "material_de": "Sandstein",
+    "find_place": {
+      "place": "Bakewell",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.215446,
+        "lon": -1.67614
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Weston Park Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "650-900",
+    "period": "anglo_saxon",
+    "year_from": 650,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "[…]p[…]|(he)l(g)[",
+    "ornamental": false,
+    "certain_rune_count": 2,
+    "certainty_note": "Only 2 runes are read with certainty in the source.",
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[…]p[…]",
+            "cleaned": "[…]p[…]",
+            "runes": "…ᛈ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 5
+              },
+              {
+                "kind": "lacuna",
+                "start": 6,
+                "end": 11
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "(he)l(g)[",
+            "cleaned": "(he)l(g)[",
+            "runes": "(ᚻᛖ)ᛚ(ᚷ)…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 4
+              },
+              {
+                "kind": "uncertain",
+                "start": 5,
+                "end": 8
+              },
+              {
+                "kind": "lacuna",
+                "start": 8,
+                "end": 9
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Helgi/Helga",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "604",
+        "url": "https://www.runesdb.de/en/find/604",
+        "signum": "OE-GB-4"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Helgi/Helga",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "604",
+        "url": "https://www.runesdb.de/en/find/604",
+        "signum": "OE-GB-4"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Transliteration: Die Lesung ist zweifelhaft: Rune 1 ist möglicherweise kein \"h\" sondern vielleicht ein \"a\" und Rune 2 sieht nicht aus wie ein \"e\".",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "604",
+        "url": "https://www.runesdb.de/en/find/604",
+        "signum": "OE-GB-4"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration: The reading is doubtful: rune no. 1 may not be an \"h\" but also an \"a\" and rune no. 2 does not look like an \"e\".",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "604",
+        "url": "https://www.runesdb.de/en/find/604",
+        "signum": "OE-GB-4"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "[…]p[…]",
+      "span": {
+        "start": 0,
+        "end": 11
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "(he)l(g)[",
+      "span": {
+        "start": 12,
+        "end": 21
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

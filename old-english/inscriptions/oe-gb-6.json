@@ -1,0 +1,196 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-6",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-6",
+  "source_id": "606",
+  "source_url": "https://www.runesdb.de/en/find/606",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Blythburgh, writing tablet",
+  "title_de": "Schreibtäfelchen von Blythburgh",
+  "object": {
+    "type": "tool/implement",
+    "object_type_en": "tool/implement",
+    "object_type_de": "Werkzeug/Gerät",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "bone",
+    "material_en": "bone",
+    "material_de": "Knochen",
+    "find_place": {
+      "place": "Blythburgh",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 52.322008,
+        "lon": 1.598485
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "The British Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "700-800",
+    "period": "anglo_saxon",
+    "year_from": 700,
+    "year_to": 800,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "o(n/g/c)uat|þ|mkæsu(n/g)(t/u)|m[.]mæmæm[.](m/d)",
+    "ornamental": false,
+    "certain_rune_count": 16,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "o(n/g/c)uat",
+            "cleaned": "o(n/g/c)uat",
+            "runes": "ᚩ(ᚾ/ᚷ/ᚳ)ᚢᚪᛏ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 1,
+                "end": 8
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "þ",
+            "cleaned": "þ",
+            "runes": "ᚦ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 2,
+            "text": "mkæsu(n/g)(t/u)",
+            "cleaned": "mkæsu(n/g)(t/u)",
+            "runes": "ᛗᛣᚫᛋᚢ(ᚾ/ᚷ)(ᛏ/ᚢ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 6,
+                "end": 11
+              },
+              {
+                "kind": "uncertain",
+                "start": 11,
+                "end": 16
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "text": "m[.]mæmæm[.](m/d)",
+            "cleaned": "m[.]mæmæm[.](m/d)",
+            "runes": "ᛗ…ᛗᚫᛗᚫᛗ…(ᛗ/ᛞ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 1,
+                "end": 4
+              },
+              {
+                "kind": "lacuna",
+                "start": 11,
+                "end": 14
+              },
+              {
+                "kind": "uncertain",
+                "start": 14,
+                "end": 19
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "o(n/g/c)uat",
+      "span": {
+        "start": 0,
+        "end": 11
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "þ",
+      "span": {
+        "start": 12,
+        "end": 14
+      },
+      "normalised": "þ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "mkæsu(n/g)(t/u)",
+      "span": {
+        "start": 15,
+        "end": 31
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "m[.]mæmæm[.](m/d)",
+      "span": {
+        "start": 32,
+        "end": 51
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-65",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-65",
+  "source_id": "662",
+  "source_url": "https://www.runesdb.de/en/find/662",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Overchurch, stone",
+  "title_de": "Stein von Overchurch",
+  "object": {
+    "type": "stone",
+    "object_type_en": "stone",
+    "object_type_de": "Stein",
+    "material_type": null,
+    "material_type_en": null,
+    "material": null,
+    "material_en": null,
+    "material_de": null,
+    "find_place": {
+      "place": "Overchurch",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.3908,
+        "lon": -3.112843
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Williamson Art Gallery & Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "650-800",
+    "period": "anglo_saxon",
+    "year_from": 650,
+    "year_to": 800,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "folcæarærdonbec[|](b)iddaþfoteæþelmu(n)[",
+    "ornamental": false,
+    "certain_rune_count": 30,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "folcæarærdonbec[",
+            "cleaned": "folcæarærdonbec[",
+            "runes": "ᚠᚩᛚᚳᚫᚪᚱᚫᚱᛞᚩᚾᛒᛖᚳ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 17,
+                "end": 18
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "](b)iddaþfoteæþelmu(n)[",
+            "cleaned": "](b)iddaþfoteæþelmu(n)[",
+            "runes": "…(ᛒ)ᛁᛞᛞᚪᚦᚠᚩᛏᛖᚫᚦᛖᛚᛗᚢ(ᚾ)…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 1
+              },
+              {
+                "kind": "uncertain",
+                "start": 1,
+                "end": 4
+              },
+              {
+                "kind": "uncertain",
+                "start": 22,
+                "end": 25
+              },
+              {
+                "kind": "lacuna",
+                "start": 25,
+                "end": 26
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Wir errichteten ein Monument. Bete für Æþelmund.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "662",
+        "url": "https://www.runesdb.de/en/find/662",
+        "signum": "OE-GB-65"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "We/they erected a monument for the people. Pray for Æþelmund.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "662",
+        "url": "https://www.runesdb.de/en/find/662",
+        "signum": "OE-GB-65"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Object type: \"The Overchurch is a flat slab, presumably designed for a grave.\" (Page 1999: 142). Translation: Bammesberger (1991: 131).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "662",
+        "url": "https://www.runesdb.de/en/find/662",
+        "signum": "OE-GB-65"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "folcæarærdonbec[",
+      "span": {
+        "start": 0,
+        "end": 18
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "](b)iddaþfoteæþelmu(n)[",
+      "span": {
+        "start": 19,
+        "end": 45
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

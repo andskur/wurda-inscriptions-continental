@@ -1,0 +1,182 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-30",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-30",
+  "source_id": "629",
+  "source_url": "https://www.runesdb.de/en/find/629",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Hackness, stone",
+  "title_de": "Stein von Hackness",
+  "object": {
+    "type": "stone",
+    "object_type_en": "stone",
+    "object_type_de": "Stein",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "limestone",
+    "material_en": "limestone",
+    "material_de": "Kalkstein",
+    "find_place": {
+      "place": "Hackness",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 54.321533,
+        "lon": -0.538513
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "700-900",
+    "period": "anglo_saxon",
+    "year_from": 700,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "?[.]mc(d)[.](œ)|[.](g/œ)(n)[...](œ)",
+    "ornamental": false,
+    "certain_rune_count": 2,
+    "certainty_note": "Only 2 runes are read with certainty in the source.",
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "?[.]mc(d)[.](œ)",
+            "cleaned": "?[.]mc(d)[.](œ)",
+            "runes": "…ᛗᚳ(ᛞ)…(ᛟ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 1
+              },
+              {
+                "kind": "lacuna",
+                "start": 1,
+                "end": 4
+              },
+              {
+                "kind": "uncertain",
+                "start": 6,
+                "end": 9
+              },
+              {
+                "kind": "lacuna",
+                "start": 9,
+                "end": 12
+              },
+              {
+                "kind": "uncertain",
+                "start": 12,
+                "end": 16
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "[.](g/œ)(n)[...](œ)",
+            "cleaned": "[.](g/œ)(n)[...](œ)",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "no_certain_runes",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "kind": "uncertain",
+                "start": 3,
+                "end": 9
+              },
+              {
+                "kind": "uncertain",
+                "start": 9,
+                "end": 12
+              },
+              {
+                "kind": "lacuna",
+                "start": 12,
+                "end": 17
+              },
+              {
+                "kind": "uncertain",
+                "start": 17,
+                "end": 21
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration: Waxenberger: autopsies 1996; 2011",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "629",
+        "url": "https://www.runesdb.de/en/find/629",
+        "signum": "OE-GB-30"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "?[.]mc(d)[.](œ)",
+      "span": {
+        "start": 0,
+        "end": 16
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "[.](g/œ)(n)[...](œ)",
+      "span": {
+        "start": 17,
+        "end": 38
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

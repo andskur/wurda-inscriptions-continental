@@ -1,0 +1,156 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-114",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-114",
+  "source_id": "735",
+  "source_url": "https://www.runesdb.de/en/find/735",
+  "other_signa": [
+    "CALMG: 2019.35",
+    "LANCUM-EEFFFB"
+  ],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Cumwhitton, pin",
+  "title_de": "Anstecknadel von Cumwhitton",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "copper",
+    "material_en": "copper",
+    "material_de": "Kupfer",
+    "find_place": {
+      "place": "Cumwhitton",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 54.860275,
+        "lon": -2.780442
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "700-800",
+    "period": "anglo_saxon",
+    "year_from": 700,
+    "year_to": 800,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(f)(u)(þ)(o)(r)(c)(e)h(n)(i)",
+    "ornamental": false,
+    "certain_rune_count": 1,
+    "certainty_note": "Only 1 rune is read with certainty in the source.",
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(f)(u)(þ)(o)(r)(c)(e)h(n)(i)",
+            "cleaned": "(f)(u)(þ)(o)(r)(c)(e)h(n)(i)",
+            "runes": "(ᚠ)(ᚢ)(ᚦ)(ᚩ)(ᚱ)(ᚳ)(ᛖ)ᚻ(ᚾ)(ᛁ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "kind": "uncertain",
+                "start": 3,
+                "end": 6
+              },
+              {
+                "kind": "uncertain",
+                "start": 6,
+                "end": 10
+              },
+              {
+                "kind": "uncertain",
+                "start": 10,
+                "end": 13
+              },
+              {
+                "kind": "uncertain",
+                "start": 13,
+                "end": 16
+              },
+              {
+                "kind": "uncertain",
+                "start": 16,
+                "end": 19
+              },
+              {
+                "kind": "uncertain",
+                "start": 19,
+                "end": 22
+              },
+              {
+                "kind": "uncertain",
+                "start": 23,
+                "end": 26
+              },
+              {
+                "kind": "uncertain",
+                "start": 26,
+                "end": 29
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Link: https://finds.org.uk/database/artefacts/record/id/914034",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "735",
+        "url": "https://www.runesdb.de/en/find/735",
+        "signum": "OE-GB-114"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(f)(u)(þ)(o)(r)(c)(e)h(n)(i)",
+      "span": {
+        "start": 0,
+        "end": 29
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

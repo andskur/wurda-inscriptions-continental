@@ -1,0 +1,115 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-50",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-50",
+  "source_id": "649",
+  "source_url": "https://www.runesdb.de/en/find/649",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "London, Thames, mount",
+  "title_de": "Beschlag von London, Thames",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "London",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 51.501051,
+        "lon": -0.121975
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "The British Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "700-900",
+    "period": "anglo_saxon",
+    "year_from": 700,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "]sb(u^t^r/u^u^r/u^u^t^r)ædhtïbcai(u^t^r/u^u^r/u^u^t^r)(h^a/æ a)d^æbs",
+    "ornamental": false,
+    "certain_rune_count": 15,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "]sb(u^t^r/u^u^r/u^u^t^r)ædhtïbcai(u^t^r/u^u^r/u^u^t^r)(h^a/æ a)d^æbs",
+            "cleaned": "]sb(u^t^r/u^u^r/u^u^t^r)ædhtïbcai(u^t^r/u^u^r/u^u^t^r)(h^a/æ a)d^æbs",
+            "runes": "…ᛋᛒ(ᚢᛏᚱ/ᚢᚢᚱ/ᚢᚢᛏᚱ)ᚫᛞᚻᛏᛇᛒᚳᚪᛁ(ᚢᛏᚱ/ᚢᚢᚱ/ᚢᚢᛏᚱ)(ᚻᚪ/ᚫ ᚪ)ᛞᚫᛒᛋ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 0,
+                "end": 1
+              },
+              {
+                "kind": "uncertain",
+                "start": 3,
+                "end": 24
+              },
+              {
+                "kind": "uncertain",
+                "start": 35,
+                "end": 56
+              },
+              {
+                "kind": "uncertain",
+                "start": 56,
+                "end": 66
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "]sb(u^t^r/u^u^r/u^u^t^r)ædhtïbcai(u^t^r/u^u^r/u^u^t^r)(h^a/æ a)d^æbs",
+      "span": {
+        "start": 0,
+        "end": 72
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

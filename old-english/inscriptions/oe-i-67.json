@@ -1,0 +1,107 @@
+{
+  "format_version": 2,
+  "id": "oe-i-67",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-I-67",
+  "source_id": "727",
+  "source_url": "https://www.runesdb.de/en/find/727",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Roma, Cimitero Di Commodilla, graffito",
+  "title_de": "Graffito von Roma, Cimitero Di Commodilla",
+  "object": {
+    "type": "edifice",
+    "object_type_en": "edifice",
+    "object_type_de": "Bauwerk",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "lime",
+    "material_en": "lime",
+    "material_de": "Kalk",
+    "find_place": {
+      "place": "Roma",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 41.861497,
+        "lon": 12.483965
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "685-801",
+    "period": "anglo_saxon",
+    "year_from": 685,
+    "year_to": 801,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "e^ad^bald",
+    "ornamental": false,
+    "certain_rune_count": 6,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "e^ad^bald",
+            "cleaned": "e^ad^bald",
+            "runes": "ᛠᛞᛒᚪᛚᛞ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Carrier: The runes were cut into the cemetery wall.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "727",
+        "url": "https://www.runesdb.de/en/find/727",
+        "signum": "OE-I-67"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "e^ad^bald",
+      "span": {
+        "start": 0,
+        "end": 9
+      },
+      "normalised": "êadbald",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-1",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-1",
+  "source_id": "600",
+  "source_url": "https://www.runesdb.de/en/find/600",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Alnmouth, stone",
+  "title_de": "Stein von Alnmouth",
+  "object": {
+    "type": "stone",
+    "object_type_en": "stone",
+    "object_type_de": "Stein",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "sandstone",
+    "material_en": "sandstone",
+    "material_de": "Sandstein",
+    "find_place": {
+      "place": "Alnmouth",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 55.390253,
+        "lon": -1.612897
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Great North Museum: Hancock",
+    "lost": false
+  },
+  "dating": {
+    "text": "875-1000",
+    "period": "anglo_saxon",
+    "year_from": 875,
+    "year_to": 1000,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "MY(R/r)EDaH:MEH:wO‖SAV[…]‖(*)ADV(L)FESD[…]",
+    "ornamental": false,
+    "certain_rune_count": 0,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "MY(R/r)EDaH:MEH:wO",
+            "cleaned": "MY(R/r)EDaH MEH wO",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "contains_latin_letters",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 2,
+                "end": 7
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "SAV[…]",
+            "cleaned": "SAV[…]",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "contains_latin_letters",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 3,
+                "end": 8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(*)ADV(L)FESD[…]",
+            "cleaned": "(*)ADV(L)FESD[…]",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "contains_latin_letters",
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "kind": "uncertain",
+                "start": 6,
+                "end": 9
+              },
+              {
+                "kind": "lacuna",
+                "start": 13,
+                "end": 18
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Myredah hat mich gemacht.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "600",
+        "url": "https://www.runesdb.de/en/find/600",
+        "signum": "OE-GB-1"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Myredah made me.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "600",
+        "url": "https://www.runesdb.de/en/find/600",
+        "signum": "OE-GB-1"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "MY(R/r)EDaH",
+      "span": {
+        "start": 0,
+        "end": 11
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "MEH",
+      "span": {
+        "start": 12,
+        "end": 15
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "wO",
+      "span": {
+        "start": 16,
+        "end": 18
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    },
+    {
+      "index": 3,
+      "section": "B",
+      "raw": "SAV[…]",
+      "span": {
+        "start": 21,
+        "end": 29
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    },
+    {
+      "index": 4,
+      "section": "C",
+      "raw": "(*)ADV(L)FESD[…]",
+      "span": {
+        "start": 32,
+        "end": 50
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

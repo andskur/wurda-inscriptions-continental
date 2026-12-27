@@ -30,8 +30,8 @@
       "type": "string",
       "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
     },
-    "corpus": { "type": "string", "const": "continental" },
-    "corpus_label": { "type": "string", "const": "Germany and neighbours" },
+    "corpus": { "type": "string", "enum": ["continental", "old-english"] },
+    "corpus_label": { "type": "string", "enum": ["Germany and neighbours", "Old English finds"] },
     "signum": { "type": "string", "minLength": 1 },
     "source_id": { "type": "string", "pattern": "^[0-9]+$" },
     "source_url": {
@@ -133,7 +133,7 @@
         "text": { "type": "string", "minLength": 1 },
         "period": {
           "type": "string",
-          "enum": ["early_runic"]
+          "enum": ["early_runic", "anglo_saxon"]
         },
         "year_from": { "type": ["integer", "null"] },
         "year_to": { "type": ["integer", "null"] },
@@ -213,7 +213,7 @@
         "variant_group": { "type": ["string", "null"] },
         "period": {
           "type": "string",
-          "enum": ["early_runic", "other"]
+          "enum": ["early_runic", "anglo_saxon", "other"]
         },
         "lines": {
           "type": "array",

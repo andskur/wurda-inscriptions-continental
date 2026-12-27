@@ -1,0 +1,142 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-89",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-89",
+  "source_id": "683",
+  "source_url": "https://www.runesdb.de/en/find/683",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Wheatley Hill, ring",
+  "title_de": "Ring von Wheatley Hill",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "bronze",
+    "material_en": "bronze",
+    "material_de": "Bronze",
+    "find_place": {
+      "place": "Wheatley Hill",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 54.749331,
+        "lon": -1.416947
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "The British Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "700-800",
+    "period": "anglo_saxon",
+    "year_from": 700,
+    "year_to": 800,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(h)ringich^att(æ)",
+    "ornamental": false,
+    "certain_rune_count": 10,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(h)ringich^att(æ)",
+            "cleaned": "(h)ringich^att(æ)",
+            "runes": "(ᚻ)ᚱᛁᚾᚷᛁᚳᚻᚪᛏᛏ(ᚫ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "kind": "uncertain",
+                "start": 14,
+                "end": 18
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Ring heiße ich.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "683",
+        "url": "https://www.runesdb.de/en/find/683",
+        "signum": "OE-GB-89"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Ring I am called.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "683",
+        "url": "https://www.runesdb.de/en/find/683",
+        "signum": "OE-GB-89"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Material: The finger-ring is a very thin flat band of silver, alloyed with copper, tin and lead, mercury gilded. (Page 1997/1998:11).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "683",
+        "url": "https://www.runesdb.de/en/find/683",
+        "signum": "OE-GB-89"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(h)ringich^att(æ)",
+      "span": {
+        "start": 0,
+        "end": 18
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

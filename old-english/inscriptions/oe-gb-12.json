@@ -1,0 +1,238 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-12",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-12",
+  "source_id": "612",
+  "source_url": "https://www.runesdb.de/en/find/612",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Bristol, ring",
+  "title_de": "Ring von Bristol",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "agate",
+    "material_en": "agate",
+    "material_de": "Achat",
+    "find_place": {
+      "place": "Bristol",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 51.4546,
+        "lon": -2.5879
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "The British Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "650-900",
+    "period": "anglo_saxon",
+    "year_from": 650,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "ery:ri:uf:dol:yri:uri:þol:wles:te:pote:nol??:",
+    "ornamental": false,
+    "certain_rune_count": 32,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ery:ri:uf:dol:yri:uri:þol:wles:te:pote:nol??:",
+            "cleaned": "ery ri uf dol yri uri þol wles te pote nol??",
+            "runes": "ᛖᚱᚣ ᚱᛁ ᚢᚠ ᛞᚩᛚ ᚣᚱᛁ ᚢᚱᛁ ᚦᚩᛚ ᚹᛚᛖᛋ ᛏᛖ ᛈᚩᛏᛖ ᚾᚩᛚ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 43,
+                "end": 44
+              },
+              {
+                "kind": "unreadable",
+                "start": 44,
+                "end": 45
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration: As the inscription runs right round the ring it is not clear where the inscription begins and whether the two rune-like signs open or close it. find spot: Found in a Bristol collector's cabinet (Mitchell (1994:AgRi1), far away from the place of provenance in Northumbria (for the provenance see Page 1999: 228).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "612",
+        "url": "https://www.runesdb.de/en/find/612",
+        "signum": "OE-GB-12"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "ery",
+      "span": {
+        "start": 0,
+        "end": 3
+      },
+      "normalised": "ery",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "ri",
+      "span": {
+        "start": 4,
+        "end": 6
+      },
+      "normalised": "ri",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "uf",
+      "span": {
+        "start": 7,
+        "end": 9
+      },
+      "normalised": "uf",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "dol",
+      "span": {
+        "start": 10,
+        "end": 13
+      },
+      "normalised": "dol",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "yri",
+      "span": {
+        "start": 14,
+        "end": 17
+      },
+      "normalised": "yri",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "uri",
+      "span": {
+        "start": 18,
+        "end": 21
+      },
+      "normalised": "uri",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "þol",
+      "span": {
+        "start": 22,
+        "end": 26
+      },
+      "normalised": "þol",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "wles",
+      "span": {
+        "start": 27,
+        "end": 31
+      },
+      "normalised": "wles",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "te",
+      "span": {
+        "start": 32,
+        "end": 34
+      },
+      "normalised": "te",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "pote",
+      "span": {
+        "start": 35,
+        "end": 39
+      },
+      "normalised": "pote",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "nol??",
+      "span": {
+        "start": 40,
+        "end": 45
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

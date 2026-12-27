@@ -1,0 +1,119 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-47",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-47",
+  "source_id": "646",
+  "source_url": "https://www.runesdb.de/en/find/646",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Llysfaen, ring",
+  "title_de": "Ring von Llysfaen",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "gold",
+    "material_en": "gold",
+    "material_de": "Gold",
+    "find_place": {
+      "place": "Llysfaen",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.280551,
+        "lon": -3.665765
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Victoria and Albert Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "800-900",
+    "period": "anglo_saxon",
+    "year_from": 800,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "ALHSTAn",
+    "ornamental": false,
+    "certain_rune_count": 0,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ALHSTAn",
+            "cleaned": "ALHSTAn",
+            "runes": null,
+            "runes_basis": null,
+            "runes_reason": "contains_latin_letters",
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Alhstan",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "646",
+        "url": "https://www.runesdb.de/en/find/646",
+        "signum": "OE-GB-47"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Alhstan",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "646",
+        "url": "https://www.runesdb.de/en/find/646",
+        "signum": "OE-GB-47"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "ALHSTAn",
+      "span": {
+        "start": 0,
+        "end": 7
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

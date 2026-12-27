@@ -1,0 +1,304 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-29",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-29",
+  "source_id": "628",
+  "source_url": "https://www.runesdb.de/en/find/628",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Great Urswick, stone",
+  "title_de": "Stein von Great Urswick",
+  "object": {
+    "type": "stone",
+    "object_type_en": "stone",
+    "object_type_de": "Stein",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "sandstone",
+    "material_en": "sandstone",
+    "material_de": "Sandstein",
+    "find_place": {
+      "place": "Great Urswick",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 54.16284,
+        "lon": -3.121769
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "750-900",
+    "period": "anglo_saxon",
+    "year_from": 750,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "?tunwinisetæ|æftertoroʜtredæbeku|næfterhisb|æurnægebidæsþe|rs:au|læ|lylþi|sw[",
+    "ornamental": false,
+    "certain_rune_count": 67,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "?tunwinisetæ",
+            "cleaned": "?tunwinisetæ",
+            "runes": "…ᛏᚢᚾᚹᛁᚾᛁᛋᛖᛏᚫ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "unreadable",
+                "start": 0,
+                "end": 1
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "æftertoroʜtredæbeku",
+            "cleaned": "æftertoroʜtredæbeku",
+            "runes": "ᚫᚠᛏᛖᚱᛏᚩᚱᚩᛇᛏᚱᛖᛞᚫᛒᛖᛣᚢ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 2,
+            "text": "næfterhisb",
+            "cleaned": "næfterhisb",
+            "runes": "ᚾᚫᚠᛏᛖᚱᚻᛁᛋᛒ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 3,
+            "text": "æurnægebidæsþe",
+            "cleaned": "æurnægebidæsþe",
+            "runes": "ᚫᚢᚱᚾᚫᚷᛖᛒᛁᛞᚫᛋᚦᛖ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 4,
+            "text": "rs:au",
+            "cleaned": "rs au",
+            "runes": "ᚱᛋ ᚪᚢ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 5,
+            "text": "læ",
+            "cleaned": "læ",
+            "runes": "ᛚᚫ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 6,
+            "text": "lylþi",
+            "cleaned": "lylþi",
+            "runes": "ᛚᚣᛚᚦᛁ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 7,
+            "text": "sw[",
+            "cleaned": "sw[",
+            "runes": "ᛋᚹ…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "lacuna",
+                "start": 2,
+                "end": 3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Tunwini set up a monument after Torhtred his noble/hero/warrior. Pray for the soul. Lyl (made) this.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "628",
+        "url": "https://www.runesdb.de/en/find/628",
+        "signum": "OE-GB-29"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Translation: Waxenberger 2013:512.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "628",
+        "url": "https://www.runesdb.de/en/find/628",
+        "signum": "OE-GB-29"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "?tunwinisetæ",
+      "span": {
+        "start": 0,
+        "end": 13
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "æftertoroʜtredæbeku",
+      "span": {
+        "start": 14,
+        "end": 36
+      },
+      "normalised": "æftertoroïtredæbeku",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "næfterhisb",
+      "span": {
+        "start": 37,
+        "end": 48
+      },
+      "normalised": "næfterhisb",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "æurnægebidæsþe",
+      "span": {
+        "start": 49,
+        "end": 67
+      },
+      "normalised": "æurnægebidæsþe",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "rs",
+      "span": {
+        "start": 68,
+        "end": 70
+      },
+      "normalised": "rs",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "au",
+      "span": {
+        "start": 71,
+        "end": 73
+      },
+      "normalised": "au",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "læ",
+      "span": {
+        "start": 74,
+        "end": 77
+      },
+      "normalised": "læ",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "lylþi",
+      "span": {
+        "start": 78,
+        "end": 84
+      },
+      "normalised": "lylþi",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "sw[",
+      "span": {
+        "start": 85,
+        "end": 88
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

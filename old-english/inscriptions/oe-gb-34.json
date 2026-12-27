@@ -1,0 +1,118 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-34",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-34",
+  "source_id": "633",
+  "source_url": "https://www.runesdb.de/en/find/633",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Keswick, runic disc",
+  "title_de": "Runenscheibe von Keswick",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "copper alloy",
+    "material_en": "copper alloy",
+    "material_de": "Kupferlegierung",
+    "find_place": {
+      "place": "Keswick",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 54.601578,
+        "lon": -3.134798
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "675-825",
+    "period": "anglo_saxon",
+    "year_from": 675,
+    "year_to": 825,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(?/g/n)tlimsu(m/d)",
+    "ornamental": false,
+    "certain_rune_count": 6,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(?/g/n)tlimsu(m/d)",
+            "cleaned": "(?/g/n)tlimsu(m/d)",
+            "runes": "(…/ᚷ/ᚾ)ᛏᛚᛁᛗᛋᚢ(ᛗ/ᛞ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 7
+              },
+              {
+                "kind": "uncertain",
+                "start": 13,
+                "end": 18
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Carrier: According to Hines (1997-1998:14) the disc is \"perforated in the centre for a ball-headed rivet or pin, the end of which also survives, to pass through. Present location: not known as it was sold by its finder (Hines 1997-1998:14f.) Transliteration: Page 1999:161.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "633",
+        "url": "https://www.runesdb.de/en/find/633",
+        "signum": "OE-GB-34"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(?/g/n)tlimsu(m/d)",
+      "span": {
+        "start": 0,
+        "end": 18
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

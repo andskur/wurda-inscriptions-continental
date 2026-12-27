@@ -1,0 +1,242 @@
+{
+  "format_version": 2,
+  "id": "oe-d-27",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-D-27",
+  "source_id": "723",
+  "source_url": "https://www.runesdb.de/en/find/723",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "Bad Gandersheim, casket",
+  "title_de": "Kästchen von Bad Gandersheim",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "bone",
+    "material_en": "bone",
+    "material_de": "Knochen",
+    "find_place": {
+      "place": "Bad Gandersheim",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 51.872222,
+        "lon": 10.023889
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Herzog Anton Ulrich-Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "775-825",
+    "period": "anglo_saxon",
+    "year_from": 775,
+    "year_to": 825,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(c/u)ritneþiisiᴊhïræliinm(c/u)??|hælïᴊælie^a|(c/u)ritneþiisiᴊhïræliinm(c/u)??|hælïᴊælie^a",
+    "ornamental": false,
+    "certain_rune_count": 58,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(c/u)ritneþiisiᴊhïræliinm(c/u)??",
+            "cleaned": "(c/u)ritneþiisiᴊhïræliinm(c/u)??",
+            "runes": "(ᚳ/ᚢ)ᚱᛁᛏᚾᛖᚦᛁᛁᛋᛁᛡᚻᛇᚱᚫᛚᛁᛁᚾᛗ(ᚳ/ᚢ)…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 5
+              },
+              {
+                "kind": "uncertain",
+                "start": 30,
+                "end": 35
+              },
+              {
+                "kind": "unreadable",
+                "start": 35,
+                "end": 36
+              },
+              {
+                "kind": "unreadable",
+                "start": 36,
+                "end": 37
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "hælïᴊælie^a",
+            "cleaned": "hælïᴊælie^a",
+            "runes": "ᚻᚫᛚᛇᛡᚫᛚᛁᛠ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          },
+          {
+            "index": 2,
+            "text": "(c/u)ritneþiisiᴊhïræliinm(c/u)??",
+            "cleaned": "(c/u)ritneþiisiᴊhïræliinm(c/u)??",
+            "runes": "(ᚳ/ᚢ)ᚱᛁᛏᚾᛖᚦᛁᛁᛋᛁᛡᚻᛇᚱᚫᛚᛁᛁᚾᛗ(ᚳ/ᚢ)…",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 0,
+                "end": 5
+              },
+              {
+                "kind": "uncertain",
+                "start": 30,
+                "end": 35
+              },
+              {
+                "kind": "unreadable",
+                "start": 35,
+                "end": 36
+              },
+              {
+                "kind": "unreadable",
+                "start": 36,
+                "end": 37
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "text": "hælïᴊælie^a",
+            "cleaned": "hælïᴊælie^a",
+            "runes": "ᚻᚫᛚᛇᛡᚫᛚᛁᛠ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Composes/cuts this i[n] the sign of the Cross/Christ here/(this year) Æli in the m[onasterio]/m[mynstre]. May Christ save Æli (in/according to) the (divine) law.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "723",
+        "url": "https://www.runesdb.de/en/find/723",
+        "signum": "OE-D-27"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Transliteration: Waxenberger, 2003, S. 156f. Für weitere Lesungen: Waxenberger 1999, S. 224ff Übersetzung: Waxenberger, 2003, S.159ff.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "723",
+        "url": "https://www.runesdb.de/en/find/723",
+        "signum": "OE-D-27"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration: Waxenberger, 2003, p.156f. For more readings: See Waxenberger 1999, p. 224ff. Translation: Waxenberger, 2003, p.159ff.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "723",
+        "url": "https://www.runesdb.de/en/find/723",
+        "signum": "OE-D-27"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(c/u)ritneþiisiᴊhïræliinm(c/u)??",
+      "span": {
+        "start": 0,
+        "end": 37
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "hælïᴊælie^a",
+      "span": {
+        "start": 38,
+        "end": 54
+      },
+      "normalised": "hælïjæliêa",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "(c/u)ritneþiisiᴊhïræliinm(c/u)??",
+      "span": {
+        "start": 55,
+        "end": 92
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "hælïᴊælie^a",
+      "span": {
+        "start": 93,
+        "end": 109
+      },
+      "normalised": "hælïjæliêa",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

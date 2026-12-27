@@ -1,0 +1,157 @@
+{
+  "format_version": 2,
+  "id": "oe-gb-111",
+  "corpus": "old-english",
+  "corpus_label": "Old English finds",
+  "signum": "OE-GB-111",
+  "source_id": "833",
+  "source_url": "https://www.runesdb.de/en/find/833",
+  "other_signa": [],
+  "region_label": "Old English finds (OE)",
+  "title_en": "King's Somborne, strap-end",
+  "title_de": "Riemenzunge von King's Somborne",
+  "object": {
+    "type": "personal adornment",
+    "object_type_en": "personal adornment",
+    "object_type_de": "Trachtbestandteil",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "silver",
+    "material_en": "silver",
+    "material_de": "Silber",
+    "find_place": {
+      "place": "King's Somborne",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": null,
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "unknown",
+    "period": "anglo_saxon",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "he(m)ele(w)oro‖ogtæþisgæsil",
+    "ornamental": false,
+    "certain_rune_count": 20,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "he(m)ele(w)oro",
+            "cleaned": "he(m)ele(w)oro",
+            "runes": "ᚻᛖ(ᛗ)ᛖᛚᛖ(ᚹ)ᚩᚱᚩ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 2,
+                "end": 5
+              },
+              {
+                "kind": "uncertain",
+                "start": 8,
+                "end": 11
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "variant_group": null,
+        "period": "anglo_saxon",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ogtæþisgæsil",
+            "cleaned": "ogtæþisgæsil",
+            "runes": "ᚩᚷᛏᚫᚦᛁᛋᚷᚫᛋᛁᛚ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "?Hemele made this strap-end",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "833",
+        "url": "https://www.runesdb.de/en/find/833",
+        "signum": "OE-GB-111"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration and translation according to John Hines (Bammesberger 2022: 1).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "833",
+        "url": "https://www.runesdb.de/en/find/833",
+        "signum": "OE-GB-111"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "he(m)ele(w)oro",
+      "span": {
+        "start": 0,
+        "end": 14
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "B",
+      "raw": "ogtæþisgæsil",
+      "span": {
+        "start": 17,
+        "end": 32
+      },
+      "normalised": "ogtæþisgæsil",
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-25",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

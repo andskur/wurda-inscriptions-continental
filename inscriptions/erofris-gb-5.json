@@ -1,0 +1,145 @@
+{
+  "format_version": 2,
+  "id": "erofris-gb-5",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "EROFris-GB-5",
+  "source_id": "705",
+  "source_url": "https://www.runesdb.de/en/find/705",
+  "other_signa": [
+    "OFRC11"
+  ],
+  "region_label": "Continental North Sea / Frisian (EROFris)",
+  "title_en": "Folkestone, tremissis",
+  "title_de": "Tremissis von Folkestone",
+  "object": {
+    "type": "coin",
+    "object_type_en": "coin",
+    "object_type_de": "Münze",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "gold",
+    "material_en": "gold",
+    "material_de": "Gold",
+    "find_place": {
+      "place": "Folkestone",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 51.083889,
+        "lon": 1.1625
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Groninger Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "650",
+    "period": "early_runic",
+    "year_from": 650,
+    "year_to": 650,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "æniwulufu",
+    "ornamental": false,
+    "certain_rune_count": 9,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "æniwulufu",
+            "cleaned": "æniwulufu",
+            "runes": "ᚫᚾᛁᚹᚢᛚᚢᚠᚢ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Æniwulf",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "705",
+        "url": "https://www.runesdb.de/en/find/705",
+        "signum": "EROFris-GB-5"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Æniwulf",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "705",
+        "url": "https://www.runesdb.de/en/find/705",
+        "signum": "EROFris-GB-5"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Transliteration: s. Kaiser (demnächst). Rune 7, das heißt Rune ,u bezeichnet einen Sprossvokal. Ext. Datierung: Eine Datierung des Objektes um ca. 650 wurde vorgeschlagen (Blackburn 1991, 143). Aufbewahrung: Die Folkestone-Münze ist verloren gegangen. Ein identisches Exemplar ist in Glasgow in der Hunterian Collection aufgetaucht",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "705",
+        "url": "https://www.runesdb.de/en/find/705",
+        "signum": "EROFris-GB-5"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration: cf. Kaiser (forthc.); rune 7, that is rune u, denotes a svarabhakti vowel. Ext. Dating: A dating of the object around 650 has been suggested (Blackburn 1991, 143). Storage: The Folkestone coin is lost. An identical exemplar has turned up in Glasgow in the Hunterian Collection.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "705",
+        "url": "https://www.runesdb.de/en/find/705",
+        "signum": "EROFris-GB-5"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "æniwulufu",
+      "span": {
+        "start": 0,
+        "end": 10
+      },
+      "normalised": "æniwulufu",
+      "links": [],
+      "unlinked_reason": "non_elder_futhark"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

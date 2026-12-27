@@ -1,6 +1,6 @@
 # Wurda Continental Inscriptions Corpus
 
-Early runic inscriptions from Germany and its neighbours (151 finds) for Wurda,
+Early runic inscriptions from Germany and its neighbours and the Frisian finds (155 finds) for Wurda,
 derived from RunesDB.de find data (RuneS), Göttingen Academy of Sciences and
 Humanities in Lower Saxony, CC BY-SA 4.0:
 <https://zenodo.org/records/17531311>.

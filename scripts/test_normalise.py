@@ -31,6 +31,19 @@ class NormaliseTests(unittest.TestCase):
         self.assertIsNone(runes2)
         self.assertEqual(reason2, "frisian_or_non_elder_futhark_runes")
 
+    def test_frisian_letters_render_in_the_futhorc(self):
+        letters = {"e": "ᛖ", "d": "ᛞ", "æ": "ᚫ", "b": "ᛒ", "o": "ᚩ", "a": "ᚪ", "f": "ᚠ"}
+        runes, basis, reason = norm.render_line_runes("edæ:boda(f)", letters=letters)
+        self.assertEqual(runes, "ᛖᛞᚫ ᛒᚩᛞᚪ(ᚠ)")
+        self.assertEqual(basis, "rendering_of_reading")
+        self.assertIsNone(reason)
+        # The text before the first sign is lost.
+        self.assertEqual(norm.render_line_runes("](e)da", letters=letters)[0], "…(ᛖ)ᛞᚪ")
+        # Nothing is rendered where the source does not tell which a-rune it is.
+        del letters["a"]
+        self.assertIsNone(norm.render_line_runes("(e)da", letters=letters)[0])
+        self.assertEqual(norm.render_line_runes("(e)da", letters={})[2], "rune_shapes_disputed")
+
     def test_damage_spans_utf8_offsets(self):
         text = "godu(n) ˈ [0-1?](u)lo"
         spans = norm.extract_damage_spans(text)

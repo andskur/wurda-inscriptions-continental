@@ -1,0 +1,162 @@
+{
+  "format_version": 2,
+  "id": "erofris-nl-14",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "EROFris-NL-14",
+  "source_id": "714",
+  "source_url": "https://www.runesdb.de/en/find/714",
+  "other_signa": [
+    "OFRC20",
+    "FM 44B-2"
+  ],
+  "region_label": "Continental North Sea / Frisian (EROFris)",
+  "title_en": "Bernsterburen, whalebone staff",
+  "title_de": "Walknochenstange von Bernsterburen",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "bone",
+    "material_en": "bone",
+    "material_de": "Knochen",
+    "find_place": {
+      "place": "Bernsterburen",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 53.098056,
+        "lon": 5.740278
+      },
+      "unknown_provenance": false
+    },
+    "current_location": "Fries Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "775-825",
+    "period": "early_runic",
+    "year_from": 775,
+    "year_to": 825,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "tudaæ(w/l)uduki(u/r)(:/s)þutuda",
+    "ornamental": false,
+    "certain_rune_count": 16,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "tudaæ(w/l)uduki(u/r)(:/s)þutuda",
+            "cleaned": "tudaæ(w/l)uduki(u/r)(:/s)þutuda",
+            "runes": "ᛏᚢᛞᚪᚫ(ᚹ/ᛚ)ᚢᛞᚢᚳᛁ(ᚢ/ᚱ)(:/ᛋ)ᚦᚢᛏᚢᛞᚪ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": [
+              {
+                "kind": "uncertain",
+                "start": 6,
+                "end": 11
+              },
+              {
+                "kind": "uncertain",
+                "start": 16,
+                "end": 21
+              },
+              {
+                "kind": "uncertain",
+                "start": 21,
+                "end": 26
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Tud(d)a",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "714",
+        "url": "https://www.runesdb.de/en/find/714",
+        "signum": "EROFris-NL-14"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "Tud(d)a",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "714",
+        "url": "https://www.runesdb.de/en/find/714",
+        "signum": "EROFris-NL-14"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Transliteration: basierend auf Kaiser (2021: 365) und Looijenga (2003:314).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "714",
+        "url": "https://www.runesdb.de/en/find/714",
+        "signum": "EROFris-NL-14"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Transliteration: based on Kaiser (2021: 365) and Looijenga (2003:314). Measurements: fragmentary length of the combined four pieces: 56cm; length of T-shaped crosspiece: 9.6cm (Knol/Looijenga 1990:228).",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "714",
+        "url": "https://www.runesdb.de/en/find/714",
+        "signum": "EROFris-NL-14"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "tudaæ(w/l)uduki(u/r)(:/s)þutuda",
+      "span": {
+        "start": 0,
+        "end": 33
+      },
+      "normalised": null,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

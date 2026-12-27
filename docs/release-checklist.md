@@ -10,7 +10,7 @@ Do not sign, tag, or publish a pack until every item below is complete.
    - `python3 scripts/validate.py`
    - `python3 -m unittest discover -s scripts -p 'test_*.py'`
    - Confirm CI (`ci / Validate Data Repository`) is green.
-3. Verify `reports/import.md` shows 151 finds and zero differences against
+3. Verify `reports/import.md` shows 155 finds and zero differences against
    `tools/south.tsv`.
 4. Confirm proposals in `docs/review-2026-12-24.md` stay `status: "proposed"`
    unless reviewed with an entry in `reviewers.yaml`.

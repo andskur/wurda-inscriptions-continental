@@ -5,21 +5,21 @@ Cross-link source: English Wiktionary via Wiktextract (`2026.10.01-3`, dump `202
 
 ## Counts
 
-- Inscriptions: 151
-- Tokens: 298
+- Inscriptions: 155
+- Tokens: 302
 - Accepted `sources_agree` links: **4**
   - `direct`: 4
   - `compound`: 0
 - Distinct attested entries: **3**
 - Proposed links (excluded from packs): **24**
 - Selected in `docs/review-2026-12-24.md`: **24**
-- Unlinked tokens: 273
+- Unlinked tokens: 277
   - `lacuna`: 29
   - `latin_script`: 4
   - `no_entry`: 79
-  - `non_elder_futhark`: 2
+  - `non_elder_futhark`: 5
   - `non_lexical`: 12
-  - `uncertain_reading`: 147
+  - `uncertain_reading`: 148
 
 ## Accepted links (both sources cited)
 

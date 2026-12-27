@@ -59,9 +59,9 @@
             "index": 0,
             "text": "welad(u/V)",
             "cleaned": "welad(u/V)",
-            "runes": null,
-            "runes_basis": null,
-            "runes_reason": "contains_latin_letters",
+            "runes": "ᚹᛖᛚᚪᛞ(ᚢ)",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
             "letter_ids": null,
             "direction": null,
             "damage": [

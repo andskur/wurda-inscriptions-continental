@@ -642,7 +642,7 @@ def link_corpus(
         f"Total proposed links in corpus: **{total_proposed}**",
         f"Selected for this review file: **{len(review_items)}** (capped at 60, prioritising standalone words).",
         "",
-        "Note on `kunni…`: no standalone continental token matching `kunni*` appears clearly read in the 151 RuneS records.",
+        "Note on `kunni…`: no standalone continental token matching `kunni*` appears clearly read in the 151 RuneS records of the first import.",
         "",
         "| Find | Reading / token | Entry | Meaning | For and against |",
         "| --- | --- | --- | --- | --- |",

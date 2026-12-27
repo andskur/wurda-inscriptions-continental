@@ -1,0 +1,145 @@
+{
+  "format_version": 2,
+  "id": "oe-erofris-gb-75",
+  "corpus": "continental",
+  "corpus_label": "Germany and neighbours",
+  "signum": "OE/EROFris-GB-75",
+  "source_id": "669",
+  "source_url": "https://www.runesdb.de/en/find/669",
+  "other_signa": [
+    "OFRC22"
+  ],
+  "region_label": "Old English or Frisian (OE/EROFris)",
+  "title_en": "Southampton, bone 1",
+  "title_de": "Knochen 1 von Southampton",
+  "object": {
+    "type": "other object",
+    "object_type_en": "other object",
+    "object_type_de": "Sonstiges Objekt",
+    "material_type": null,
+    "material_type_en": null,
+    "material": "bone",
+    "material_en": "bone",
+    "material_de": "Knochen",
+    "find_place": {
+      "place": "Southampton",
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null,
+      "coordinates": {
+        "lat": 50.910203,
+        "lon": -1.404535
+      },
+      "unknown_provenance": false
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "650-900",
+    "period": "early_runic",
+    "year_from": 650,
+    "year_to": 900,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "catæ",
+    "ornamental": false,
+    "certain_rune_count": 4,
+    "certainty_note": null,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "early_runic",
+        "lines": [
+          {
+            "index": 0,
+            "text": "catæ",
+            "cleaned": "catæ",
+            "runes": "ᚳᚪᛏᚫ",
+            "runes_basis": "rendering_of_reading",
+            "runes_reason": null,
+            "letter_ids": null,
+            "direction": null,
+            "damage": []
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "translation_de",
+      "language_label": "German",
+      "text": "Fingerknochen",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "669",
+        "url": "https://www.runesdb.de/en/find/669",
+        "signum": "OE/EROFris-GB-75"
+      }
+    },
+    {
+      "kind": "translation_en",
+      "language_label": "English",
+      "text": "knuckle bone",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "669",
+        "url": "https://www.runesdb.de/en/find/669",
+        "signum": "OE/EROFris-GB-75"
+      }
+    },
+    {
+      "kind": "note_de",
+      "language_label": "German",
+      "text": "Material: Nach Looijenga (2003:324) ist es ein Fußgelenkknochen eines Pferdes. Transliteration: catæ (Altenglisch)/katæ (Frühes Runisches Friesisch). In beiden Fällen wird es als /katæ/ ausgesprochen. Die verschiedenen Transliterationen entsprechen den Konventionen der Einzelphilologien. Da die sprachliche Einordnung dieser Inschrift unklar ist, kann eine klare Zuordnung nicht erfolgen.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "669",
+        "url": "https://www.runesdb.de/en/find/669",
+        "signum": "OE/EROFris-GB-75"
+      }
+    },
+    {
+      "kind": "note_en",
+      "language_label": "English",
+      "text": "Material: According to Looijenga (2003:324) is a knucklebone of a horse. Transliteration: catæ (Old English)/katæ (Early Runic Frisian). In both cases it is pronounced as /katæ/. The two different transliterations are due to conventions of Old Frisian and Old English philology. As the language of the inscription remains unclear, an unambiguous transliteration is not possible.",
+      "scholar": null,
+      "source": {
+        "database": "RunesDB.de find data",
+        "runes_id": "669",
+        "url": "https://www.runesdb.de/en/find/669",
+        "signum": "OE/EROFris-GB-75"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "catæ",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": "catæ",
+      "links": [],
+      "unlinked_reason": "non_elder_futhark"
+    }
+  ],
+  "source": {
+    "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",
+    "version": "RuneS Zenodo 17531311 (2025-11-05)",
+    "archive": "merged_lido.xml",
+    "sha256": "cc4844386136b8825594e56ace5e0787c21e7a705ccb83bf0687d78d966b8815",
+    "downloaded": "2026-12-24",
+    "url": "https://zenodo.org/records/17531311",
+    "licence": "CC-BY-SA-4.0"
+  }
+}

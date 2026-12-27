@@ -30,12 +30,15 @@ G = "{http://www.opengis.net/gml}"
 LANG = "{http://www.w3.org/XML/1998/namespace}lang"
 
 SOUTH_FAMILIES = {"SG", "KJ", "IK", "PreOFris", "EROFris", "R", "Krause", "NOR", "Bosman", "D"}
-EXPECTED_COUNT = 151
+EXPECTED_COUNT = 155
+# Finds with a Frisian number outside the area or the time of the other finds (GB-71, GB-75 and
+# GB-5 were found in England; NL-14 is dated 775 to 825).
+FRISIAN_IDS = {665, 669, 705, 714}
 EXPECTED_NON_SG_IDS = {
     701, 702, 703, 704, 178, 706, 707, 708, 709, 710, 711, 713, 715, 717, 719,
     720, 721, 712, 731, 22, 23, 56, 38, 40, 287, 289, 134, 437, 135, 312, 313,
     314, 320, 326, 339, 139, 423, 210, 197, 264, 378,
-}
+} | FRISIAN_IDS
 
 # Known art-market or unknown find-place records verified directly in merged_lido.xml.
 UNKNOWN_PROVENANCE_RUNES_IDS = {"440", "452"}  # SG-122 ("Berlin", art market), SG-121 (unknown)
@@ -51,6 +54,8 @@ REGION_LABELS = {
     "IK": "Continental bracteate (IK)",
     "PreOFris": "Continental North Sea / Frisian (PreOFris)",
     "EROFris": "Continental North Sea / Frisian (EROFris)",
+    "OE/EROFris": "Old English or Frisian (OE/EROFris)",
+    "PreOE/PreOFris": "Old English or Frisian (PreOE/PreOFris)",
 }
 
 
@@ -130,6 +135,7 @@ def parse_lido_records(xml_path: pathlib.Path, source_cfg: dict[str, Any]) -> li
     old_english = source_cfg["corpus_id"] == OLD_ENGLISH
     notation = futhorc if old_english else norm
     period = "anglo_saxon" if old_english else "early_runic"
+    frisian = json.loads((ROOT / "config" / "futhorc.json").read_text(encoding="utf-8"))
 
     selected: list[dict[str, Any]] = []
     for _, r in ET.iterparse(str(xml_path)):
@@ -168,7 +174,7 @@ def parse_lido_records(xml_path: pathlib.Path, source_cfg: dict[str, Any]) -> li
             else None
         )
 
-        take = family == "SG" or (
+        take = family == "SG" or int(runes_id) in FRISIAN_IDS or (
             family in SOUTH_FAMILIES
             and pos is not None
             and 42 < pos[0] < 54.6
@@ -320,19 +326,35 @@ def parse_lido_records(xml_path: pathlib.Path, source_cfg: dict[str, Any]) -> li
                     )
 
         dating_text, year_from, year_to = format_dating(date_vals[0], date_vals[1])
-        certain_count = notation.count_certain_runes(translit)
+        find = frisian["finds"].get(primary, {})
+        # The reading as rendered; the stored transliteration stays as RuneS has it.
+        respelled = str.maketrans(find.get("notation", {}))
+        certain_count = notation.count_certain_runes(translit.translate(respelled))
         certainty_note = (
             futhorc.note_for(translit) if old_english else norm.certainty_note_for_count(certain_count)
         )
 
-        force_non_elder = family in {"EROFris", "PreOFris", "R"}
+        if primary in frisian["finds"]:
+            letters = {**frisian["letters"], **find["letters"]}
+            if "a" not in find["letters"]:
+                letters.pop("a", None)
+        elif primary in frisian["without_runes"]:
+            letters = {}
+        elif "Fris" in primary or family == "R":
+            raise ValueError(f"config/futhorc.json has no entry for {primary}")
+        else:
+            letters = norm.ELDER_FUTHARK_MAP
         parsed_sections: list[dict[str, Any]] = []
         for sec_label, raw_lines in notation.split_sections_and_lines(translit):
             lines_out: list[dict[str, Any]] = []
             for l_idx, ln in enumerate(raw_lines):
-                runes, runes_basis, runes_reason = notation.render_line_runes(
-                    ln, force_non_elder=force_non_elder
-                )
+                if old_english:
+                    runes, runes_basis, runes_reason = futhorc.render_line_runes(ln)
+                else:
+                    shown = ln.translate(respelled)
+                    for old, new in find.get("replace", {}).items():
+                        shown = shown.replace(old, new)
+                    runes, runes_basis, runes_reason = norm.render_line_runes(shown, letters=letters)
                 lines_out.append(
                     {
                         "index": l_idx,
@@ -357,6 +379,10 @@ def parse_lido_records(xml_path: pathlib.Path, source_cfg: dict[str, Any]) -> li
 
         other_signa = list(dict.fromkeys(s for s in sigla[1:] if s != primary))
         tokens = notation.segment_tokens(translit)
+        if respelled:
+            for tok in tokens:
+                tok["normalised"], reason = norm.normalise_token(tok["raw"].translate(respelled))
+                tok["unlinked_reason"] = reason or "no_entry"
 
         selected.append(
             {
@@ -368,7 +394,9 @@ def parse_lido_records(xml_path: pathlib.Path, source_cfg: dict[str, Any]) -> li
                 "source_id": runes_id,
                 "source_url": source_url,
                 "other_signa": other_signa,
-                "region_label": region_label_for_family(family),
+                "region_label": region_label_for_family(
+                    re.match(r"[A-Za-z/]*", primary).group(0) if int(runes_id) in FRISIAN_IDS else family
+                ),
                 "title_en": title_en,
                 "title_de": title_de,
                 "object": {
@@ -411,7 +439,7 @@ def parse_lido_records(xml_path: pathlib.Path, source_cfg: dict[str, Any]) -> li
 
 
 def compare_with_south_tsv(records: list[dict[str, Any]], tsv_path: pathlib.Path) -> list[str]:
-    """Compare all 151 imported records against wurda-site's tools/south.tsv."""
+    """Compare the 151 records of the first import against wurda-site's tools/south.tsv."""
     lines = [ln for ln in tsv_path.read_text(encoding="utf-8").splitlines() if not ln.startswith("#")]
     reader = csv.DictReader(lines, delimiter="\t", quoting=csv.QUOTE_NONE, escapechar="\\")
     tsv_by_id = {row["runes_id"]: row for row in reader}
@@ -419,7 +447,7 @@ def compare_with_south_tsv(records: list[dict[str, Any]], tsv_path: pathlib.Path
 
     diffs: list[str] = []
     only_tsv = sorted(set(tsv_by_id) - set(rec_by_id))
-    only_rec = sorted(set(rec_by_id) - set(tsv_by_id))
+    only_rec = sorted(set(rec_by_id) - set(tsv_by_id) - {str(i) for i in FRISIAN_IDS})
     if only_tsv:
         diffs.append(f"Only in south.tsv: {only_tsv}")
     if only_rec:
@@ -511,7 +539,7 @@ def write_import_report(
         "## Counts",
         "",
         f"- Total imported finds: **{len(records)}**",
-        f"- Total lines: {total_lines} ({lines_with_runes} rendered to Elder Futhark runes; {total_lines - lines_with_runes} without runes)",
+        f"- Total lines: {total_lines} ({lines_with_runes} rendered to runes; {total_lines - lines_with_runes} without runes)",
         f"- Total tokens: {total_tokens}",
         "",
         "### By scholarly number family",
@@ -527,8 +555,8 @@ def write_import_report(
             "",
             "## Certainty and unread finds",
             "",
-            f"- Finds with 0 certain runes (all 151): **{len(zero_certain)}** (SG only: **{len(sg_zero)}**)",
-            f"- Finds with 1 or 2 certain runes (all 151): **{len(one_two_certain)}** (SG only: **{len(sg_one_two)}**)",
+            f"- Finds with 0 certain runes (all {len(records)}): **{len(zero_certain)}** (SG only: **{len(sg_zero)}**)",
+            f"- Finds with 1 or 2 certain runes (all {len(records)}): **{len(one_two_certain)}** (SG only: **{len(sg_one_two)}**)",
             "",
             "### Finds with 0 certain runes",
             "",
@@ -571,7 +599,7 @@ def write_import_report(
             "- `(1Z)`, `(3O)`, `(3Z)` non-runic marks or ornaments; kept verbatim in `text` and omitted from rendered runes.",
             "- `(i/n)`, `(r/u)`, `(u/V)`, `(a/æ)` ambiguous alternatives; kept verbatim.",
             "- `(ue2?)`, `(h 1? ali)`, `(2? nhsig)` mixed uncertain/unreadable groups; kept verbatim.",
-            "- Frisian/Anglo-Frisian transliteration signs (`æ`, `œ`, `ᴀ`, `ᴊ`, `c`) kept verbatim; no Elder Futhark runes rendered for those lines.",
+            "- Frisian/Anglo-Frisian transliteration signs (`æ`, `œ`, `ᴀ`, `ᴊ`, `c`) kept verbatim. Finds with a Frisian number are rendered in the futhorc as `config/futhorc.json` says.",
             "",
             "## Cross-check with `tools/south.tsv`",
             "",
@@ -581,7 +609,7 @@ def write_import_report(
         for d in tsv_diffs:
             out.append(f"- {d}")
     else:
-        out.append("Zero differences across all 151 records (ID, signum, title, material, dates, and transcription match).")
+        out.append("Zero differences across the 151 records of the first import (ID, signum, title, material, dates, and transcription match).")
     out.append("")
     out_path.write_text("\n".join(out), encoding="utf-8")
 
@@ -628,6 +656,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--config", type=pathlib.Path)
     parser.add_argument("--south-tsv", type=pathlib.Path, default=None)
     parser.add_argument("--wurda-bin", type=pathlib.Path, default=None)
+    parser.add_argument(
+        "--keep-links",
+        action="store_true",
+        help="carry over the links of records that are already in --out and whose tokens did not change",
+    )
     args = parser.parse_args(argv)
     corpus_root = ROOT / OLD_ENGLISH if args.old_english else ROOT
     args.out = args.out or corpus_root / "inscriptions"
@@ -659,13 +692,20 @@ def main(argv: list[str] | None = None) -> int:
         for rec in records:
             for sec in rec["inscription"]["sections"]:
                 for ln in sec["lines"]:
-                    if ln["runes"]:
+                    if ln["runes"] and "Fris" not in rec["signum"]:
                         for run in re.findall(r"[fuþarkgwhnijïpzstbemlŋod]+", ln["text"]):
                             ef_runs.add(run)
         if not args.old_english:
             norm.verify_runes_with_wurda(args.wurda_bin, ef_runs)
 
     args.out.mkdir(parents=True, exist_ok=True)
+    if args.keep_links:
+        for rec in records:
+            old_file = args.out / f"{rec['id']}.json"
+            if old_file.is_file():
+                old_tokens = json.loads(old_file.read_text(encoding="utf-8"))["tokens"]
+                if [t["raw"] for t in old_tokens] == [t["raw"] for t in rec["tokens"]]:
+                    rec["tokens"] = old_tokens
     # Remove stale files in out directory.
     for old in args.out.glob("*.json"):
         old.unlink()

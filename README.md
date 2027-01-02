@@ -5,7 +5,7 @@ derived from RunesDB.de find data (RuneS), Göttingen Academy of Sciences and
 Humanities in Lower Saxony, CC BY-SA 4.0:
 <https://zenodo.org/records/17531311>.
 
-This repository is separate from `andskur/wurda-inscriptions` (Rundata 3.1,
+This repository is separate from `wurdanet/wurda-inscriptions` (Rundata 3.1,
 ODbL 1.0 / DbCL 1.0). Nothing is copied between the two corpora.
 
 The folder `old-english/` holds a second corpus from the same source: 93 finds

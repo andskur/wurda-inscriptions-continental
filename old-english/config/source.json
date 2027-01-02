@@ -2,7 +2,7 @@
   "corpus_id": "old-english",
   "corpus_label": "Old English finds",
   "pack_prefix": "wurda-inscriptions-old-english",
-  "release_repo": "andskur/wurda-inscriptions-continental",
+  "release_repo": "wurdanet/wurda-inscriptions-continental",
   "manifest_name": "inscriptions-old-english",
   "language": "ang",
   "script": "anglo-frisian-futhorc",

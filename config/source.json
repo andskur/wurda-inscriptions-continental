@@ -2,7 +2,7 @@
   "corpus_id": "continental",
   "corpus_label": "Germany and neighbours",
   "pack_prefix": "wurda-inscriptions-continental",
-  "release_repo": "andskur/wurda-inscriptions-continental",
+  "release_repo": "wurdanet/wurda-inscriptions-continental",
   "manifest_name": "inscriptions-continental",
   "language": "und",
   "database": "RunesDB.de find data (RuneS), Göttingen Academy of Sciences and Humanities in Lower Saxony",

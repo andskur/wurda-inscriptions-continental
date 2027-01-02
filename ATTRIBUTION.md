@@ -48,7 +48,7 @@ entry of the Wurda Old English lexicon that it belongs to.
 
 ## Separation from Rundata
 
-Scandinavian inscriptions live in `andskur/wurda-inscriptions` under ODbL 1.0
+Scandinavian inscriptions live in `wurdanet/wurda-inscriptions` under ODbL 1.0
 and DbCL 1.0. Nothing is copied between that repository and this one.
 
 ## Code licence
